@@ -67,6 +67,9 @@ export default defineConfig(({ command }) => {
       rollupOptions: {
         output: {
           manualChunks(id) {
+            if (id.includes('asset-manifest.json')) {
+              return 'asset-manifest';
+            }
             if (id.includes('node_modules')) {
               if (
                 id.includes('react-router') ||
