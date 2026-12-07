@@ -93,7 +93,7 @@ export function HeritageAtlas() {
       </div>
 
       <div className="mt-6 grid items-start gap-8 lg:grid-cols-12">
-        <div className="lg:col-span-8">
+        <div className="min-w-0 lg:col-span-8">
           <BiharMap
             selectedDistrictSlug={selectedDistrictSlug}
             onSelectDistrict={handleSelectDistrict}
@@ -105,7 +105,7 @@ export function HeritageAtlas() {
           />
         </div>
 
-        <div className="lg:col-span-4">
+        <div className="min-w-0 lg:col-span-4">
           <DistrictInformation
             districtSlug={selectedDistrictSlug}
             landmark={selectedLandmark}

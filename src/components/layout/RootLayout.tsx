@@ -20,7 +20,7 @@ export function RootLayout() {
   }, [pathname, scrollToTop, refreshScrollTriggers]);
 
   return (
-    <div className="relative flex min-h-dvh flex-col bg-background text-text">
+    <div className="relative flex min-h-dvh flex-col overflow-x-clip bg-background text-text">
       <div className="plaster-overlay" aria-hidden="true" />
       <SkipToContent />
       <ScrollProgress />

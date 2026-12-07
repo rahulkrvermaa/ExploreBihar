@@ -92,7 +92,10 @@ export function PhotoParallax({
   }
 
   return (
-    <div ref={containerRef} className={`relative overflow-hidden bg-background ${className}`}>
+    <div
+      ref={containerRef}
+      className={`relative w-full max-w-full overflow-hidden bg-background ${className}`}
+    >
       <div ref={mediaRef} className="h-full w-full will-change-transform">
         <ResponsivePicture
           asset={asset}

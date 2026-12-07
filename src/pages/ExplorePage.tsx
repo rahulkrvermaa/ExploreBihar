@@ -40,7 +40,9 @@ export function ExplorePage() {
           return (
             <article key={chapter.id} id={chapter.slug} className="scroll-mt-24">
               <div className="grid items-start gap-8 lg:grid-cols-12">
-                <div className={`lg:col-span-7 ${isReversed ? 'lg:order-2' : 'lg:order-1'}`}>
+                <div
+                  className={`min-w-0 lg:col-span-7 ${isReversed ? 'lg:order-2' : 'lg:order-1'}`}
+                >
                   <HeritageFrame accent={accent} className="space-y-6">
                     <div>
                       <div className="flex flex-wrap items-center justify-between gap-3 border-b border-terracotta/30 pb-3">
@@ -161,7 +163,7 @@ export function ExplorePage() {
                 </div>
 
                 <div
-                  className={`space-y-5 lg:col-span-5 ${isReversed ? 'lg:order-1' : 'lg:order-2'}`}
+                  className={`min-w-0 space-y-5 lg:col-span-5 ${isReversed ? 'lg:order-1' : 'lg:order-2'}`}
                 >
                   <MediaPlaceholder
                     asset={primaryAsset}

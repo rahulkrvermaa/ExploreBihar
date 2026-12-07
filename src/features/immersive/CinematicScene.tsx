@@ -37,7 +37,7 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
       id={chapter ? `chapter-${chapter.id}` : scene.id}
       data-chapter-id={chapter?.id ?? ''}
       aria-labelledby={`${scene.id}-heading`}
-      className={`scroll-mt-20 border-b-2 border-terracotta ${
+      className={`scroll-mt-20 overflow-x-clip border-b-2 border-terracotta ${
         isWallMural ? 'bg-background' : 'bg-surface'
       }`}
     >
@@ -120,7 +120,7 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
                           desktopMotion={scene.desktopAnimation}
                           mobileMotion={scene.mobileAnimation}
                           sizes="(max-width: 768px) 100vw, 50vw"
-                          className="aspect-[16/9]"
+                          className="aspect-[16/9] w-full"
                         />
                         <SceneAttribution asset={extra} variant="folio-caption" />
                       </HeritageFrame>
@@ -140,7 +140,7 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
 
           <div className="grid items-center gap-10 lg:grid-cols-12">
             <DocumentaryTextReveal
-              className={`lg:col-span-5 ${scene.order % 2 === 0 ? 'lg:order-2' : 'lg:order-1'}`}
+              className={`min-w-0 lg:col-span-5 ${scene.order % 2 === 0 ? 'lg:order-2' : 'lg:order-1'}`}
             >
               <HeritageFrame
                 accent={scene.order % 3 === 0 ? 'indigo' : 'primary'}
@@ -196,19 +196,19 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
             </DocumentaryTextReveal>
 
             <div
-              className={`space-y-6 lg:col-span-7 ${
+              className={`min-w-0 space-y-6 lg:col-span-7 ${
                 scene.order % 2 === 0 ? 'lg:order-1' : 'lg:order-2'
               }`}
             >
               {primaryAsset ? (
-                <figure>
+                <figure className="min-w-0">
                   <HeritageFrame className="p-3 sm:p-4">
                     <PhotoParallax
                       asset={primaryAsset}
                       desktopMotion={scene.desktopAnimation}
                       mobileMotion={scene.mobileAnimation}
                       sizes="(max-width: 1024px) 100vw, 60vw"
-                      className="aspect-[16/10]"
+                      className="aspect-[16/10] w-full"
                     />
                     <SceneAttribution asset={primaryAsset} variant="folio-caption" />
                   </HeritageFrame>
@@ -223,14 +223,14 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
                     extra.type === 'video' ? (
                       <DocumentaryVideo key={extra.id} asset={extra} className="sm:col-span-2" />
                     ) : (
-                      <figure key={extra.id}>
+                      <figure key={extra.id} className="min-w-0">
                         <HeritageFrame className="p-2.5 sm:p-3">
                           <PhotoParallax
                             asset={extra}
                             desktopMotion={scene.desktopAnimation}
                             mobileMotion={scene.mobileAnimation}
                             sizes="(max-width: 768px) 100vw, 35vw"
-                            className="aspect-[4/3]"
+                            className="aspect-[4/3] w-full"
                           />
                           <SceneAttribution asset={extra} variant="folio-caption" />
                         </HeritageFrame>

@@ -125,7 +125,7 @@ export function HeroSection() {
         </div>
 
         {/* Coordinated Layer 3 & 4: Wall Typography + Textured Architectural Gateway Opening */}
-        <div className="relative z-10 mx-auto flex w-full max-w-[var(--container-max)] flex-1 flex-col items-center justify-center px-4 py-2 sm:px-8">
+        <div className="relative z-10 mx-auto flex w-full max-w-[var(--container-max)] flex-1 flex-col items-center justify-center px-4 pt-2 pb-28 will-change-transform sm:px-8 sm:py-2">
           <h1
             ref={titleRef}
             id="hero-heading"
@@ -142,7 +142,7 @@ export function HeroSection() {
           {/* Textured Heritage Cusped Gateway Frame + Deep Recessed Ganga View */}
           <div
             ref={gatewayRef}
-            className="relative mt-3 h-[47dvh] min-h-[290px] w-full max-w-[330px] origin-[50%_58%] will-change-transform sm:mt-4 sm:h-[57dvh] sm:max-w-[560px] lg:h-[61dvh] lg:max-w-[660px]"
+            className="relative mt-2.5 h-[37dvh] min-h-[225px] w-full max-w-[268px] origin-[50%_58%] will-change-transform sm:mt-4 sm:h-[57dvh] sm:max-w-[560px] lg:h-[61dvh] lg:max-w-[660px]"
           >
             {/* Authentic Ganga at Patna landscape recessed inside the archway opening */}
             {heroAsset && (

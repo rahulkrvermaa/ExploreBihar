@@ -50,13 +50,13 @@ export function AtlasPreviewSection() {
   return (
     <section
       aria-labelledby="atlas-preview-heading"
-      className="border-b-2 border-terracotta bg-background py-16 sm:py-24"
+      className="overflow-x-clip border-b-2 border-terracotta bg-background py-16 sm:py-24"
     >
       <div className="mx-auto max-w-[var(--container-max)] px-5 sm:px-8">
         <MithilaBorder variant="indigo" tradition="madhubani" className="mb-10" />
 
         <div className="grid items-center gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-5">
+          <div className="min-w-0 lg:col-span-5">
             <HeritageFrame accent="indigo">
               <p className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.2em] text-primary uppercase">
                 <Compass className="h-3.5 w-3.5" aria-hidden="true" />
@@ -96,7 +96,7 @@ export function AtlasPreviewSection() {
             </HeritageFrame>
           </div>
 
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <HeritageFrame accent="primary" className="p-4 sm:p-6">
               <Link
                 to="/atlas"
