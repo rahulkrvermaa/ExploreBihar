@@ -1,0 +1,426 @@
+import { ArrowLeft, Compass, ExternalLink, Landmark } from 'lucide-react';
+import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import { Link, useParams } from 'react-router-dom';
+import { HeritageFrame } from '@/components/heritage/HeritageFrame';
+import { HistoricalTimeline } from '@/components/heritage/HistoricalTimeline';
+import { MithilaBorder } from '@/components/heritage/MithilaBorder';
+import { PaintedDivider } from '@/components/heritage/PaintedDivider';
+import { SourcesList } from '@/components/heritage/SourcesList';
+import { ResponsivePicture } from '@/components/media/ResponsivePicture';
+import { CinematicButton } from '@/components/ui/CinematicButton';
+import { MediaPlaceholder } from '@/components/ui/MediaPlaceholder';
+import { getAssetById } from '@/data/assets';
+import { getChapterBySlug } from '@/data/chapters';
+import { getDistrictStoryBySlug } from '@/data/content/districts';
+import { getTimelineEventsByIds } from '@/data/content/timelines';
+import { getDistrictBySlug } from '@/data/districts';
+import { getLandmarkById } from '@/data/landmarks';
+import { useDocumentTitle } from '@/hooks/useDocumentTitle';
+import type { RegionalVariant } from '@/types/content';
+import type { Language } from '@/types';
+
+const VARIANT_STYLES: Record<
+  RegionalVariant,
+  {
+    border: 'madhubani' | 'manjusha' | 'sujani';
+    accent: 'primary' | 'secondary' | 'indigo';
+    frame: 'double' | 'sujani';
+  }
+> = {
+  'mithila-folio': { border: 'madhubani', accent: 'primary', frame: 'double' },
+  'magadha-chronicle': { border: 'madhubani', accent: 'secondary', frame: 'double' },
+  'anga-scroll': { border: 'manjusha', accent: 'indigo', frame: 'double' },
+  'heritage-ledger': { border: 'sujani', accent: 'primary', frame: 'sujani' },
+};
+
+export function DistrictDetailPage() {
+  const { slug = '' } = useParams<{ slug: string }>();
+  const { i18n, t } = useTranslation();
+  const lang: Language = i18n.language === 'hi' ? 'hi' : 'en';
+  const secondaryLang: Language = lang === 'hi' ? 'en' : 'hi';
+
+  const district = getDistrictBySlug(slug);
+  const story = getDistrictStoryBySlug(slug);
+  const galleryAssets = (district?.mediaAssetIds ?? [])
+    .map((id) => getAssetById(id))
+    .filter(
+      (asset): asset is NonNullable<typeof asset> =>
+        Boolean(asset) && asset?.verificationStatus === 'verified',
+    );
+  const [selectedAssetId, setSelectedAssetId] = useState<string | null>(null);
+
+  const activeAsset =
+    galleryAssets.find((asset) => asset.id === selectedAssetId) ?? galleryAssets[0];
+
+  useDocumentTitle(
+    district
+      ? `${district.name[lang]} | ${t('brand.name')}`
+      : `${t('districts.notFoundTitle')} | ${t('brand.name')}`,
+  );
+
+  if (!district) {
+    return (
+      <div className="mx-auto max-w-[var(--container-max)] px-5 pt-32 pb-24 text-center sm:px-8">
+        <HeritageFrame className="mx-auto max-w-2xl">
+          <p className="text-xs font-semibold tracking-[0.22em] text-primary uppercase">
+            {t('districts.eyebrow')}
+          </p>
+          <h1 className="font-display mt-4 text-[length:var(--text-h1)] text-text">
+            {t('districts.notFoundTitle')}
+          </h1>
+          <p className="mx-auto mt-4 max-w-lg text-sm text-text-muted">
+            {t('districts.notFoundBody', { slug })}
+          </p>
+          <div className="mt-8">
+            <CinematicButton
+              to="/districts"
+              variant="primary"
+              icon={<ArrowLeft className="h-4 w-4" />}
+            >
+              {t('districts.backToDistricts')}
+            </CinematicButton>
+          </div>
+        </HeritageFrame>
+      </div>
+    );
+  }
+
+  const variantStyle = story
+    ? VARIANT_STYLES[story.regionalVariant]
+    : VARIANT_STYLES['heritage-ledger'];
+  const events = story ? getTimelineEventsByIds(story.timelineEventIds) : [];
+  const landmarks = (story?.landmarkIds ?? [])
+    .map((id) => getLandmarkById(id))
+    .filter((lm): lm is NonNullable<typeof lm> => Boolean(lm));
+  const allSourceIds = [...(story?.sourceIds ?? []), ...events.flatMap((e) => e.sourceIds)];
+
+  return (
+    <div
+      data-regional-variant={story?.regionalVariant ?? 'heritage-ledger'}
+      className="mx-auto max-w-[var(--container-max)] px-5 pt-28 pb-24 sm:px-8 sm:pt-36"
+    >
+      <div className="flex flex-wrap items-center justify-between gap-4">
+        <Link
+          to="/districts"
+          className="inline-flex items-center gap-2 text-xs font-semibold tracking-[0.18em] text-primary uppercase transition-colors hover:text-text"
+        >
+          <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
+          <span>{t('districts.backToDistricts')}</span>
+        </Link>
+
+        <Link
+          to={`/atlas?district=${district.slug}`}
+          className="inline-flex items-center gap-2 border border-primary/40 bg-primary/10 px-3.5 py-1.5 text-xs font-semibold text-primary transition-colors hover:bg-primary/15"
+        >
+          <Compass className="h-3.5 w-3.5" aria-hidden="true" />
+          <span>{lang === 'hi' ? 'मानचित्र एटलस में देखें' : 'View in Heritage Atlas'}</span>
+        </Link>
+      </div>
+
+      <MithilaBorder tradition={variantStyle.border} className="mt-6" />
+
+      <div className="mt-8 grid gap-10 lg:grid-cols-12">
+        <div className="min-w-0 lg:col-span-7">
+          <HeritageFrame accent={variantStyle.accent} tradition={variantStyle.frame}>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="inline-block border border-terracotta/50 bg-background px-3 py-1 text-[11px] font-semibold tracking-wider text-primary uppercase">
+                {t(`chapters.status.${district.verificationStatus}`)}
+              </span>
+              {story && (
+                <span className="inline-block border border-primary/35 bg-primary/10 px-3 py-1 text-[11px] font-semibold tracking-wider text-primary uppercase">
+                  {story.regionalTraditionLabel[lang]}
+                </span>
+              )}
+            </div>
+
+            <h1 className="font-display mt-4 text-[length:var(--text-h1)] text-text">
+              {district.name[lang]}
+            </h1>
+            <p className="font-display mt-1 text-xl font-medium text-primary">
+              {district.name[secondaryLang]}
+            </p>
+            {story?.subtitle && (
+              <p className="mt-2 font-serif text-base italic text-text-muted">
+                {story.subtitle[lang]}
+              </p>
+            )}
+
+            <PaintedDivider className="my-5" />
+
+            <div className="border-l-2 border-primary bg-background/80 p-4 text-sm leading-relaxed text-text-muted">
+              {story
+                ? story.summary[lang]
+                : district.description
+                  ? district.description[lang]
+                  : t('districts.unpublishedNotice')}
+            </div>
+
+            <dl className="mt-8 grid gap-4 sm:grid-cols-2">
+              <div className="border-b border-terracotta/35 pb-3">
+                <dt className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">
+                  {t('districts.headquarters')}
+                </dt>
+                <dd className="mt-1.5 text-sm font-medium text-text">
+                  {district.headquarters
+                    ? district.headquarters[lang]
+                    : t('districts.notSpecified')}
+                </dd>
+              </div>
+              <div className="border-b border-terracotta/35 pb-3">
+                <dt className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">
+                  {t('districts.division')}
+                </dt>
+                <dd className="mt-1.5 text-sm font-medium text-text">
+                  {district.division ? district.division[lang] : t('districts.notSpecified')}
+                </dd>
+              </div>
+              <div className="border-b border-terracotta/35 pb-3">
+                <dt className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">
+                  {t('districts.coordinates')}
+                </dt>
+                <dd className="mt-1.5 font-mono text-xs text-text-muted">
+                  {district.coordinates
+                    ? `${district.coordinates.lat}, ${district.coordinates.lng}`
+                    : t('districts.notSpecified')}
+                </dd>
+              </div>
+              <div className="border-b border-terracotta/35 pb-3">
+                <dt className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">
+                  {t('districts.boundary')}
+                </dt>
+                <dd className="mt-1.5 text-sm text-text-muted">
+                  {district.boundaryRef ?? t('districts.notSpecified')}
+                </dd>
+              </div>
+            </dl>
+
+            {story && (
+              <div className="mt-8 space-y-5">
+                <section>
+                  <h2 className="font-display text-xl text-text">
+                    {lang === 'hi' ? 'ऐतिहासिक संदर्भ' : 'Historical Context'}
+                  </h2>
+                  <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                    {story.historicalContext[lang]}
+                  </p>
+                </section>
+                <section>
+                  <h2 className="font-display text-xl text-text">
+                    {lang === 'hi' ? 'भूगोल एवं प्रकृति' : 'Geography & Natural Landscape'}
+                  </h2>
+                  <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                    {story.geographyAndNature[lang]}
+                  </p>
+                </section>
+                <section>
+                  <h2 className="font-display text-xl text-text">
+                    {lang === 'hi' ? 'जीवित संस्कृति एवं परंपरा' : 'Living Culture & Heritage'}
+                  </h2>
+                  <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                    {story.livingCulture[lang]}
+                  </p>
+                </section>
+                {story.localFlavours && (
+                  <section>
+                    <h2 className="font-display text-xl text-text">
+                      {lang === 'hi' ? 'स्थानीय स्वाद' : 'Local Flavours'}
+                    </h2>
+                    <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                      {story.localFlavours[lang]}
+                    </p>
+                  </section>
+                )}
+                {story.placesToDiscover && (
+                  <section>
+                    <h2 className="font-display text-xl text-text">
+                      {lang === 'hi' ? 'खोजने योग्य स्थान' : 'Places to Discover'}
+                    </h2>
+                    <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                      {story.placesToDiscover[lang]}
+                    </p>
+                  </section>
+                )}
+                {story.districtToday && (
+                  <section>
+                    <h2 className="font-display text-xl text-text">
+                      {lang === 'hi' ? 'आज का ज़िला' : 'District Today'}
+                    </h2>
+                    <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                      {story.districtToday[lang]}
+                    </p>
+                  </section>
+                )}
+                {story.interactiveExperience && (
+                  <section className="border border-primary/35 bg-primary/5 p-4">
+                    <h2 className="font-display text-lg text-primary">
+                      {lang === 'hi' ? 'इंटरैक्टिव 3D अनुभव' : 'Interactive Experience'}
+                    </h2>
+                    <p className="mt-1.5 text-sm leading-relaxed text-text-muted">
+                      {story.interactiveExperience[lang]}
+                    </p>
+                    <Link
+                      to="/heritage/3d-manokamna-darbhanga-candidate/3d"
+                      className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-primary uppercase hover:underline"
+                    >
+                      <span>
+                        {lang === 'hi' ? 'मनोकामना मंदिर 3D देखें →' : 'Open Manokamna Temple 3D →'}
+                      </span>
+                    </Link>
+                  </section>
+                )}
+              </div>
+            )}
+
+            {landmarks.length > 0 && (
+              <div className="mt-8">
+                <h2 className="text-xs font-semibold tracking-[0.18em] text-primary uppercase">
+                  {lang === 'hi' ? 'सत्यापित धरोहर स्थल' : 'Verified Heritage Landmarks'}
+                </h2>
+                <div className="mt-3 flex flex-wrap gap-2.5">
+                  {landmarks.map((lm) => (
+                    <Link
+                      key={lm.id}
+                      to={`/heritage/${lm.id}`}
+                      className="inline-flex items-center gap-1.5 border border-primary/40 bg-primary/5 px-3.5 py-2 text-xs font-medium text-primary transition-colors hover:bg-primary/15"
+                    >
+                      <Landmark className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>{lm.name[lang]}</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
+            )}
+
+            {district.relatedChapterSlugs.length > 0 ? (
+              <div className="mt-8">
+                <h2 className="text-xs font-semibold tracking-[0.18em] text-primary uppercase">
+                  {t('districts.relatedChapters')}
+                </h2>
+                <div className="mt-3 flex flex-wrap gap-2.5">
+                  {district.relatedChapterSlugs.map((chapterSlug) => {
+                    const chapter = getChapterBySlug(chapterSlug);
+                    return (
+                      <Link
+                        key={chapterSlug}
+                        to={`/explore/${chapterSlug}`}
+                        className="border border-terracotta/50 bg-background px-3.5 py-2 text-xs font-medium text-text transition-colors hover:border-primary hover:text-primary"
+                      >
+                        {chapter ? `${chapter.sequence} — ${chapter.title[lang]}` : chapterSlug}
+                      </Link>
+                    );
+                  })}
+                </div>
+              </div>
+            ) : null}
+
+            <div className="mt-8 border-t border-terracotta/35 pt-6">
+              <h2 className="text-xs font-semibold tracking-[0.18em] text-primary uppercase">
+                {t('districts.sources')}
+              </h2>
+              <ul className="mt-3 space-y-2 text-xs text-text-muted">
+                {story && (
+                  <li>
+                    <a
+                      href={story.officialWebsiteUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 font-medium text-primary underline decoration-terracotta/50 underline-offset-4 hover:text-text"
+                    >
+                      <span>
+                        {lang === 'hi'
+                          ? `${district.name.hi} आधिकारिक ज़िला पोर्टल`
+                          : `${district.name.en} Official District Portal`}
+                      </span>
+                      <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                    </a>
+                  </li>
+                )}
+                {district.sources.map((src) => (
+                  <li key={src.url}>
+                    <a
+                      href={src.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 underline decoration-terracotta/50 underline-offset-4 transition-colors hover:text-primary"
+                    >
+                      <span>
+                        {src.title} ({src.organization})
+                      </span>
+                      <ExternalLink className="h-3 w-3" aria-hidden="true" />
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </HeritageFrame>
+        </div>
+
+        <div className="min-w-0 space-y-5 lg:col-span-5">
+          <MediaPlaceholder
+            asset={activeAsset}
+            title={
+              activeAsset
+                ? activeAsset.title[lang]
+                : `${district.name[lang]} — ${t('districts.mediaAssets')}`
+            }
+            note={t('placeholder.noMedia')}
+            locationLabel={activeAsset?.actualLocation ?? `${district.name.en}, Bihar`}
+            aspectRatio="4/3"
+            priority
+          />
+
+          {galleryAssets.length > 1 && (
+            <div className="border border-terracotta/45 bg-surface/90 p-4">
+              <div className="mb-3 flex items-center justify-between gap-2 border-b border-terracotta/30 pb-2">
+                <h2 className="text-xs font-semibold tracking-[0.18em] text-primary uppercase">
+                  {lang === 'hi'
+                    ? `${district.name.hi} के प्रमुख स्थल (${galleryAssets.length})`
+                    : `Places & Landscapes (${galleryAssets.length})`}
+                </h2>
+                <span className="font-mono text-[11px] text-text-muted">
+                  {lang === 'hi' ? 'चुनें' : 'Select view'}
+                </span>
+              </div>
+
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-2">
+                {galleryAssets.map((asset) => {
+                  const isActive = activeAsset?.id === asset.id;
+                  return (
+                    <button
+                      key={asset.id}
+                      type="button"
+                      onClick={() => setSelectedAssetId(asset.id)}
+                      aria-pressed={isActive}
+                      className={`group overflow-hidden border text-left transition-all ${
+                        isActive
+                          ? 'border-primary ring-2 ring-primary/30'
+                          : 'border-terracotta/40 hover:border-primary/70'
+                      }`}
+                    >
+                      <div className="aspect-[4/3] w-full overflow-hidden bg-background">
+                        <ResponsivePicture
+                          asset={asset}
+                          lang={lang}
+                          className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
+                        />
+                      </div>
+                      <p className="line-clamp-2 px-2.5 py-2 text-[11px] font-medium leading-snug text-text">
+                        {asset.title[lang]}
+                      </p>
+                    </button>
+                  );
+                })}
+              </div>
+            </div>
+          )}
+        </div>
+      </div>
+
+      {events.length > 0 && <HistoricalTimeline events={events} lang={lang} />}
+      {allSourceIds.length > 0 && <SourcesList sourceIds={allSourceIds} lang={lang} />}
+    </div>
+  );
+}
+
+export default DistrictDetailPage;

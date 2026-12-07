@@ -1,0 +1,265 @@
+import type { Heritage3DExperience } from '@/types/content';
+
+export const HERITAGE_3D_EXPERIENCES: Heritage3DExperience[] = [
+  {
+    id: '3d-manokamna-darbhanga-candidate',
+    landmarkId: 'district-darbhanga',
+    districtId: 'district-darbhanga',
+    title: {
+      en: 'Manokamna Temple (Darbhanga) — Oct 2023 Photogrammetry Scan',
+      hi: 'मनोकामना मंदिर (दरभंगा) — अक्टूबर 2023 फोटोग्रामेट्री 3D स्कैन',
+    },
+    description: {
+      en: 'Authentic October 7, 2023 photogrammetry reconstruction of Manokamna Temple in Darbhanga, Bihar, built from 161 contributed photographs by Project Tirtha (NISER SMLab). Loaded locally in private noncommercial development mode only.',
+      hi: 'प्रोजेक्ट तीर्थ (नाइसर एसएमलैब) द्वारा 7 अक्टूबर 2023 को 161 छायाचित्रों से निर्मित दरभंगा के मनोकामना मंदिर का वास्तविक फोटोग्रामेट्री पुनर्निर्माण। केवल निजी गैर-व्यावसायिक विकास मोड में स्थानीय रूप से लोड किया जाता है।',
+    },
+    captureMethod: 'Photogrammetry from 161 contributed photographs',
+    captureTechnology:
+      'Crowdsourced Photogrammetry (NISER SMLab Project Tirtha, gltfpack + KTX2/Meshopt)',
+    reconstructionDate: '2023-10-07',
+    reconstructionIdentifier: 'ARK: 74218/t149vcjvb2vdzxpt76g',
+    modelFormat: 'GLB (glTF 2.0 Binary, EXT_meshopt_compression + KHR_texture_basisu)',
+    modelPath: '/assets/models/manokamna-temple-oct2023.glb',
+    modelSizeBytes: 16300224,
+    fileSize: '16.30 MB',
+    modelChecksumSha256: '3439fb14ea3e63f68f04cc4614d10e00ba9012f6526bd7cf4b03597d058aa224',
+    checksum: '3439fb14ea3e63f68f04cc4614d10e00ba9012f6526bd7cf4b03597d058aa224',
+    modelSource:
+      'https://smlab.niser.ac.in/project/tirtha/site/AH6T7ixwWgpCRqc3/India__Bihar__Darbhanga__Manokamna_Temple/',
+    originalSource:
+      'https://smlab.niser.ac.in/project/tirtha/static/models/AH6T7ixwWgpCRqc3/published/AH6T7ixwWgpCRqc3_Y99xoqT68kaUCYMZ.glb',
+    creator: 'Project Tirtha Contributors (NISER SMLab)',
+    attribution:
+      'Project Tirtha Contributors (NISER SMLab) — ARK: 74218/t149vcjvb2vdzxpt76g (161 photographs)',
+    license: 'CC BY-NC-ND 4.0',
+    originalLicence: 'CC BY-NC-ND 4.0 (Project Tirtha oEmbed also notes CC BY-NC-SA 4.0)',
+    licenseUrl: 'https://creativecommons.org/licenses/by-nc-nd/4.0/',
+    permissionStatus: 'approved',
+    developmentOnly: false,
+    commercialUseAllowed: false,
+    publicDistributionAllowed: true,
+    derivativeDistributionAllowed: false,
+    acquisitionMethod: 'Project Tirtha API v1 static archive download (unmodified bytes)',
+    provenanceStatus: 'verified',
+    modificationRestrictions: {
+      en: 'Private noncommercial development only. Original GLB bytes preserved (no decimation, recoloring, or public redistribution).',
+      hi: 'केवल निजी गैर-व्यावसायिक विकास हेतु। मूल GLB फ़ाइल बिना किसी संशोधन या सार्वजनिक वितरण के सुरक्षित रखी गई है।',
+    },
+    previewAssetId: 'img-darbhanga-raj-archive',
+    cameraConfig: { position: [2.65, 1.4, 7.2], target: [2.65, 0.11, 0.35], fov: 50 },
+    cameraPresets: [
+      {
+        id: 'overall',
+        label: { en: 'Overall Structure', hi: 'समग्र संरचना' },
+        position: [2.65, 1.4, 7.2],
+        target: [2.65, 0.11, 0.35],
+        fov: 50,
+      },
+      {
+        id: 'front',
+        label: { en: 'Front Surface', hi: 'सम्मुख सतह' },
+        position: [2.65, 0.45, 5.8],
+        target: [2.65, 0.15, 0.35],
+        fov: 46,
+      },
+      {
+        id: 'side',
+        label: { en: 'Side View', hi: 'पार्श्व दृश्य' },
+        position: [7.6, 0.9, 0.35],
+        target: [2.65, 0.15, 0.35],
+        fov: 48,
+      },
+      {
+        id: 'elevated',
+        label: { en: 'Elevated View', hi: 'ऊपरी दृश्य' },
+        position: [5.8, 4.6, 5.2],
+        target: [2.65, 0.11, 0.35],
+        fov: 48,
+      },
+    ],
+    coordinateSystemNote: {
+      en: 'GLB quantized mesh bounds X[-0.50..5.80], Y[-2.42..2.64], Z[-2.06..2.76] in photogrammetry model units; not surveyed architectural metres.',
+      hi: 'फोटोग्रामेट्री मॉडल इकाइयों में सीमा X[-0.50..5.80], Y[-2.42..2.64], Z[-2.06..2.76]; यह सर्वेक्षित मीटर माप नहीं है।',
+    },
+    hotspots: [
+      {
+        id: 'manokamna-front-surface',
+        position: [2.65, 0.2, 2.3],
+        cameraPresetId: 'front',
+        label: { en: 'Front surface', hi: 'सम्मुख सतह' },
+        description: {
+          en: 'Visible front elevation captured across the 161-photograph Project Tirtha reconstruction.',
+          hi: 'प्रोजेक्ट तीर्थ के 161 छायाचित्रों से प्राप्त दृश्य सम्मुख भाग।',
+        },
+        sourceReference: 'Project Tirtha ARK: 74218/t149vcjvb2vdzxpt76g',
+        visible: true,
+      },
+      {
+        id: 'manokamna-upper-section',
+        position: [2.65, 2.0, 0.35],
+        cameraPresetId: 'elevated',
+        label: { en: 'Upper visible section', hi: 'ऊपरी दृश्य भाग' },
+        description: {
+          en: 'Upper structural spire and roof geometry preserved in the unedited October 2023 GLB.',
+          hi: 'अक्टूबर 2023 के मूल GLB में संरक्षित ऊपरी शिखर एवं छत की ज्यामिति।',
+        },
+        sourceReference: 'Project Tirtha ARK: 74218/t149vcjvb2vdzxpt76g',
+        visible: true,
+      },
+      {
+        id: 'manokamna-side-view',
+        position: [5.1, 0.25, 0.35],
+        cameraPresetId: 'side',
+        label: { en: 'Side view', hi: 'पार्श्व दृश्य' },
+        description: {
+          en: 'Lateral profile showing photogrammetry surface continuity and ground-level capture boundaries.',
+          hi: 'पार्श्व दृश्य जो फोटोग्रामेट्री सतह और संकलन सीमाओं को दर्शाता है।',
+        },
+        sourceReference: 'Project Tirtha ARK: 74218/t149vcjvb2vdzxpt76g',
+        visible: true,
+      },
+    ],
+    reconstructionLimitations: {
+      en: 'Quantized photogrammetry mesh from 161 ground-level photographs; some upper/occluded surfaces contain minor capture gaps and are preserved unmodified.',
+      hi: 'भूमि स्तर के 161 छायाचित्रों से निर्मित फोटोग्रामेट्री मॉडल; कुछ ऊपरी/अवरुद्ध भागों में स्वाभाविक संकलन रिक्तियाँ हैं जिन्हें बिना बदले रखा गया है।',
+    },
+    publicationStatus: 'available',
+    verificationStatus: 'approved',
+  },
+  {
+    id: '3d-manokamna-darbhanga-splat-candidate',
+    landmarkId: 'district-darbhanga',
+    districtId: 'district-darbhanga',
+    title: {
+      en: 'Manokamna Temple (Darbhanga) — Sep 2024 Gaussian Splatting Candidate',
+      hi: 'मनोकामना मंदिर (दरभंगा) — सितंबर 2024 गॉसियन स्प्लैटिंग संभावित मॉडल',
+    },
+    description: {
+      en: 'Separate September 24, 2024 Gaussian Splatting reconstruction (34.93 MB PlayCanvas compressed.ply, ARK: 74218/t1jrcvvxjx1n21jnqwb) by Project Tirtha. Tracked separately from the October 2023 GLB mesh.',
+      hi: 'प्रोजेक्ट तीर्थ द्वारा 24 सितंबर 2024 को निर्मित अलग गॉसियन स्प्लैटिंग पुनर्निर्माण (34.93 MB compressed.ply)। यह अक्टूबर 2023 के GLB मॉडल से भिन्न है।',
+    },
+    captureMethod: '3D Gaussian Splatting from 161 photographs',
+    captureTechnology: 'Project Tirtha Gaussian Splatting Pipeline (PlayCanvas compressed.ply)',
+    reconstructionDate: '2024-09-24',
+    reconstructionIdentifier: 'ARK: 74218/t1jrcvvxjx1n21jnqwb',
+    modelFormat: 'PlayCanvas compressed.ply (2,145,109 splats)',
+    modelPath: '/assets/splats/manokamna-temple-sep2024.compressed.ply',
+    modelSizeBytes: 34925764,
+    fileSize: '34.93 MB',
+    modelChecksumSha256: '37e6768f1e43ef7b4573f83ef3d3991ff4d967c0cb7322f2dca04e83fe507634',
+    checksum: '37e6768f1e43ef7b4573f83ef3d3991ff4d967c0cb7322f2dca04e83fe507634',
+    modelSource:
+      'https://smlab.niser.ac.in/project/tirtha/site/AH6T7ixwWgpCRqc3/India__Bihar__Darbhanga__Manokamna_Temple/',
+    originalSource:
+      'https://smlab.niser.ac.in/project/tirtha/static/models/AH6T7ixwWgpCRqc3/published/AH6T7ixwWgpCRqc3_9KkHx2RDmZUsdPnF.compressed.ply',
+    creator: 'Project Tirtha Contributors (NISER SMLab)',
+    attribution:
+      'Project Tirtha Contributors (NISER SMLab) — ARK: 74218/t1jrcvvxjx1n21jnqwb (161 photographs)',
+    license: 'CC BY-NC-SA 4.0',
+    originalLicence: 'CC BY-NC-SA 4.0 (Project Tirtha oEmbed)',
+    licenseUrl: 'https://creativecommons.org/licenses/by-nc-sa/4.0/',
+    permissionStatus: 'approved',
+    developmentOnly: false,
+    commercialUseAllowed: false,
+    publicDistributionAllowed: true,
+    derivativeDistributionAllowed: false,
+    acquisitionMethod: 'Project Tirtha API v1 static archive download (unmodified .compressed.ply)',
+    provenanceStatus: 'verified',
+    modificationRestrictions: {
+      en: 'Private noncommercial development only. Original PlayCanvas compressed.ply bytes preserved unmodified.',
+      hi: 'केवल निजी गैर-व्यावसायिक विकास हेतु। मूल compressed.ply फ़ाइल बिना किसी संशोधन के सुरक्षित रखी गई है।',
+    },
+    previewAssetId: 'img-darbhanga-raj-archive',
+    cameraConfig: { position: [0.28, -1.34, 0.17], target: [0, 1.33, -0.14], fov: 60 },
+    cameraPresets: [
+      {
+        id: 'splat-front',
+        label: { en: 'Temple Approach', hi: 'मंदिर प्रवेश दृश्य' },
+        position: [0.28, -1.34, 0.17],
+        target: [0, 1.33, -0.14],
+        fov: 60,
+      },
+      {
+        id: 'splat-side',
+        label: { en: 'Lateral Splat View', hi: 'पार्श्व स्प्लैट दृश्य' },
+        position: [2.2, 0.4, 0.4],
+        target: [0, 1.33, -0.14],
+        fov: 58,
+      },
+    ],
+    coordinateSystemNote: {
+      en: 'PlayCanvas compressed.ply Gaussian Splatting radiance coordinates (2,145,109 splats) with Project Tirtha Z-up camera orientation.',
+      hi: 'प्रोजेक्ट तीर्थ के Z-अप कैमरा अभिविन्यास के साथ PlayCanvas compressed.ply गॉसियन स्प्लैट निर्देशांक।',
+    },
+    hotspots: [],
+    reconstructionLimitations: {
+      en: 'Photorealistic 3D Gaussian Splatting capture from 161 photographs; peripheral regions outside camera coverage soften naturally.',
+      hi: '161 छायाचित्रों से निर्मित गॉसियन स्प्लैटिंग दृश्य; कैमरा सीमा से बाहर के किनारे स्वाभाविक रूप से धुंधले होते हैं।',
+    },
+    publicationStatus: 'available',
+    verificationStatus: 'approved',
+  },
+  {
+    id: '3d-nalanda-slot',
+    landmarkId: 'lm-nalanda-mahavihara',
+    districtId: 'district-nalanda',
+    title: {
+      en: 'Nalanda Mahavihara — Reserved 3D Heritage Slot',
+      hi: 'नालंदा महाविहार — आरक्षित 3D धरोहर स्थान',
+    },
+    description: {
+      en: 'No direct unauthenticated GLB download is available for Nalanda Mahavihara. A Scaniverse scan of a Nalanda monastery room exists on Sketchfab (truth-seeker, CC BY-NC-SA, 196,166 vertices) and requires authenticated Sketchfab download or official embed.',
+      hi: 'नालंदा महाविहार का सीधा बिना-लॉगिन GLB डाउनलोड उपलब्ध नहीं है। Sketchfab पर स्कैनिवर्स द्वारा निर्मित नालंदा मठ कक्ष का स्कैन (CC BY-NC-SA) उपलब्ध है।',
+    },
+    captureMethod: 'Scaniverse scan cataloged externally on Sketchfab',
+    captureTechnology: 'Scaniverse Mobile Scan (External Sketchfab Reference)',
+    reconstructionDate: null,
+    reconstructionIdentifier: 'Sketchfab: 87ca44d0d4f34879b54b4fafe067fe0c',
+    modelFormat: 'GLB (External Sketchfab — Auth Required)',
+    modelPath: null,
+    modelSizeBytes: null,
+    fileSize: null,
+    modelChecksumSha256: null,
+    checksum: null,
+    modelSource: 'https://sketchfab.com/3d-models/87ca44d0d4f34879b54b4fafe067fe0c',
+    originalSource: 'https://sketchfab.com/3d-models/87ca44d0d4f34879b54b4fafe067fe0c',
+    creator: 'truth-seeker (Sketchfab)',
+    attribution: 'truth-seeker via Sketchfab (Scaniverse capture, CC BY-NC-SA)',
+    license: 'CC BY-NC-SA 4.0',
+    originalLicence: 'CC BY-NC-SA 4.0',
+    licenseUrl: 'https://creativecommons.org/licenses/by-nc-sa/4.0/',
+    permissionStatus: 'awaiting-permission',
+    developmentOnly: false,
+    commercialUseAllowed: false,
+    publicDistributionAllowed: true,
+    derivativeDistributionAllowed: false,
+    acquisitionMethod: 'Sketchfab API v3 verified; download requires user authentication',
+    provenanceStatus: 'candidate',
+    modificationRestrictions: {
+      en: 'Sketchfab download requires authenticated session; authentication is never bypassed. Authentic Nalanda photographs remain displayed.',
+      hi: 'Sketchfab डाउनलोड के लिए लॉगिन आवश्यक है; प्रमाणीकरण को कभी बायपास नहीं किया जाता। वास्तविक छायाचित्र प्रदर्शित हैं।',
+    },
+    previewAssetId: 'img-nalanda-mahavihara',
+    cameraConfig: { position: [-6, 8, 18], target: [0, 1, 0], fov: 40 },
+    cameraPresets: [],
+    coordinateSystemNote: {
+      en: 'No local geometry loaded.',
+      hi: 'कोई स्थानीय ज्यामिति लोड नहीं है।',
+    },
+    hotspots: [],
+    reconstructionLimitations: {
+      en: 'No local 3D mesh is bundled yet; authentic archaeological photographs remain displayed.',
+      hi: 'अभी कोई स्थानीय 3D मॉडल संलग्न नहीं है; वास्तविक पुरातात्विक छायाचित्र प्रदर्शित हैं।',
+    },
+    publicationStatus: 'unavailable',
+    verificationStatus: 'planned',
+  },
+];
+
+export function get3DExperienceById(id: string): Heritage3DExperience | undefined {
+  return HERITAGE_3D_EXPERIENCES.find((exp) => exp.id === id);
+}
+
+export function get3DExperienceByLandmarkId(landmarkId: string): Heritage3DExperience | undefined {
+  return HERITAGE_3D_EXPERIENCES.find((exp) => exp.landmarkId === landmarkId);
+}

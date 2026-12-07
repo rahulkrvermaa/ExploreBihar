@@ -1,0 +1,190 @@
+import { CHAPTERS } from '@/data/chapters';
+import type { CinematicSceneConfig } from '@/types';
+
+function chapterById(id: string) {
+  const found = CHAPTERS.find((c) => c.id === id);
+  if (!found) {
+    throw new Error(`Missing chapter "${id}" referenced by scenes.ts`);
+  }
+  return found;
+}
+
+const ch01 = chapterById('discover-bihar');
+const ch02 = chapterById('the-land-and-its-people');
+const ch03 = chapterById('ancient-knowledge-and-civilization');
+const ch04 = chapterById('the-land-of-enlightenment');
+const ch05 = chapterById('timeless-architecture');
+const ch06 = chapterById('natural-bihar');
+const ch07 = chapterById('living-culture');
+const ch08 = chapterById('bihar-today');
+
+export const CINEMATIC_SCENES: CinematicSceneConfig[] = [
+  {
+    id: 'scene-01-opening-wall',
+    order: 1,
+    chapterId: null,
+    environment: 'wall',
+    mediaAssetIds: [],
+    heading: { en: 'Aapan Bihar', hi: 'आपन बिहार' },
+    description: {
+      en: 'A traditional hand-painted mud wall welcoming visitors into the documentary archive of Bihar.',
+      hi: 'बिहार के वृत्तचित्र संग्रहालय में आगंतुकों का स्वागत करती एक पारंपरिक हस्त-चित्रित ग्राम भित्ति।',
+    },
+    transitionType: 'wall-opening',
+    desktopAnimation: { scaleFrom: 1, scaleTo: 1.04, parallaxY: 0, scrub: 0.8 },
+    mobileAnimation: { scaleFrom: 1, scaleTo: 1.01, parallaxY: 0, scrub: false },
+    scrollDurationVh: 100,
+    attributionConfig: { showInline: false, variant: 'folio-caption' },
+    reducedMotionConfig: { mode: 'static' },
+  },
+  {
+    id: 'scene-02-heritage-gateway',
+    order: 2,
+    chapterId: null,
+    environment: 'hybrid',
+    mediaAssetIds: ['img-golghar-patna'],
+    heading: {
+      en: 'Through the Painted Gateway',
+      hi: 'चित्रित तोरण द्वार से प्रवेश',
+    },
+    description: {
+      en: 'Original digital archway decoration opening from the village wall into real documentary photography of Bihar.',
+      hi: 'ग्राम भित्ति के सजावटी तोरण द्वार से बिहार के वास्तविक वृत्तचित्र छायाचित्रों की ओर संक्रमण।',
+    },
+    transitionType: 'gateway-mask',
+    desktopAnimation: { scaleFrom: 0.94, scaleTo: 1.06, parallaxY: -18, scrub: 0.9 },
+    mobileAnimation: { scaleFrom: 1, scaleTo: 1.02, parallaxY: 0, scrub: false },
+    scrollDurationVh: 95,
+    attributionConfig: { showInline: true, variant: 'overlay-pill' },
+    reducedMotionConfig: { mode: 'crossfade' },
+  },
+  {
+    id: 'scene-03-discover-bihar',
+    order: 3,
+    chapterId: ch01.id,
+    environment: 'documentary',
+    mediaAssetIds: ['img-ganga-patna-hero'],
+    heading: ch01.title,
+    description: ch01.description,
+    transitionType: 'full-bleed-zoom',
+    desktopAnimation: { scaleFrom: 1, scaleTo: 1.05, parallaxY: -24, scrub: 1 },
+    mobileAnimation: { scaleFrom: 1, scaleTo: 1.02, parallaxY: -8, scrub: false },
+    scrollDurationVh: 90,
+    attributionConfig: { showInline: true, variant: 'overlay-pill' },
+    reducedMotionConfig: { mode: 'static' },
+  },
+  {
+    id: 'scene-04-land-and-people',
+    order: 4,
+    chapterId: ch02.id,
+    environment: 'hybrid',
+    mediaAssetIds: ['img-kaimur-agriculture'],
+    heading: ch02.title,
+    description: ch02.description,
+    transitionType: 'asymmetric-folio',
+    desktopAnimation: { scaleFrom: 1, scaleTo: 1.04, parallaxY: -20, scrub: 0.8 },
+    mobileAnimation: { scaleFrom: 1, scaleTo: 1, parallaxY: 0, scrub: false },
+    scrollDurationVh: 85,
+    attributionConfig: { showInline: true, variant: 'folio-caption' },
+    reducedMotionConfig: { mode: 'static' },
+  },
+  {
+    id: 'scene-05-ancient-knowledge',
+    order: 5,
+    chapterId: ch03.id,
+    environment: 'documentary',
+    mediaAssetIds: ['img-nalanda-mahavihara', 'img-vikramshila-bhagalpur'],
+    heading: ch03.title,
+    description: ch03.description,
+    transitionType: 'gallery-sequence',
+    desktopAnimation: { scaleFrom: 1, scaleTo: 1.045, parallaxY: -22, scrub: 1 },
+    mobileAnimation: { scaleFrom: 1, scaleTo: 1.01, parallaxY: 0, scrub: false },
+    scrollDurationVh: 95,
+    attributionConfig: { showInline: true, variant: 'folio-caption' },
+    reducedMotionConfig: { mode: 'static' },
+  },
+  {
+    id: 'scene-06-enlightenment',
+    order: 6,
+    chapterId: ch04.id,
+    environment: 'documentary',
+    mediaAssetIds: [
+      'img-mahabodhi-bodhgaya',
+      'img-vaishali-stupa-pillar',
+      'vid-rajgir-ajatsatru-stupa',
+    ],
+    heading: ch04.title,
+    description: ch04.description,
+    transitionType: 'calm-contemplation',
+    desktopAnimation: { scaleFrom: 1, scaleTo: 1.035, parallaxY: -16, scrub: 1.2 },
+    mobileAnimation: { scaleFrom: 1, scaleTo: 1, parallaxY: 0, scrub: false },
+    scrollDurationVh: 100,
+    attributionConfig: { showInline: true, variant: 'folio-caption' },
+    reducedMotionConfig: { mode: 'static' },
+  },
+  {
+    id: 'scene-07-timeless-architecture',
+    order: 7,
+    chapterId: ch05.id,
+    environment: 'hybrid',
+    mediaAssetIds: ['img-sher-shah-suri-sasaram', 'img-golghar-patna', 'img-munger-fort'],
+    heading: ch05.title,
+    description: ch05.description,
+    transitionType: 'architectural-detail',
+    desktopAnimation: { scaleFrom: 1, scaleTo: 1.04, parallaxY: -20, scrub: 0.9 },
+    mobileAnimation: { scaleFrom: 1, scaleTo: 1, parallaxY: 0, scrub: false },
+    scrollDurationVh: 90,
+    attributionConfig: { showInline: true, variant: 'folio-caption' },
+    reducedMotionConfig: { mode: 'static' },
+  },
+  {
+    id: 'scene-08-natural-bihar',
+    order: 8,
+    chapterId: ch06.id,
+    environment: 'documentary',
+    mediaAssetIds: ['img-kanwar-lake-begusarai', 'img-kakolat-waterfall-nawada'],
+    heading: ch06.title,
+    description: ch06.description,
+    transitionType: 'full-bleed-zoom',
+    desktopAnimation: { scaleFrom: 1, scaleTo: 1.04, parallaxY: -18, scrub: 1 },
+    mobileAnimation: { scaleFrom: 1, scaleTo: 1, parallaxY: 0, scrub: false },
+    scrollDurationVh: 85,
+    attributionConfig: { showInline: true, variant: 'overlay-pill' },
+    reducedMotionConfig: { mode: 'static' },
+  },
+  {
+    id: 'scene-09-living-culture',
+    order: 9,
+    chapterId: ch07.id,
+    environment: 'wall',
+    mediaAssetIds: [
+      'img-madhubani-painting',
+      'img-manjusha-art',
+      'img-tikuli-art',
+      'img-chhath-puja-bihar',
+    ],
+    heading: ch07.title,
+    description: ch07.description,
+    transitionType: 'living-mural',
+    desktopAnimation: { scaleFrom: 1, scaleTo: 1.03, parallaxY: -14, scrub: 0.8 },
+    mobileAnimation: { scaleFrom: 1, scaleTo: 1, parallaxY: 0, scrub: false },
+    scrollDurationVh: 90,
+    attributionConfig: { showInline: true, variant: 'folio-caption' },
+    reducedMotionConfig: { mode: 'static' },
+  },
+  {
+    id: 'scene-10-bihar-today',
+    order: 10,
+    chapterId: ch08.id,
+    environment: 'hybrid',
+    mediaAssetIds: ['img-marine-drive-patna'],
+    heading: ch08.title,
+    description: ch08.description,
+    transitionType: 'modern-transition',
+    desktopAnimation: { scaleFrom: 1, scaleTo: 1.04, parallaxY: -16, scrub: 0.8 },
+    mobileAnimation: { scaleFrom: 1, scaleTo: 1, parallaxY: 0, scrub: false },
+    scrollDurationVh: 85,
+    attributionConfig: { showInline: true, variant: 'folio-caption' },
+    reducedMotionConfig: { mode: 'static' },
+  },
+];

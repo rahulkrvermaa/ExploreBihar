@@ -1,0 +1,37 @@
+:root {
+  /* Aapan Bihar — Mud-Wall, Maroon, Mustard & Parchment Palette */
+  --color-background: #e5d2af;
+  --color-surface: #f5ebd8;
+  --color-primary: #8a2c26;
+  --color-maroon: #6e1f1b;
+  --color-secondary: #345544;
+  --color-accent: #d19a2a;
+  --color-indigo: #314d70;
+  --color-terracotta: #b66a43;
+  --color-text: #2b1e16;
+  --color-text-muted: #584233;
+  --color-border: #b66a43;
+  --color-border-subtle: rgba(182, 106, 67, 0.36);
+
+  /* Typography */
+  --font-display-en: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-body-en: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display-hi: 'Noto Serif Devanagari', 'Cormorant Garamond', serif;
+  --font-body-hi: 'Noto Sans Devanagari', 'Inter', system-ui, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-hero: clamp(2.75rem, 6.2vw, 5.5rem);
+  --text-h1: clamp(2.15rem, 4.5vw, 3.65rem);
+  --text-h2: clamp(1.65rem, 3vw, 2.45rem);
+  --text-h3: clamp(1.25rem, 2vw, 1.65rem);
+  --text-lead: clamp(1.0625rem, 1.35vw, 1.25rem);
+  --text-body: clamp(0.95rem, 1vw, 1.0625rem);
+  --text-caption: clamp(0.75rem, 0.9vw, 0.875rem);
+
+  /* Layout & Spacing */
+  --nav-height: 4.5rem;
+  --container-max: 82rem;
+
+  /* Motion */
+  --ease-heritage: cubic-bezier(0.22, 1, 0.36, 1);
+}

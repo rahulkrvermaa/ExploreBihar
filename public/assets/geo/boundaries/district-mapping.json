@@ -1,0 +1,268 @@
+[
+  {
+    "slug": "araria",
+    "districtId": "district-araria",
+    "sourceDistrictName": "Araria",
+    "censusCode": 209,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "arwal",
+    "districtId": "district-arwal",
+    "sourceDistrictName": "Arwal",
+    "censusCode": 240,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "aurangabad",
+    "districtId": "district-aurangabad",
+    "sourceDistrictName": "Aurangabad",
+    "censusCode": 235,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "banka",
+    "districtId": "district-banka",
+    "sourceDistrictName": "Banka",
+    "censusCode": 225,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "begusarai",
+    "districtId": "district-begusarai",
+    "sourceDistrictName": "Begusarai",
+    "censusCode": 222,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "bhagalpur",
+    "districtId": "district-bhagalpur",
+    "sourceDistrictName": "Bhagalpur",
+    "censusCode": 224,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "bhojpur",
+    "districtId": "district-bhojpur",
+    "sourceDistrictName": "Bhojpur",
+    "censusCode": 231,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "buxar",
+    "districtId": "district-buxar",
+    "sourceDistrictName": "Buxar",
+    "censusCode": 232,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "darbhanga",
+    "districtId": "district-darbhanga",
+    "sourceDistrictName": "Darbhanga",
+    "censusCode": 215,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "east-champaran",
+    "districtId": "district-east-champaran",
+    "sourceDistrictName": "Purba Champaran",
+    "censusCode": 204,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "gaya",
+    "districtId": "district-gaya",
+    "sourceDistrictName": "Gaya",
+    "censusCode": 236,
+    "geometryType": "MultiPolygon"
+  },
+  {
+    "slug": "gopalganj",
+    "districtId": "district-gopalganj",
+    "sourceDistrictName": "Gopalganj",
+    "censusCode": 217,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "jamui",
+    "districtId": "district-jamui",
+    "sourceDistrictName": "Jamui",
+    "censusCode": 238,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "jehanabad",
+    "districtId": "district-jehanabad",
+    "sourceDistrictName": "Jehanabad",
+    "censusCode": 239,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "kaimur",
+    "districtId": "district-kaimur",
+    "sourceDistrictName": "Kaimur (bhabua)",
+    "censusCode": 233,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "katihar",
+    "districtId": "district-katihar",
+    "sourceDistrictName": "Katihar",
+    "censusCode": 212,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "khagaria",
+    "districtId": "district-khagaria",
+    "sourceDistrictName": "Khagaria",
+    "censusCode": 223,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "kishanganj",
+    "districtId": "district-kishanganj",
+    "sourceDistrictName": "Kishanganj",
+    "censusCode": 210,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "lakhisarai",
+    "districtId": "district-lakhisarai",
+    "sourceDistrictName": "Lakhisarai",
+    "censusCode": 227,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "madhepura",
+    "districtId": "district-madhepura",
+    "sourceDistrictName": "Madhepura",
+    "censusCode": 213,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "madhubani",
+    "districtId": "district-madhubani",
+    "sourceDistrictName": "Madhubani",
+    "censusCode": 207,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "munger",
+    "districtId": "district-munger",
+    "sourceDistrictName": "Munger",
+    "censusCode": 226,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "muzaffarpur",
+    "districtId": "district-muzaffarpur",
+    "sourceDistrictName": "Muzaffarpur",
+    "censusCode": 216,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "nalanda",
+    "districtId": "district-nalanda",
+    "sourceDistrictName": "Nalanda",
+    "censusCode": 229,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "nawada",
+    "districtId": "district-nawada",
+    "sourceDistrictName": "Nawada",
+    "censusCode": 237,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "patna",
+    "districtId": "district-patna",
+    "sourceDistrictName": "Patna",
+    "censusCode": 230,
+    "geometryType": "MultiPolygon"
+  },
+  {
+    "slug": "purnia",
+    "districtId": "district-purnia",
+    "sourceDistrictName": "Purnia",
+    "censusCode": 211,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "rohtas",
+    "districtId": "district-rohtas",
+    "sourceDistrictName": "Rohtas",
+    "censusCode": 234,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "saharsa",
+    "districtId": "district-saharsa",
+    "sourceDistrictName": "Saharsa",
+    "censusCode": 214,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "samastipur",
+    "districtId": "district-samastipur",
+    "sourceDistrictName": "Samastipur",
+    "censusCode": 221,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "saran",
+    "districtId": "district-saran",
+    "sourceDistrictName": "Saran (chhapra)",
+    "censusCode": 219,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "sheikhpura",
+    "districtId": "district-sheikhpura",
+    "sourceDistrictName": "Sheikhpura",
+    "censusCode": 228,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "sheohar",
+    "districtId": "district-sheohar",
+    "sourceDistrictName": "Sheohar",
+    "censusCode": 205,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "sitamarhi",
+    "districtId": "district-sitamarhi",
+    "sourceDistrictName": "Sitamarhi",
+    "censusCode": 206,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "siwan",
+    "districtId": "district-siwan",
+    "sourceDistrictName": "Siwan",
+    "censusCode": 218,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "supaul",
+    "districtId": "district-supaul",
+    "sourceDistrictName": "Supaul",
+    "censusCode": 208,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "vaishali",
+    "districtId": "district-vaishali",
+    "sourceDistrictName": "Vaishali",
+    "censusCode": 220,
+    "geometryType": "Polygon"
+  },
+  {
+    "slug": "west-champaran",
+    "districtId": "district-west-champaran",
+    "sourceDistrictName": "Pashchim Champaran",
+    "censusCode": 203,
+    "geometryType": "Polygon"
+  }
+]

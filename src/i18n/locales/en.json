@@ -1,0 +1,139 @@
+{
+  "brand": {
+    "name": "Aapan Bihar",
+    "subtitle": "आपन बिहार",
+    "tagline": "Real Places. Real Stories. Timeless Bihar.",
+    "museumLabel": "Interactive Cultural Wall Museum"
+  },
+  "nav": {
+    "home": "Journey",
+    "explore": "Explore",
+    "atlas": "Atlas",
+    "districts": "Districts",
+    "about": "About",
+    "credits": "Credits",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "skipToContent": "Skip to main content",
+    "primaryNav": "Primary navigation",
+    "mobileNav": "Mobile navigation"
+  },
+  "language": {
+    "label": "Language",
+    "en": "EN",
+    "hi": "हिंदी",
+    "switchToEn": "Switch language to English",
+    "switchToHi": "भाषा को हिंदी में बदलें"
+  },
+  "home": {
+    "heroEyebrow": "Hand-Painted Village Wall • Cultural Museum",
+    "heroTitle": "Aapan Bihar",
+    "heroHindiSubtitle": "आपन बिहार",
+    "heroDescription": "Step before a living, hand-painted wall of Bihar—exploring all 38 districts through verified history, traditional folk-art lineages, and documented places.",
+    "exploreCta": "Begin the Journey",
+    "districtsCta": "Explore Heritage Atlas",
+    "scrollPrompt": "Scroll to awaken the wall",
+    "heroMediaTitle": "Archival Gateway — Reserved for Verified Bihar Media",
+    "heroMediaNote": "Original digital linework inspired by Mithila and Manjusha wall-painting principles frames this exhibition. Verified photographs and 3D scans will be unveiled here once cleared.",
+    "chaptersHeading": "Eight Chapters on the Wall",
+    "chaptersSubheading": "Each chapter opens like an illustrated folio—from the Gangetic plains and ancient centers of learning to living craft traditions.",
+    "viewAllChapters": "Open Full Exhibition",
+    "districtsHighlightHeading": "Illustrated Heritage Atlas — 38 Districts",
+    "districtsHighlightBody": "Every official district of Bihar is catalogued in English and Hindi with transparent verification status.",
+    "districtsHighlightCta": "Open 38-District Atlas"
+  },
+  "chapters": {
+    "eyebrow": "Documentary Structure",
+    "title": "Chapters of Aapan Bihar",
+    "subtitle": "Eight thematic chapters connecting Bihar's geography, heritage, architecture, and living culture.",
+    "chapterLabel": "Chapter",
+    "relatedDistricts": "Related Districts",
+    "sources": "Source References",
+    "futureMedia": "Media & 3D Scene Slot",
+    "status": {
+      "verified": "Verified Metadata",
+      "pending_verification": "Verification in Progress",
+      "placeholder": "Archival Placeholder"
+    }
+  },
+  "districts": {
+    "eyebrow": "38 Administrative Districts",
+    "title": "Districts of Bihar",
+    "subtitle": "Search and explore all 38 official districts of Bihar in English or Hindi.",
+    "searchPlaceholder": "Search districts in English or हिंदी...",
+    "searchLabel": "Search Bihar districts",
+    "clearSearch": "Clear search",
+    "showingCount": "Showing {{count}} of {{total}} districts",
+    "noResultsTitle": "No matching districts found",
+    "noResultsBody": "Try searching by the official English or Hindi district name, or clear your filter.",
+    "headquarters": "Headquarters",
+    "division": "Division",
+    "coordinates": "Coordinates",
+    "boundary": "Boundary Data",
+    "heritageLocations": "Heritage Locations",
+    "naturalAttractions": "Natural Attractions",
+    "culturalInfo": "Cultural Context",
+    "relatedChapters": "Related Chapters",
+    "mediaAssets": "Verified Media Assets",
+    "sources": "Official Sources",
+    "unpublishedNotice": "Detailed geographic, heritage, and media records for this district are currently being verified from official and public-domain sources before publication.",
+    "notSpecified": "Pending verification",
+    "backToDistricts": "Back to all 38 districts",
+    "notFoundTitle": "District Not Found",
+    "notFoundBody": "We could not find a verified Bihar district matching \"{{slug}}\"."
+  },
+  "about": {
+    "eyebrow": "Project Philosophy",
+    "title": "About Aapan Bihar",
+    "subtitle": "Built on strict historical authenticity, verified media, and accessible web craft.",
+    "missionHeading": "Why Aapan Bihar Exists",
+    "missionBody": "Aapan Bihar is designed as an interactive documentary and digital heritage museum dedicated to presenting Bihar as it truly is—anchored in documented history, real places, and verifiable sources.",
+    "authenticityHeading": "Non-Negotiable Authenticity",
+    "authenticityRules": [
+      "No AI-generated monuments, landscapes, or fictionalized reconstructions presented as real places.",
+      "No unrelated stock photography or invented statistics, coordinates, or dates.",
+      "Every external photograph, video, map boundary, and 3D scan carries explicit attribution and licensing records.",
+      "Unavailable media is transparently marked with a neutral archival placeholder until verified."
+    ],
+    "roadmapHeading": "Phased Architecture",
+    "roadmapBody": "Phase 1 establishes the bilingual foundation, design system, scroll infrastructure, 38-district registry, and asset attribution pipeline. Interactive MapLibre geography and Three.js / Gaussian Splatting 3D scenes will be integrated in subsequent phases."
+  },
+  "credits": {
+    "eyebrow": "Transparency & Attribution",
+    "title": "Sources & Asset Credits",
+    "subtitle": "Every external source, official registry, and media asset used in Aapan Bihar is documented here with licensing and verification status.",
+    "registryHeading": "Asset Registry",
+    "officialSourcesHeading": "Verified Institutional & Reference Sources",
+    "statusLabel": "Status",
+    "licenseLabel": "License",
+    "locationLabel": "Actual Location",
+    "sourceLabel": "Source",
+    "attributionLabel": "Attribution"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "Page Not Found",
+    "body": "The archive path you requested does not exist or has not been published yet.",
+    "returnHome": "Return to Journey",
+    "browseDistricts": "Browse Districts"
+  },
+  "placeholder": {
+    "badge": "Archival Placeholder",
+    "noMedia": "Verified media asset pending source clearance"
+  },
+  "footer": {
+    "description": "An interactive digital heritage documentary exploring all 38 districts of Bihar.",
+    "navigation": "Navigation",
+    "documentation": "Documentation",
+    "authenticityNote": "All locations, names, and metadata adhere to strict source verification.",
+    "madeInBihar": "Made with ❤️ in Bihar"
+  },
+  "common": {
+    "loading": "Loading Aapan Bihar...",
+    "routeLoading": "Loading section...",
+    "errorTitle": "Something went wrong",
+    "errorBody": "An unexpected rendering error occurred. You can reload the page or return home.",
+    "reload": "Reload Page",
+    "chapterProgress": "Section progress"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "dataset": "DataMeet India Districts (Census 2011) & States (Admin2)",
+  "sourceRepository": "https://github.com/datameet/maps",
+  "license": "CC BY 2.5 India",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.5/in/",
+  "crs": "EPSG:4326 (WGS84)",
+  "districtCount": 38,
+  "stateFeatureCount": 1,
+  "verifiedDate": "2026-12-07",
+  "discrepancies": [
+    "Census 2011 shapefile uses historical spellings \"Purba Champaran\", \"Pashchim Champaran\", and \"Kaimur (Bhabua)\"; mapped deterministically to official Bihar slugs east-champaran, west-champaran, and kaimur."
+  ]
+}
