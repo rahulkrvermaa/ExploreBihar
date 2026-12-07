@@ -497,14 +497,16 @@ export function BiharMap({
         </div>
       ) : null}
 
-      <div className="mt-2 flex flex-wrap items-center justify-between gap-2 border-t border-terracotta/30 px-1 pt-2 text-[11px] text-text-muted">
-        <span>{MAP_CONFIG.geoAttribution}</span>
-        {mode === 'terrain' ? (
-          <span>
-            {MAP_CONFIG.terrainAttribution} • Exaggeration: {MAP_CONFIG.terrainExaggeration}×
-          </span>
-        ) : null}
-      </div>
+      {MAP_CONFIG.geoAttribution || mode === 'terrain' ? (
+        <div className="mt-2 flex flex-wrap items-center justify-between gap-2 border-t border-terracotta/30 px-1 pt-2 text-[11px] text-text-muted">
+          {MAP_CONFIG.geoAttribution ? <span>{MAP_CONFIG.geoAttribution}</span> : <span />}
+          {mode === 'terrain' ? (
+            <span>
+              {MAP_CONFIG.terrainAttribution} • Exaggeration: {MAP_CONFIG.terrainExaggeration}×
+            </span>
+          ) : null}
+        </div>
+      ) : null}
     </div>
   );
 }

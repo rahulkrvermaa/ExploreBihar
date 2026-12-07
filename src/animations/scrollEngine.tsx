@@ -27,6 +27,16 @@ export function ScrollEngineProvider({ children }: { children: ReactNode }) {
   const lenisRef = useRef<Lenis | null>(null);
 
   useEffect(() => {
+    if (typeof window === 'undefined') return;
+    if ('scrollRestoration' in window.history) {
+      window.history.scrollRestoration = 'manual';
+    }
+    if (!window.location.hash) {
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    }
+  }, []);
+
+  useEffect(() => {
     if (
       prefersReducedMotion ||
       typeof window === 'undefined' ||
@@ -45,6 +55,9 @@ export function ScrollEngineProvider({ children }: { children: ReactNode }) {
     });
 
     lenisRef.current = lenis;
+    if (!window.location.hash) {
+      lenis.scrollTo(0, { immediate: true });
+    }
 
     const handleScroll = () => {
       ScrollTrigger.update();

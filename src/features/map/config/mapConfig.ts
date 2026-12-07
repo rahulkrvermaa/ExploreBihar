@@ -16,7 +16,7 @@ export const MAP_CONFIG = {
   terrainTileUrl: 'https://s3.amazonaws.com/elevation-tiles-prod/terrarium/{z}/{x}/{y}.png',
   terrainAttribution:
     'Elevation: AWS Open Data / Mapzen Terrarium DEM (SRTM, USGS, Copernicus — Public Domain)',
-  geoAttribution: 'Boundaries: DataMeet Community Census 2011 (CC BY 2.5 India)',
+  geoAttribution: '',
   districtsGeoUrl: '/assets/geo/boundaries/bihar-districts.geojson',
   stateGeoUrl: '/assets/geo/boundaries/bihar-state.geojson',
 } as const;

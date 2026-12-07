@@ -1,4 +1,5 @@
 import { ArrowRight, Compass } from 'lucide-react';
+import { useMemo } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Link } from 'react-router-dom';
 import { HeritageFrame } from '@/components/heritage/HeritageFrame';
@@ -6,11 +7,45 @@ import { MithilaBorder } from '@/components/heritage/MithilaBorder';
 import { PaintedDivider } from '@/components/heritage/PaintedDivider';
 import { CinematicButton } from '@/components/ui/CinematicButton';
 import { BIHAR_OUTLINE_PATHS, BIHAR_OUTLINE_VIEWBOX } from '@/data/biharOutlineSvg';
+import { getDistrictBySlug } from '@/data/districts';
 import type { Language } from '@/types';
+
+const SHORT_EN_LABELS: Record<string, string> = {
+  'west-champaran': 'W. Champaran',
+  'east-champaran': 'E. Champaran',
+};
+
+function getPolygonCentroid(d: string): { x: number; y: number } {
+  const matches = d.matchAll(/(\d+(?:\.\d+)?),(\d+(?:\.\d+)?)/g);
+  let sx = 0;
+  let sy = 0;
+  let count = 0;
+  for (const m of matches) {
+    sx += Number.parseFloat(m[1]);
+    sy += Number.parseFloat(m[2]);
+    count += 1;
+  }
+  if (count === 0) return { x: 300, y: 210 };
+  return { x: sx / count, y: sy / count };
+}
 
 export function AtlasPreviewSection() {
   const { i18n } = useTranslation();
   const lang: Language = i18n.language === 'hi' ? 'hi' : 'en';
+
+  const districtShapes = useMemo(
+    () =>
+      BIHAR_OUTLINE_PATHS.map((item) => {
+        const district = getDistrictBySlug(item.slug);
+        const center = getPolygonCentroid(item.d);
+        const label =
+          lang === 'en' && SHORT_EN_LABELS[item.slug]
+            ? SHORT_EN_LABELS[item.slug]
+            : (district?.name[lang] ?? item.slug);
+        return { ...item, center, label };
+      }),
+    [lang],
+  );
 
   return (
     <section
@@ -45,8 +80,8 @@ export function AtlasPreviewSection() {
 
               <p className="text-sm leading-relaxed text-text-muted sm:text-base">
                 {lang === 'hi'
-                  ? 'सत्यापित WGS84 भौगोलिक सीमाओं, वास्तविक स्थलाकृति और ऐतिहासिक स्थलों के साथ बिहार के सभी 38 ज़िलों का संवादात्मक मानचित्र।'
-                  : 'Explore all 38 districts through verified WGS84 administrative boundaries, documented landmarks, and real elevation terrain.'}
+                  ? 'गंगा के मैदानों से लेकर दक्षिण की पहाड़ियों तक, बिहार के सभी 38 ज़िलों, ऐतिहासिक स्थलों और स्थानीय संस्कृति का संवादात्मक मानचित्र।'
+                  : 'Explore all 38 districts, their historic landmarks, river plains, and living cultural traditions across Bihar.'}
               </p>
 
               <div className="mt-6 flex flex-wrap gap-3">
@@ -76,26 +111,45 @@ export function AtlasPreviewSection() {
                   role="img"
                   aria-label={
                     lang === 'hi'
-                      ? 'बिहार के 38 ज़िलों की सत्यापित भौगोलिक रूपरेखा'
-                      : 'Verified geographic outline of all 38 districts of Bihar'
+                      ? 'बिहार के सभी 38 ज़िलों का मानचित्र'
+                      : 'Map of all 38 districts of Bihar'
                   }
                 >
-                  {BIHAR_OUTLINE_PATHS.map((item) => (
+                  {districtShapes.map((item) => (
                     <path
                       key={item.slug}
                       d={item.d}
                       fill="#F5EBD8"
                       stroke="#8A2C26"
-                      strokeWidth="1.2"
+                      strokeWidth="1.1"
                       className="transition-colors duration-200 group-hover:fill-[#EEDCC0]"
                     />
+                  ))}
+                  {districtShapes.map((item) => (
+                    <g key={`lbl-${item.slug}`} className="pointer-events-none select-none">
+                      <circle cx={item.center.x} cy={item.center.y - 4.5} r="1.4" fill="#8A2C26" />
+                      <text
+                        x={item.center.x}
+                        y={item.center.y + 2}
+                        textAnchor="middle"
+                        fontSize="6.1"
+                        fontWeight="600"
+                        fill="#2B1E16"
+                        stroke="#F5EBD8"
+                        strokeWidth="1.8"
+                        paintOrder="stroke"
+                        strokeLinejoin="round"
+                      >
+                        {item.label}
+                      </text>
+                    </g>
                   ))}
                 </svg>
               </Link>
               <p className="mt-3 border-t border-terracotta/30 pt-2.5 text-xs text-text-muted">
                 {lang === 'hi'
-                  ? 'सत्यापित भौगोलिक सीमा डेटा: DataMeet Census 2011 (CC BY 2.5 India) • मानचित्र पर क्लिक करें'
-                  : 'Derived from verified DataMeet Census 2011 boundaries (CC BY 2.5 India) • Click to open interactive atlas'}
+                  ? 'सभी 38 ज़िलों और प्रमुख स्थलों को देखने के लिए मानचित्र पर क्लिक करें'
+                  : 'Click anywhere on the map to explore all 38 districts in the Heritage Atlas'}
               </p>
             </HeritageFrame>
           </div>

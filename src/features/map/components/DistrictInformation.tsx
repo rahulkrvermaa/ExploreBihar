@@ -65,7 +65,7 @@ export function DistrictInformation({ districtSlug, landmark, onClose }: Distric
 
           <dl className="mt-4 space-y-2 border-t border-terracotta/30 pt-3 text-xs text-text-muted">
             <div>
-              <dt className="font-semibold text-primary uppercase">Coordinates (WGS84)</dt>
+              <dt className="font-semibold text-primary uppercase">Coordinates</dt>
               <dd className="font-mono">
                 {landmark.latitude.toFixed(4)}° N, {landmark.longitude.toFixed(4)}° E (
                 {landmark.coordinateSource})
