@@ -66,6 +66,158 @@ export interface DistrictStory {
   linguisticReviewStatus: 'reviewed' | 'pending_review';
 }
 
+export type DistrictContentVerification =
+  | 'verified'
+  | 'regional_attributed'
+  | 'pending_verification';
+
+export type FoodAssociationScope =
+  | 'district-specific'
+  | 'regional-cuisine'
+  | 'statewide-cuisine';
+
+export type GeneralAssociationScope = 'district-specific' | 'regional' | 'statewide';
+
+export type FoodCategory =
+  | 'dish'
+  | 'sweet'
+  | 'street-food'
+  | 'beverage'
+  | 'produce'
+  | 'festival-food'
+  | 'gi-tagged';
+
+export type CultureCategory =
+  | 'language'
+  | 'folk-music'
+  | 'folk-dance'
+  | 'traditional-art'
+  | 'handicraft'
+  | 'customs'
+  | 'occupation'
+  | 'institution'
+  | 'oral-history';
+
+export type FestivalCategory =
+  | 'district-fair'
+  | 'religious'
+  | 'seasonal'
+  | 'harvest'
+  | 'cultural-event';
+
+export type HeritageCategory =
+  | 'monument'
+  | 'temple'
+  | 'mosque-shrine'
+  | 'buddhist'
+  | 'jain'
+  | 'sikh'
+  | 'fort'
+  | 'archaeological'
+  | 'museum'
+  | 'personality'
+  | 'freedom-movement'
+  | 'architecture';
+
+export type SpecialtyCategory =
+  | 'gi-registered'
+  | 'odop'
+  | 'handloom'
+  | 'handicraft'
+  | 'agriculture'
+  | 'industry';
+
+export interface DistrictFoodEntry {
+  id: string;
+  name: BilingualText;
+  shortDescription: BilingualText;
+  culturalSignificance?: BilingualText;
+  category: FoodCategory;
+  ingredients: BilingualText[];
+  locality: BilingualText;
+  districtSlug: string;
+  associationScope: FoodAssociationScope;
+  assetId?: string | null;
+  sourceIds: string[];
+  verificationStatus: DistrictContentVerification;
+  lastVerifiedDate: string;
+}
+
+export interface DistrictCultureEntry {
+  id: string;
+  name: BilingualText;
+  category: CultureCategory;
+  description: BilingualText;
+  districtSlug: string;
+  associationScope: GeneralAssociationScope;
+  assetId?: string | null;
+  sourceIds: string[];
+  verificationStatus: DistrictContentVerification;
+  lastVerifiedDate: string;
+}
+
+export interface DistrictFestivalEntry {
+  id: string;
+  name: BilingualText;
+  category: FestivalCategory;
+  description: BilingualText;
+  culturalSignificance: BilingualText;
+  seasonOrMonth: BilingualText;
+  seasonSortOrder: number;
+  locations: BilingualText;
+  rituals: BilingualText;
+  associatedFoods: BilingualText;
+  districtSlug: string;
+  associationScope: GeneralAssociationScope;
+  assetId?: string | null;
+  sourceIds: string[];
+  verificationStatus: DistrictContentVerification;
+  lastVerifiedDate: string;
+}
+
+export interface DistrictHeritageEntry {
+  id: string;
+  name: BilingualText;
+  category: HeritageCategory;
+  description: BilingualText;
+  period?: BilingualText;
+  culturalSignificance?: BilingualText;
+  location: BilingualText;
+  coordinates?: { lat: number; lng: number };
+  landmarkId?: string;
+  districtSlug: string;
+  associationScope: GeneralAssociationScope;
+  assetId?: string | null;
+  sourceIds: string[];
+  verificationStatus: DistrictContentVerification;
+  lastVerifiedDate: string;
+}
+
+export interface DistrictSpecialtyEntry {
+  id: string;
+  name: BilingualText;
+  category: SpecialtyCategory;
+  description: BilingualText;
+  isGiRegistered: boolean;
+  isOdop: boolean;
+  giOrOdopNote?: BilingualText;
+  districtSlug: string;
+  associationScope: GeneralAssociationScope;
+  assetId?: string | null;
+  sourceIds: string[];
+  verificationStatus: DistrictContentVerification;
+  lastVerifiedDate: string;
+}
+
+export interface DistrictEnrichment {
+  slug: string;
+  foods: DistrictFoodEntry[];
+  culturalTraditions: DistrictCultureEntry[];
+  festivals: DistrictFestivalEntry[];
+  heritageSites: DistrictHeritageEntry[];
+  localSpecialties: DistrictSpecialtyEntry[];
+}
+
 export interface CulturalTradition {
   id: string;
   name: BilingualText;

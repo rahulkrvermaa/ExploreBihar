@@ -1,0 +1,216 @@
+/* Maa Ganga — The Divine Lifeline of Bihar
+   Heritage palette: Deep teal water (#0c3b46 / #124e5b), golden highlights (#e8b84b),
+   warm saffron (#d97724), earthy greens (#345544), parchment (#f5ebd8 / #e5d2af). */
+
+.maa-ganga-section {
+  --ganga-sky-top: #261b24;
+  --ganga-sky-mid: #4a2a2d;
+  --ganga-sky-glow: #d97724;
+  --ganga-water-deep: #0b333d;
+  --ganga-water-mid: #135361;
+  --ganga-water-highlight: #e8b84b;
+  --ganga-land-fill: #24332b;
+  --ganga-land-stroke: rgba(209, 154, 42, 0.35);
+  --ganga-panel-bg: rgba(20, 32, 34, 0.84);
+  --ganga-text-light: #f6ede0;
+  --ganga-text-soft: #d9cab3;
+  position: relative;
+  overflow-x: clip;
+  background-color: #112226;
+  color: var(--ganga-text-light);
+  transition: background-color 0.7s ease;
+}
+
+/* Time-of-day atmospheric states */
+.maa-ganga-section[data-time='dawn'] {
+  --ganga-sky-top: #241926;
+  --ganga-sky-mid: #613136;
+  --ganga-sky-glow: #e07a38;
+  --ganga-water-deep: #0e3440;
+  --ganga-water-mid: #185564;
+  --ganga-water-highlight: #f2be6b;
+}
+
+.maa-ganga-section[data-time='daylight'] {
+  --ganga-sky-top: #15343c;
+  --ganga-sky-mid: #235054;
+  --ganga-sky-glow: #d19a2a;
+  --ganga-water-deep: #0b3c47;
+  --ganga-water-mid: #166370;
+  --ganga-water-highlight: #f3c860;
+}
+
+.maa-ganga-section[data-time='sunset'] {
+  --ganga-sky-top: #231620;
+  --ganga-sky-mid: #6b2d22;
+  --ganga-sky-glow: #e5832b;
+  --ganga-water-deep: #0e2c36;
+  --ganga-water-mid: #1a4b57;
+  --ganga-water-highlight: #f5aa42;
+}
+
+.maa-ganga-section[data-time='evening'] {
+  --ganga-sky-top: #0c1421;
+  --ganga-sky-mid: #142738;
+  --ganga-sky-glow: #d9822b;
+  --ganga-water-deep: #071f29;
+  --ganga-water-mid: #0f3a47;
+  --ganga-water-highlight: #ffcf6e;
+}
+
+/* Subtle natural paper/stone grain overlay */
+.ganga-grain-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E");
+  pointer-events: none;
+}
+
+/* Flowing water dash & shimmer animations */
+@keyframes gangaStreamFlow {
+  0% {
+    stroke-dashoffset: 180;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes gangaRippleExpand {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.78;
+  }
+  100% {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+
+@keyframes gangaDiyaFlicker {
+  0%,
+  100% {
+    transform: scaleY(1) translateY(0);
+    opacity: 0.92;
+  }
+  50% {
+    transform: scaleY(1.16) translateY(-1px);
+    opacity: 1;
+  }
+}
+
+@keyframes gangaBoatDrift {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(-1.2deg);
+  }
+  50% {
+    transform: translate(6px, -2px) rotate(1.4deg);
+  }
+}
+
+@keyframes gangaBirdGlide {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  50% {
+    transform: translate(10px, -5px);
+  }
+}
+
+@keyframes gangaDolphinArc {
+  0%,
+  100% {
+    transform: translateY(3px) rotate(-6deg);
+    opacity: 0.75;
+  }
+  45% {
+    transform: translateY(-6px) rotate(8deg);
+    opacity: 1;
+  }
+}
+
+@keyframes gangaMistDrift {
+  0%,
+  100% {
+    transform: translateX(-3%);
+  }
+  50% {
+    transform: translateX(3%);
+  }
+}
+
+@keyframes gangaHeroBoatSlow {
+  0%,
+  100% {
+    transform: translate(360px, 294px) rotate(-0.8deg);
+  }
+  50% {
+    transform: translate(388px, 291px) rotate(0.9deg);
+  }
+}
+
+.ganga-current-shimmer {
+  stroke-dasharray: 18 26;
+  animation: gangaStreamFlow 3.4s linear infinite;
+}
+
+.ganga-ripple-ring {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gangaRippleExpand 2.8s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.ganga-diya-flame {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: gangaDiyaFlicker 1.9s ease-in-out infinite;
+}
+
+.ganga-boat-float {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gangaBoatDrift 5.5s ease-in-out infinite;
+}
+
+.ganga-bird-glide {
+  animation: gangaBirdGlide 6.5s ease-in-out infinite;
+}
+
+.ganga-dolphin-arc {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: gangaDolphinArc 3.6s ease-in-out infinite;
+}
+
+.ganga-mist-drift {
+  animation: gangaMistDrift 14s ease-in-out infinite;
+}
+
+.ganga-hero-boat-slow {
+  animation: gangaHeroBoatSlow 12s ease-in-out infinite;
+}
+
+/* Reduced motion or static fallback mode: pause continuous loops cleanly */
+@media (prefers-reduced-motion: reduce) {
+  .ganga-current-shimmer,
+  .ganga-ripple-ring,
+  .ganga-diya-flame,
+  .ganga-boat-float,
+  .ganga-bird-glide,
+  .ganga-dolphin-arc,
+  .ganga-mist-drift,
+  .ganga-hero-boat-slow {
+    animation: none !important;
+  }
+}
+
+.maa-ganga-section[data-static-mode='true'] .ganga-current-shimmer,
+.maa-ganga-section[data-static-mode='true'] .ganga-ripple-ring,
+.maa-ganga-section[data-static-mode='true'] .ganga-diya-flame,
+.maa-ganga-section[data-static-mode='true'] .ganga-boat-float,
+.maa-ganga-section[data-static-mode='true'] .ganga-bird-glide,
+.maa-ganga-section[data-static-mode='true'] .ganga-dolphin-arc,
+.maa-ganga-section[data-static-mode='true'] .ganga-mist-drift,
+.maa-ganga-section[data-static-mode='true'] .ganga-hero-boat-slow {
+  animation: none !important;
+}

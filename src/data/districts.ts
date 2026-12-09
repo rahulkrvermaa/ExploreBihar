@@ -1,4 +1,5 @@
 import type { BilingualText, District, SourceReference } from '@/types';
+import { getDistrictSearchableEnrichmentText } from './content/enrichment';
 
 const OFFICIAL_BIHAR_DISTRICT_SOURCE: SourceReference = {
   title: 'Bihar Official District Directory (S3WaaS)',
@@ -458,7 +459,17 @@ export function searchDistricts(query: string): District[] {
       district.headquarters !== null &&
       (district.headquarters.en.toLowerCase().includes(normalized) ||
         district.headquarters.hi.toLowerCase().includes(normalized));
+    const matchesEnrichment = getDistrictSearchableEnrichmentText(district.slug).includes(
+      normalized,
+    );
 
-    return matchesEnglish || matchesHindi || matchesSlug || matchesAlt || matchesHq;
+    return (
+      matchesEnglish ||
+      matchesHindi ||
+      matchesSlug ||
+      matchesAlt ||
+      matchesHq ||
+      matchesEnrichment
+    );
   });
 }

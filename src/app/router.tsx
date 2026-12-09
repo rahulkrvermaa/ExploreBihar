@@ -12,6 +12,7 @@ const Heritage3DPage = lazy(() => import('@/pages/Heritage3DPage'));
 const Experiences3DPage = lazy(() => import('@/pages/Experiences3DPage'));
 const DistrictsPage = lazy(() => import('@/pages/DistrictsPage'));
 const DistrictDetailPage = lazy(() => import('@/pages/DistrictDetailPage'));
+const MaaGangaPage = lazy(() => import('@/pages/MaaGangaPage'));
 const AboutPage = lazy(() => import('@/pages/AboutPage'));
 const CreditsPage = lazy(() => import('@/pages/CreditsPage'));
 const NotFoundPage = lazy(() => import('@/pages/NotFoundPage'));
@@ -82,6 +83,14 @@ export function AppRoutes() {
           element={
             <Suspense fallback={<RouteLoader />}>
               <DistrictDetailPage />
+            </Suspense>
+          }
+        />
+        <Route
+          path="/maa-ganga"
+          element={
+            <Suspense fallback={<RouteLoader />}>
+              <MaaGangaPage />
             </Suspense>
           }
         />

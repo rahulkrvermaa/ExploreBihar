@@ -14,9 +14,16 @@ import { MediaPlaceholder } from '@/components/ui/MediaPlaceholder';
 import { getAssetById } from '@/data/assets';
 import { getChapterBySlug } from '@/data/chapters';
 import { getDistrictStoryBySlug } from '@/data/content/districts';
+import { getDistrictEnrichmentBySlug } from '@/data/content/enrichment';
 import { getTimelineEventsByIds } from '@/data/content/timelines';
 import { getDistrictBySlug } from '@/data/districts';
 import { getLandmarkById } from '@/data/landmarks';
+import { DistrictCultureSection } from '@/features/districts/components/DistrictCultureSection';
+import { DistrictFestivalSection } from '@/features/districts/components/DistrictFestivalSection';
+import { DistrictFoodSection } from '@/features/districts/components/DistrictFoodSection';
+import { DistrictHeritageSection } from '@/features/districts/components/DistrictHeritageSection';
+import { DistrictSectionNav } from '@/features/districts/components/DistrictSectionNav';
+import { DistrictSpecialtiesSection } from '@/features/districts/components/DistrictSpecialtiesSection';
 import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 import type { RegionalVariant } from '@/types/content';
 import type { Language } from '@/types';
@@ -43,6 +50,7 @@ export function DistrictDetailPage() {
 
   const district = getDistrictBySlug(slug);
   const story = getDistrictStoryBySlug(slug);
+  const enrichment = getDistrictEnrichmentBySlug(slug);
   const galleryAssets = (district?.mediaAssetIds ?? [])
     .map((id) => getAssetById(id))
     .filter(
@@ -56,8 +64,60 @@ export function DistrictDetailPage() {
 
   useDocumentTitle(
     district
-      ? `${district.name[lang]} | ${t('brand.name')}`
+      ? `${district.name.en} (${district.name.hi}) — Culture, Food, Festivals & Heritage | ${t('brand.name')}`
       : `${t('districts.notFoundTitle')} | ${t('brand.name')}`,
+    district
+      ? {
+          description:
+            story?.summary[lang] ??
+            `Explore ${district.name.en} (${district.name.hi}) district in Bihar: famous food, culture, festivals, heritage monuments, and official sources.`,
+          canonicalPath: `/districts/${district.slug}`,
+          ogImage: activeAsset?.localPath ?? null,
+          jsonLd: {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'TouristDestination',
+                name: `${district.name.en} (${district.name.hi}), Bihar`,
+                description: story?.summary.en ?? `Cultural and heritage profile of ${district.name.en}, Bihar.`,
+                url: `https://explorebihar.vercel.app/districts/${district.slug}`,
+                ...(district.coordinates
+                  ? {
+                      geo: {
+                        '@type': 'GeoCoordinates',
+                        latitude: district.coordinates.lat,
+                        longitude: district.coordinates.lng,
+                      },
+                    }
+                  : {}),
+              },
+              {
+                '@type': 'BreadcrumbList',
+                itemListElement: [
+                  {
+                    '@type': 'ListItem',
+                    position: 1,
+                    name: 'Home',
+                    item: 'https://explorebihar.vercel.app/',
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 2,
+                    name: 'Districts',
+                    item: 'https://explorebihar.vercel.app/districts',
+                  },
+                  {
+                    '@type': 'ListItem',
+                    position: 3,
+                    name: district.name.en,
+                    item: `https://explorebihar.vercel.app/districts/${district.slug}`,
+                  },
+                ],
+              },
+            ],
+          },
+        }
+      : undefined,
   );
 
   if (!district) {
@@ -94,7 +154,33 @@ export function DistrictDetailPage() {
   const landmarks = (story?.landmarkIds ?? [])
     .map((id) => getLandmarkById(id))
     .filter((lm): lm is NonNullable<typeof lm> => Boolean(lm));
-  const allSourceIds = [...(story?.sourceIds ?? []), ...events.flatMap((e) => e.sourceIds)];
+  const enrichmentSourceIds = enrichment
+    ? [
+        ...enrichment.foods.flatMap((f) => f.sourceIds),
+        ...enrichment.culturalTraditions.flatMap((c) => c.sourceIds),
+        ...enrichment.festivals.flatMap((f) => f.sourceIds),
+        ...enrichment.heritageSites.flatMap((h) => h.sourceIds),
+        ...enrichment.localSpecialties.flatMap((s) => s.sourceIds),
+      ]
+    : [];
+  const allSourceIds = Array.from(
+    new Set([...(story?.sourceIds ?? []), ...events.flatMap((e) => e.sourceIds), ...enrichmentSourceIds]),
+  );
+  const enrichedNarrationText = [
+    story?.summary[lang],
+    story?.livingCulture[lang],
+    enrichment?.foods[0]
+      ? `${enrichment.foods[0].name[lang]}: ${enrichment.foods[0].shortDescription[lang]}`
+      : null,
+    enrichment?.festivals[0]
+      ? `${enrichment.festivals[0].name[lang]}: ${enrichment.festivals[0].description[lang]}`
+      : null,
+    enrichment?.heritageSites[0]
+      ? `${enrichment.heritageSites[0].name[lang]}: ${enrichment.heritageSites[0].description[lang]}`
+      : null,
+  ]
+    .filter(Boolean)
+    .join(' ');
 
   return (
     <div
@@ -121,7 +207,7 @@ export function DistrictDetailPage() {
 
       <MithilaBorder tradition={variantStyle.border} className="mt-6" />
 
-      <div className="mt-8 grid gap-10 lg:grid-cols-12">
+      <div id="overview" className="mt-8 grid scroll-mt-[8.5rem] gap-10 lg:grid-cols-12">
         <div className="min-w-0 lg:col-span-7">
           <HeritageFrame accent={variantStyle.accent} tradition={variantStyle.frame}>
             <div className="flex flex-wrap items-center gap-2">
@@ -161,7 +247,7 @@ export function DistrictDetailPage() {
               <NarrationPanel
                 lang={lang}
                 title={district.name[lang]}
-                text={story.summary[lang] + ' ' + story.livingCulture[lang]}
+                text={enrichedNarrationText}
                 hindiTrack={`/assets/audio/hi/${district.slug}.mp3`}
               />
             )}
@@ -196,85 +282,27 @@ export function DistrictDetailPage() {
               )}
             </dl>
 
-            {story && (
-              <div className="mt-8 space-y-5">
-                <section>
-                  <h2 className="font-display text-xl text-text">
-                    {lang === 'hi' ? 'ऐतिहासिक संदर्भ' : 'Historical Context'}
-                  </h2>
-                  <p className="mt-2 text-sm leading-relaxed text-text-muted">
-                    {story.historicalContext[lang]}
-                  </p>
-                </section>
-                <section>
-                  <h2 className="font-display text-xl text-text">
-                    {lang === 'hi' ? 'भूगोल एवं प्रकृति' : 'Geography & Natural Landscape'}
-                  </h2>
-                  <p className="mt-2 text-sm leading-relaxed text-text-muted">
-                    {story.geographyAndNature[lang]}
-                  </p>
-                </section>
-                <section>
-                  <h2 className="font-display text-xl text-text">
-                    {lang === 'hi' ? 'जीवित संस्कृति एवं परंपरा' : 'Living Culture & Heritage'}
-                  </h2>
-                  <p className="mt-2 text-sm leading-relaxed text-text-muted">
-                    {story.livingCulture[lang]}
-                  </p>
-                </section>
-                {story.localFlavours && (
-                  <section>
-                    <h2 className="font-display text-xl text-text">
-                      {lang === 'hi' ? 'स्थानीय स्वाद' : 'Local Flavours'}
-                    </h2>
-                    <p className="mt-2 text-sm leading-relaxed text-text-muted">
-                      {story.localFlavours[lang]}
-                    </p>
-                  </section>
-                )}
-                {story.placesToDiscover && (
-                  <section>
-                    <h2 className="font-display text-xl text-text">
-                      {lang === 'hi' ? 'खोजने योग्य स्थान' : 'Places to Discover'}
-                    </h2>
-                    <p className="mt-2 text-sm leading-relaxed text-text-muted">
-                      {story.placesToDiscover[lang]}
-                    </p>
-                  </section>
-                )}
-                {story.districtToday && (
-                  <section>
-                    <h2 className="font-display text-xl text-text">
-                      {lang === 'hi' ? 'आज का ज़िला' : 'District Today'}
-                    </h2>
-                    <p className="mt-2 text-sm leading-relaxed text-text-muted">
-                      {story.districtToday[lang]}
-                    </p>
-                  </section>
-                )}
-                {story.interactiveExperience && (
-                  <section className="border border-primary/35 bg-primary/5 p-4">
-                    <h2 className="font-display text-lg text-primary">
-                      {lang === 'hi' ? 'इंटरैक्टिव 3D अनुभव' : 'Interactive Experience'}
-                    </h2>
-                    <p className="mt-1.5 text-sm leading-relaxed text-text-muted">
-                      {story.interactiveExperience[lang]}
-                    </p>
-                    <Link
-                      to="/heritage/3d-manokamna-darbhanga-candidate/3d"
-                      className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-primary uppercase hover:underline"
-                    >
-                      <span>
-                        {lang === 'hi' ? 'मनोकामना मंदिर 3D देखें →' : 'Open Manokamna Temple 3D →'}
-                      </span>
-                    </Link>
-                  </section>
-                )}
-              </div>
+            {story?.interactiveExperience && (
+              <section className="mt-6 border border-primary/35 bg-primary/5 p-4">
+                <h2 className="font-display text-lg text-primary">
+                  {lang === 'hi' ? 'इंटरैक्टिव 3D अनुभव' : 'Interactive Experience'}
+                </h2>
+                <p className="mt-1.5 text-sm leading-relaxed text-text-muted">
+                  {story.interactiveExperience[lang]}
+                </p>
+                <Link
+                  to="/heritage/3d-manokamna-darbhanga-candidate/3d"
+                  className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-primary uppercase hover:underline"
+                >
+                  <span>
+                    {lang === 'hi' ? 'मनोकामना मंदिर 3D देखें →' : 'Open Manokamna Temple 3D →'}
+                  </span>
+                </Link>
+              </section>
             )}
 
             {landmarks.length > 0 && (
-              <div className="mt-8">
+              <div id="places" className="mt-6 scroll-mt-[8.5rem]">
                 <h2 className="text-xs font-semibold tracking-[0.18em] text-primary uppercase">
                   {lang === 'hi' ? 'सत्यापित धरोहर स्थल' : 'Verified Heritage Landmarks'}
                 </h2>
@@ -370,7 +398,7 @@ export function DistrictDetailPage() {
           </HeritageFrame>
         </div>
 
-        <div className="min-w-0 space-y-5 lg:col-span-5">
+        <div id="gallery" className="min-w-0 scroll-mt-[8.5rem] space-y-5 lg:col-span-5">
           <MediaPlaceholder
             asset={activeAsset}
             title={
@@ -429,6 +457,89 @@ export function DistrictDetailPage() {
             </div>
           )}
         </div>
+      </div>
+
+      {/* Sticky In-Page Section Navigation */}
+      <div className="mt-6">
+        <DistrictSectionNav lang={lang} />
+      </div>
+
+      {/* Compact Structured Cultural, Culinary, Festival, Heritage & Specialty Sections */}
+      <div className="mt-6 space-y-6">
+        {story ? (
+          <div className="grid gap-4 lg:grid-cols-2">
+            <section id="history" className="scroll-mt-[8.5rem] border border-terracotta/40 bg-surface/85 p-4 sm:p-5">
+              <h2 className="font-display text-xl text-text">
+                {lang === 'hi' ? 'ऐतिहासिक संदर्भ' : 'Historical Context'}
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                {story.historicalContext[lang]}
+              </p>
+            </section>
+            <section id="geography" className="scroll-mt-[8.5rem] border border-terracotta/40 bg-surface/85 p-4 sm:p-5">
+              <h2 className="font-display text-xl text-text">
+                {lang === 'hi' ? 'भूगोल एवं प्रकृति' : 'Geography & Natural Landscape'}
+              </h2>
+              <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                {story.geographyAndNature[lang]}
+              </p>
+            </section>
+          </div>
+        ) : null}
+
+        {enrichment ? (
+          <DistrictFoodSection lang={lang} foods={enrichment.foods} />
+        ) : null}
+
+        <DistrictCultureSection
+          lang={lang}
+          livingCultureSummary={story?.livingCulture[lang]}
+          traditions={enrichment?.culturalTraditions ?? []}
+        />
+
+        {enrichment ? (
+          <DistrictFestivalSection lang={lang} festivals={enrichment.festivals} />
+        ) : null}
+
+        {enrichment ? (
+          <DistrictHeritageSection
+            lang={lang}
+            districtSlug={district.slug}
+            heritageSites={enrichment.heritageSites}
+          />
+        ) : null}
+
+        {enrichment ? (
+          <DistrictSpecialtiesSection
+            lang={lang}
+            specialties={enrichment.localSpecialties}
+          />
+        ) : null}
+
+        {story?.placesToDiscover || story?.districtToday ? (
+          <div className="grid gap-4 border-t border-terracotta/40 pt-6 lg:grid-cols-2">
+            {story?.placesToDiscover ? (
+              <section className="border border-terracotta/40 bg-surface/85 p-4 sm:p-5">
+                <h2 className="font-display text-xl text-text">
+                  {lang === 'hi' ? 'खोजने योग्य स्थान' : 'Places to Discover'}
+                </h2>
+                <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                  {story.placesToDiscover[lang]}
+                </p>
+              </section>
+            ) : null}
+            {story?.districtToday ? (
+              <section className="border border-terracotta/40 bg-surface/85 p-4 sm:p-5">
+                <h2 className="font-display text-xl text-text">
+                  {lang === 'hi' ? 'आज का ज़िला' : 'District Today'}
+                </h2>
+                <p className="mt-2 text-sm leading-relaxed text-text-muted">
+                  {story.districtToday[lang]}
+                </p>
+              </section>
+            ) : null}
+          </div>
+        ) : null}
       </div>
 
       {events.length > 0 && <HistoricalTimeline events={events} lang={lang} />}

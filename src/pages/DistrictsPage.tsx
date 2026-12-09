@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useSearchParams } from 'react-router-dom';
 import { HeritageFrame } from '@/components/heritage/HeritageFrame';
 import { MithilaBorder } from '@/components/heritage/MithilaBorder';
 import { CinematicButton } from '@/components/ui/CinematicButton';
@@ -11,9 +12,13 @@ import { useDocumentTitle } from '@/hooks/useDocumentTitle';
 
 export function DistrictsPage() {
   const { t } = useTranslation();
-  const [query, setQuery] = useState('');
+  const [searchParams] = useSearchParams();
+  const [query, setQuery] = useState(() => searchParams.get('q') ?? '');
 
-  useDocumentTitle(`${t('districts.title')} | ${t('brand.name')}`);
+  useDocumentTitle(`${t('districts.title')} | ${t('brand.name')}`, {
+    description: t('districts.subtitle'),
+    canonicalPath: '/districts',
+  });
 
   const filteredDistricts = useMemo(() => searchDistricts(query), [query]);
 

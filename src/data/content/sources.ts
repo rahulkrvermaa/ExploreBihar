@@ -117,6 +117,86 @@ export const CONTENT_SOURCES: Record<string, ContentSource> = {
       'Valmiki Tiger Reserve (West Champaran) and Kanwar Lake (Begusarai) wetland status.',
     verificationStatus: 'verified',
   },
+  'src-gi-registry': {
+    id: 'src-gi-registry',
+    institution: 'Geographical Indications Registry, Government of India',
+    title: 'Registered Geographical Indications of Bihar (Silao Khaja, Shahi Litchi, Jardalu Mango, Katarni Rice, Magahi Paan, Mithila Makhana, Bhagalpur Silk, Madhubani Painting, Sujani)',
+    url: 'https://ipindia.gov.in/gi.htm',
+    accessDate: '2026-12-10',
+    supportedClaim:
+      'Official Geographical Indication (GI) registrations originating in Bihar districts.',
+    verificationStatus: 'verified',
+  },
+  'src-odop-bihar': {
+    id: 'src-odop-bihar',
+    institution: 'Department of Industries, Government of Bihar / Invest India ODOP',
+    title: 'One District One Product (ODOP) Directory — Bihar',
+    url: 'https://www.investindia.gov.in/one-district-one-product',
+    accessDate: '2026-12-10',
+    supportedClaim:
+      'District-wise One District One Product (ODOP) agricultural and craft designations across Bihar.',
+    verificationStatus: 'verified',
+  },
+  'src-patna-nic': {
+    id: 'src-patna-nic',
+    institution: 'District Administration Patna',
+    title: 'Patna District Official Portal — Heritage, Takht Sri Patna Sahib & Culture',
+    url: 'https://patna.nic.in/',
+    accessDate: '2026-12-10',
+    supportedClaim:
+      'Patna heritage monuments, Takht Sri Patna Sahib, Golghar, and Maner Sharif.',
+    verificationStatus: 'verified',
+  },
+  'src-gaya-nic': {
+    id: 'src-gaya-nic',
+    institution: 'District Administration Gaya',
+    title: 'Gaya District Official Portal — Vishnupad, Pitripaksha & Tilkut Heritage',
+    url: 'https://gaya.nic.in/',
+    accessDate: '2026-12-10',
+    supportedClaim:
+      'Pitripaksha Mela, Vishnupad Temple, Mahabodhi Temple, and Gaya Tilkut traditions.',
+    verificationStatus: 'verified',
+  },
+  'src-nalanda-nic': {
+    id: 'src-nalanda-nic',
+    institution: 'District Administration Nalanda',
+    title: 'Nalanda District Official Portal — Rajgir, Pawapuri & Silao Khaja',
+    url: 'https://nalanda.nic.in/',
+    accessDate: '2026-12-10',
+    supportedClaim:
+      'Nalanda Mahavihara, Rajgir Malmas Mela, Pawapuri Jal Mandir, and Silao Khaja.',
+    verificationStatus: 'verified',
+  },
+  'src-bhagalpur-nic': {
+    id: 'src-bhagalpur-nic',
+    institution: 'District Administration Bhagalpur',
+    title: 'Bhagalpur District Official Portal — Silk, Jardalu Mango & Vikramshila',
+    url: 'https://bhagalpur.nic.in/',
+    accessDate: '2026-12-10',
+    supportedClaim:
+      'Bhagalpur Tussar silk, Jardalu mango, Katarni rice, Manjusha art, and Vikramshila.',
+    verificationStatus: 'verified',
+  },
+  'src-muzaffarpur-nic': {
+    id: 'src-muzaffarpur-nic',
+    institution: 'District Administration Muzaffarpur',
+    title: 'Muzaffarpur District Official Portal — Shahi Litchi & Garib Sthan',
+    url: 'https://muzaffarpur.nic.in/',
+    accessDate: '2026-12-10',
+    supportedClaim:
+      'Shahi Litchi cultivation and regional cultural heritage of Muzaffarpur.',
+    verificationStatus: 'verified',
+  },
+  'src-khagaria-nic': {
+    id: 'src-khagaria-nic',
+    institution: 'District Administration Khagaria',
+    title: 'Khagaria District Official Portal — Saptadhara & Katyayani Sthan',
+    url: 'https://khagaria.nic.in/',
+    accessDate: '2026-12-10',
+    supportedClaim:
+      'Riverine geography, Maa Katyayani Sthan, and dairy/maize economy of Khagaria.',
+    verificationStatus: 'verified',
+  },
 };
 
 export function getSourcesByIds(ids: string[]): ContentSource[] {

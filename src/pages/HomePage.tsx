@@ -15,6 +15,12 @@ const AtlasPreviewSection = lazy(() =>
   })),
 );
 
+const MaaGangaPreviewSection = lazy(() =>
+  import('@/features/maa-ganga/components/MaaGangaPreviewSection').then((m) => ({
+    default: m.MaaGangaPreviewSection,
+  })),
+);
+
 export function HomePage() {
   const { t } = useTranslation();
 
@@ -23,6 +29,10 @@ export function HomePage() {
   return (
     <>
       <CinematicJourney />
+
+      <Suspense fallback={<div className="min-h-[24rem] bg-surface" aria-hidden="true" />}>
+        <MaaGangaPreviewSection />
+      </Suspense>
 
       <Suspense fallback={<div className="min-h-[24rem] bg-background" aria-hidden="true" />}>
         <AtlasPreviewSection />

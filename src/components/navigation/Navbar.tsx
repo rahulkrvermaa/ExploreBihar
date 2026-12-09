@@ -12,6 +12,7 @@ const NAV_ITEMS: NavItem[] = [
   { to: '/explore', labelKey: 'nav.explore' },
   { to: '/atlas', labelKey: 'nav.atlas' },
   { to: '/districts', labelKey: 'nav.districts' },
+  { to: '/maa-ganga', labelKey: 'nav.maaGanga' },
   { to: '/about', labelKey: 'nav.about' },
 ];
 
