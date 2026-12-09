@@ -37,13 +37,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'अररिया',
     headquarters: { en: 'Araria', hi: 'अररिया' },
     division: 'Purnia',
-    mediaAssetIds: [
-      'img-araria-forbesganj',
-      'img-araria-place-2',
-      'img-araria-place-3',
-      'img-araria-place-4',
-      'img-araria-place-5',
-    ],
+    mediaAssetIds: ['img-araria-forbesganj', 'img-araria-place-3'],
   },
   {
     slug: 'arwal',
@@ -51,13 +45,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'अरवल',
     headquarters: { en: 'Arwal', hi: 'अरवल' },
     division: 'Magadh',
-    mediaAssetIds: [
-      'img-arwal-son-river',
-      'img-arwal-place-2',
-      'img-arwal-place-3',
-      'img-arwal-place-4',
-      'img-arwal-place-5',
-    ],
+    mediaAssetIds: ['img-arwal-son-river'],
   },
   {
     slug: 'aurangabad',
@@ -65,13 +53,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'औरंगाबाद',
     headquarters: { en: 'Aurangabad', hi: 'औरंगाबाद' },
     division: 'Magadh',
-    mediaAssetIds: [
-      'img-aurangabad-silar',
-      'img-aurangabad-place-2',
-      'img-aurangabad-place-3',
-      'img-aurangabad-place-4',
-      'img-aurangabad-place-5',
-    ],
+    mediaAssetIds: ['img-aurangabad-place-2', 'img-aurangabad-place-3', 'img-aurangabad-silar'],
   },
   {
     slug: 'banka',
@@ -80,13 +62,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     headquarters: { en: 'Banka', hi: 'बांका' },
     division: 'Bhagalpur',
     relatedChapterSlugs: ['natural-bihar'],
-    mediaAssetIds: [
-      'img-banka-mandar-hill',
-      'img-banka-place-2',
-      'img-banka-place-3',
-      'img-banka-place-4',
-      'img-banka-place-5',
-    ],
+    mediaAssetIds: ['img-banka-mandar-hill', 'img-banka-place-2'],
   },
   {
     slug: 'begusarai',
@@ -95,13 +71,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     headquarters: { en: 'Begusarai', hi: 'बेगूसराय' },
     division: 'Munger',
     relatedChapterSlugs: ['natural-bihar'],
-    mediaAssetIds: [
-      'img-kanwar-lake-begusarai',
-      'img-begusarai-place-2',
-      'img-begusarai-place-3',
-      'img-begusarai-place-4',
-      'img-begusarai-place-5',
-    ],
+    mediaAssetIds: ['img-kanwar-lake-begusarai', 'img-begusarai-place-3'],
   },
   {
     slug: 'bhagalpur',
@@ -116,10 +86,9 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     ],
     mediaAssetIds: [
       'img-vikramshila-bhagalpur',
-      'img-bhagalpur-place-2',
-      'img-bhagalpur-place-3',
-      'img-bhagalpur-place-4',
       'img-bhagalpur-place-5',
+      'img-bhagalpur-place-4',
+      'img-manjusha-art',
     ],
   },
   {
@@ -130,13 +99,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     division: 'Patna',
     alternativeNames: ['Ara', 'Arrah'],
     relatedChapterSlugs: ['bihar-today'],
-    mediaAssetIds: [
-      'img-bhojpur-ara-bridge',
-      'img-bhojpur-place-2',
-      'img-bhojpur-place-3',
-      'img-bhojpur-place-4',
-      'img-bhojpur-place-5',
-    ],
+    mediaAssetIds: ['img-bhojpur-place-5', 'img-bhojpur-ara-bridge', 'img-bhojpur-place-2'],
   },
   {
     slug: 'buxar',
@@ -144,13 +107,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'बक्सर',
     headquarters: { en: 'Buxar', hi: 'बक्सर' },
     division: 'Patna',
-    mediaAssetIds: [
-      'img-buxar-station',
-      'img-buxar-place-2',
-      'img-buxar-place-3',
-      'img-buxar-place-4',
-      'img-buxar-place-5',
-    ],
+    mediaAssetIds: ['img-buxar-place-4', 'img-buxar-place-5', 'img-buxar-station'],
   },
   {
     slug: 'darbhanga',
@@ -159,13 +116,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     headquarters: { en: 'Darbhanga', hi: 'दरभंगा' },
     division: 'Darbhanga',
     relatedChapterSlugs: ['the-land-and-its-people', 'living-culture'],
-    mediaAssetIds: [
-      'img-darbhanga-raj-archive',
-      'img-darbhanga-place-2',
-      'img-darbhanga-place-3',
-      'img-darbhanga-place-4',
-      'img-darbhanga-place-5',
-    ],
+    mediaAssetIds: ['img-darbhanga-place-5', 'img-darbhanga-place-4', 'img-darbhanga-raj-archive'],
   },
   {
     slug: 'east-champaran',
@@ -177,8 +128,6 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     mediaAssetIds: [
       'img-east-champaran-motihari',
       'img-east-champaran-place-2',
-      'img-east-champaran-place-3',
-      'img-east-champaran-place-4',
       'img-east-champaran-place-5',
     ],
   },
@@ -190,13 +139,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     division: 'Magadh',
     alternativeNames: ['Gaya', 'गया'],
     relatedChapterSlugs: ['discover-bihar', 'the-land-of-enlightenment', 'bihar-today'],
-    mediaAssetIds: [
-      'img-mahabodhi-bodhgaya',
-      'img-gaya-place-2',
-      'img-gaya-place-3',
-      'img-gaya-place-4',
-      'img-gaya-place-5',
-    ],
+    mediaAssetIds: ['img-mahabodhi-bodhgaya', 'img-gaya-place-3', 'img-gaya-place-4'],
   },
   {
     slug: 'gopalganj',
@@ -204,13 +147,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'गोपालगंज',
     headquarters: { en: 'Gopalganj', hi: 'गोपालगंज' },
     division: 'Saran',
-    mediaAssetIds: [
-      'img-gopalganj-thawe',
-      'img-gopalganj-place-2',
-      'img-gopalganj-place-3',
-      'img-gopalganj-place-4',
-      'img-gopalganj-place-5',
-    ],
+    mediaAssetIds: ['img-gopalganj-place-2', 'img-gopalganj-thawe'],
   },
   {
     slug: 'jamui',
@@ -219,13 +156,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     headquarters: { en: 'Jamui', hi: 'जमुई' },
     division: 'Munger',
     relatedChapterSlugs: ['the-land-of-enlightenment'],
-    mediaAssetIds: [
-      'img-jamui-hill',
-      'img-jamui-place-2',
-      'img-jamui-place-3',
-      'img-jamui-place-4',
-      'img-jamui-place-5',
-    ],
+    mediaAssetIds: ['img-jamui-place-2', 'img-jamui-hill', 'img-jamui-place-4'],
   },
   {
     slug: 'jehanabad',
@@ -234,13 +165,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     headquarters: { en: 'Jehanabad', hi: 'जहानाबाद' },
     division: 'Magadh',
     relatedChapterSlugs: ['timeless-architecture'],
-    mediaAssetIds: [
-      'img-jehanabad-barabar',
-      'img-jehanabad-place-2',
-      'img-jehanabad-place-3',
-      'img-jehanabad-place-4',
-      'img-jehanabad-place-5',
-    ],
+    mediaAssetIds: ['img-jehanabad-barabar', 'img-jehanabad-place-3', 'img-jehanabad-place-2'],
   },
   {
     slug: 'kaimur',
@@ -250,13 +175,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     division: 'Patna',
     alternativeNames: ['Bhabua'],
     relatedChapterSlugs: ['timeless-architecture', 'natural-bihar'],
-    mediaAssetIds: [
-      'img-kaimur-agriculture',
-      'img-kaimur-place-2',
-      'img-kaimur-place-3',
-      'img-kaimur-place-4',
-      'img-kaimur-place-5',
-    ],
+    mediaAssetIds: ['img-kaimur-place-2', 'img-kaimur-place-4', 'img-kaimur-agriculture'],
   },
   {
     slug: 'katihar',
@@ -264,13 +183,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'कटिहार',
     headquarters: { en: 'Katihar', hi: 'कटिहार' },
     division: 'Purnia',
-    mediaAssetIds: [
-      'img-katihar-yard',
-      'img-katihar-place-2',
-      'img-katihar-place-3',
-      'img-katihar-place-4',
-      'img-katihar-place-5',
-    ],
+    mediaAssetIds: ['img-katihar-yard', 'img-katihar-place-2'],
   },
   {
     slug: 'khagaria',
@@ -278,13 +191,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'खगड़िया',
     headquarters: { en: 'Khagaria', hi: 'खगड़िया' },
     division: 'Munger',
-    mediaAssetIds: [
-      'img-khagaria-town',
-      'img-khagaria-place-2',
-      'img-khagaria-place-3',
-      'img-khagaria-place-4',
-      'img-khagaria-place-5',
-    ],
+    mediaAssetIds: ['img-khagaria-place-2'],
   },
   {
     slug: 'kishanganj',
@@ -292,13 +199,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'किशनगंज',
     headquarters: { en: 'Kishanganj', hi: 'किशनगंज' },
     division: 'Purnia',
-    mediaAssetIds: [
-      'img-kishanganj-town',
-      'img-kishanganj-place-2',
-      'img-kishanganj-place-3',
-      'img-kishanganj-place-4',
-      'img-kishanganj-place-5',
-    ],
+    mediaAssetIds: ['img-kishanganj-place-2', 'img-kishanganj-town'],
   },
   {
     slug: 'lakhisarai',
@@ -306,13 +207,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'लखीसराय',
     headquarters: { en: 'Lakhisarai', hi: 'लखीसराय' },
     division: 'Munger',
-    mediaAssetIds: [
-      'img-lakhisarai-landscape',
-      'img-lakhisarai-place-2',
-      'img-lakhisarai-place-3',
-      'img-lakhisarai-place-4',
-      'img-lakhisarai-place-5',
-    ],
+    mediaAssetIds: ['img-lakhisarai-place-2', 'img-lakhisarai-place-4', 'img-lakhisarai-place-3'],
   },
   {
     slug: 'madhepura',
@@ -320,13 +215,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'मधेपुरा',
     headquarters: { en: 'Madhepura', hi: 'मधेपुरा' },
     division: 'Kosi',
-    mediaAssetIds: [
-      'img-madhepura-station',
-      'img-madhepura-place-2',
-      'img-madhepura-place-3',
-      'img-madhepura-place-4',
-      'img-madhepura-place-5',
-    ],
+    mediaAssetIds: ['img-madhepura-place-2', 'img-madhepura-station'],
   },
   {
     slug: 'madhubani',
@@ -335,15 +224,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     headquarters: { en: 'Madhubani', hi: 'मधुबनी' },
     division: 'Darbhanga',
     relatedChapterSlugs: ['living-culture'],
-    mediaAssetIds: [
-      'img-madhubani-painting',
-      'img-hero-mithila-peacock',
-      'img-hero-ardhanarishvara',
-      'img-madhubani-place-2',
-      'img-madhubani-place-3',
-      'img-madhubani-place-4',
-      'img-madhubani-place-5',
-    ],
+    mediaAssetIds: ['img-madhubani-place-2', 'img-madhubani-place-4', 'img-madhubani-painting'],
   },
   {
     slug: 'munger',
@@ -353,13 +234,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     division: 'Munger',
     alternativeNames: ['Monghyr'],
     relatedChapterSlugs: ['timeless-architecture'],
-    mediaAssetIds: [
-      'img-munger-fort',
-      'img-munger-place-2',
-      'img-munger-place-3',
-      'img-munger-place-4',
-      'img-munger-place-5',
-    ],
+    mediaAssetIds: ['img-munger-fort', 'img-munger-place-5'],
   },
   {
     slug: 'muzaffarpur',
@@ -369,11 +244,9 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     division: 'Tirhut',
     relatedChapterSlugs: ['the-land-and-its-people', 'bihar-today'],
     mediaAssetIds: [
-      'img-muzaffarpur-junction',
       'img-muzaffarpur-place-2',
       'img-muzaffarpur-place-3',
-      'img-muzaffarpur-place-4',
-      'img-muzaffarpur-place-5',
+      'img-muzaffarpur-junction',
     ],
   },
   {
@@ -388,13 +261,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
       'ancient-knowledge-and-civilization',
       'the-land-of-enlightenment',
     ],
-    mediaAssetIds: [
-      'img-nalanda-mahavihara',
-      'img-rajgir-vaibhar-hills',
-      'vid-rajgir-ajatsatru-stupa',
-      'img-nalanda-place-4',
-      'img-nalanda-place-5',
-    ],
+    mediaAssetIds: ['img-nalanda-mahavihara', 'img-nalanda-place-5', 'img-rajgir-vaibhar-hills'],
   },
   {
     slug: 'nawada',
@@ -403,13 +270,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     headquarters: { en: 'Nawada', hi: 'नवादा' },
     division: 'Magadh',
     relatedChapterSlugs: ['natural-bihar'],
-    mediaAssetIds: [
-      'img-kakolat-waterfall-nawada',
-      'img-nawada-place-2',
-      'img-nawada-place-3',
-      'img-nawada-place-4',
-      'img-nawada-place-5',
-    ],
+    mediaAssetIds: ['img-kakolat-waterfall-nawada', 'img-nawada-place-2'],
   },
   {
     slug: 'patna',
@@ -425,11 +286,10 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
       'bihar-today',
     ],
     mediaAssetIds: [
-      'img-ganga-patna-hero',
       'img-golghar-patna',
       'img-patna-sahib',
+      'img-ganga-patna-hero',
       'img-marine-drive-patna',
-      'img-chhath-puja-bihar',
     ],
   },
   {
@@ -440,13 +300,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     division: 'Purnia',
     alternativeNames: ['Purnea'],
     relatedChapterSlugs: ['the-land-and-its-people', 'bihar-today'],
-    mediaAssetIds: [
-      'img-purnia-university',
-      'img-purnia-place-2',
-      'img-purnia-place-3',
-      'img-purnia-place-4',
-      'img-purnia-place-5',
-    ],
+    mediaAssetIds: ['img-purnia-university'],
   },
   {
     slug: 'rohtas',
@@ -457,11 +311,10 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     alternativeNames: ['Sasaram'],
     relatedChapterSlugs: ['timeless-architecture'],
     mediaAssetIds: [
-      'img-sher-shah-suri-sasaram',
       'img-rohtas-place-2',
       'img-rohtas-place-3',
-      'img-rohtas-place-4',
       'img-rohtas-place-5',
+      'img-rohtas-place-4',
     ],
   },
   {
@@ -470,13 +323,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'सहरसा',
     headquarters: { en: 'Saharsa', hi: 'सहरसा' },
     division: 'Kosi',
-    mediaAssetIds: [
-      'img-saharsa-chandika',
-      'img-saharsa-place-2',
-      'img-saharsa-place-3',
-      'img-saharsa-place-4',
-      'img-saharsa-place-5',
-    ],
+    mediaAssetIds: ['img-saharsa-place-2', 'img-saharsa-place-4', 'img-saharsa-place-5'],
   },
   {
     slug: 'samastipur',
@@ -484,13 +331,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'समस्तीपुर',
     headquarters: { en: 'Samastipur', hi: 'समस्तीपुर' },
     division: 'Darbhanga',
-    mediaAssetIds: [
-      'img-samastipur-field',
-      'img-samastipur-place-2',
-      'img-samastipur-place-3',
-      'img-samastipur-place-4',
-      'img-samastipur-place-5',
-    ],
+    mediaAssetIds: ['img-samastipur-place-2', 'img-samastipur-field'],
   },
   {
     slug: 'saran',
@@ -501,11 +342,10 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     alternativeNames: ['Chapra', 'Chhapra'],
     relatedChapterSlugs: ['living-culture'],
     mediaAssetIds: [
-      'img-saran-gautam-asthan',
       'img-saran-place-2',
-      'img-saran-place-3',
-      'img-saran-place-4',
+      'img-sonpur-fair-archive',
       'img-saran-place-5',
+      'img-saran-gautam-asthan',
     ],
   },
   {
@@ -514,13 +354,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'शेखपुरा',
     headquarters: { en: 'Sheikhpura', hi: 'शेखपुरा' },
     division: 'Munger',
-    mediaAssetIds: [
-      'img-sheikhpura-hill',
-      'img-sheikhpura-place-2',
-      'img-sheikhpura-place-3',
-      'img-sheikhpura-place-4',
-      'img-sheikhpura-place-5',
-    ],
+    mediaAssetIds: ['img-sheikhpura-hill'],
   },
   {
     slug: 'sheohar',
@@ -528,13 +362,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'शिवहर',
     headquarters: { en: 'Sheohar', hi: 'शिवहर' },
     division: 'Tirhut',
-    mediaAssetIds: [
-      'img-sheohar-temple',
-      'img-sheohar-place-2',
-      'img-sheohar-place-3',
-      'img-sheohar-place-4',
-      'img-sheohar-place-5',
-    ],
+    mediaAssetIds: ['img-sheohar-temple'],
   },
   {
     slug: 'sitamarhi',
@@ -543,13 +371,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     headquarters: { en: 'Dumra', hi: 'डुमरा' },
     division: 'Tirhut',
     alternativeNames: ['Dumra'],
-    mediaAssetIds: [
-      'img-sitamarhi-janaki-kund',
-      'img-sitamarhi-place-2',
-      'img-sitamarhi-place-3',
-      'img-sitamarhi-place-4',
-      'img-sitamarhi-place-5',
-    ],
+    mediaAssetIds: ['img-sitamarhi-place-2', 'img-sitamarhi-janaki-kund'],
   },
   {
     slug: 'siwan',
@@ -557,13 +379,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'सिवान',
     headquarters: { en: 'Siwan', hi: 'सिवान' },
     division: 'Saran',
-    mediaAssetIds: [
-      'img-siwan-paddy',
-      'img-siwan-place-2',
-      'img-siwan-place-3',
-      'img-siwan-place-4',
-      'img-siwan-place-5',
-    ],
+    mediaAssetIds: ['img-siwan-paddy', 'img-siwan-place-2'],
   },
   {
     slug: 'supaul',
@@ -571,13 +387,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     hi: 'सुपौल',
     headquarters: { en: 'Supaul', hi: 'सुपौल' },
     division: 'Kosi',
-    mediaAssetIds: [
-      'img-supaul-station',
-      'img-supaul-place-2',
-      'img-supaul-place-3',
-      'img-supaul-place-4',
-      'img-supaul-place-5',
-    ],
+    mediaAssetIds: ['img-supaul-station'],
   },
   {
     slug: 'vaishali',
@@ -587,13 +397,7 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     division: 'Tirhut',
     alternativeNames: ['Hajipur'],
     relatedChapterSlugs: ['discover-bihar', 'ancient-knowledge-and-civilization'],
-    mediaAssetIds: [
-      'img-vaishali-stupa-pillar',
-      'img-vaishali-place-2',
-      'img-vaishali-place-3',
-      'img-vaishali-place-4',
-      'img-vaishali-place-5',
-    ],
+    mediaAssetIds: ['img-vaishali-stupa-pillar', 'img-vaishali-place-4', 'img-vaishali-place-3'],
   },
   {
     slug: 'west-champaran',
@@ -604,11 +408,9 @@ const DISTRICT_SEEDS: DistrictSeed[] = [
     alternativeNames: ['Paschim Champaran', 'Bettiah'],
     relatedChapterSlugs: ['natural-bihar'],
     mediaAssetIds: [
-      'img-west-champaran-bettiah',
-      'img-west-champaran-place-2',
       'img-west-champaran-place-3',
       'img-west-champaran-place-4',
-      'img-west-champaran-place-5',
+      'img-west-champaran-bettiah',
     ],
   },
 ];

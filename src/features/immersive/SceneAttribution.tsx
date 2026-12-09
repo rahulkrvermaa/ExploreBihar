@@ -26,7 +26,16 @@ export function SceneAttribution({
     >
       <span className="font-display text-base font-semibold text-text">{asset.title[lang]}</span>
       <span className="flex flex-wrap items-center gap-2 text-text-muted">
-        <span>{asset.actualLocation}</span>
+        {asset.originalSourceUrl?.startsWith('https://') && (
+          <a
+            href={asset.originalSourceUrl}
+            className="underline underline-offset-2"
+            target="_blank"
+            rel="noreferrer"
+          >
+            {lang === 'hi' ? 'चित्र स्रोत' : 'Image source'} · {asset.license}
+          </a>
+        )}
         {asset.creator ? (
           <>
             <span aria-hidden="true">•</span>

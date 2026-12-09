@@ -8,6 +8,7 @@ import { MithilaBorder } from '@/components/heritage/MithilaBorder';
 import { PaintedDivider } from '@/components/heritage/PaintedDivider';
 import { SourcesList } from '@/components/heritage/SourcesList';
 import { ResponsivePicture } from '@/components/media/ResponsivePicture';
+import { NarrationPanel } from '@/features/audio/NarrationPanel';
 import { CinematicButton } from '@/components/ui/CinematicButton';
 import { MediaPlaceholder } from '@/components/ui/MediaPlaceholder';
 import { getAssetById } from '@/data/assets';
@@ -156,6 +157,14 @@ export function DistrictDetailPage() {
                   : t('districts.unpublishedNotice')}
             </div>
 
+            {story && (
+              <NarrationPanel
+                lang={lang}
+                title={district.name[lang]}
+                text={story.summary[lang] + ' ' + story.livingCulture[lang]}
+                hindiTrack={`/assets/audio/hi/${district.slug}.mp3`}
+              />
+            )}
             <dl className="mt-8 grid gap-4 sm:grid-cols-2">
               <div className="border-b border-terracotta/35 pb-3">
                 <dt className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">
@@ -175,24 +184,16 @@ export function DistrictDetailPage() {
                   {district.division ? district.division[lang] : t('districts.notSpecified')}
                 </dd>
               </div>
-              <div className="border-b border-terracotta/35 pb-3">
-                <dt className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">
-                  {t('districts.coordinates')}
-                </dt>
-                <dd className="mt-1.5 font-mono text-xs text-text-muted">
-                  {district.coordinates
-                    ? `${district.coordinates.lat}, ${district.coordinates.lng}`
-                    : t('districts.notSpecified')}
-                </dd>
-              </div>
-              <div className="border-b border-terracotta/35 pb-3">
-                <dt className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">
-                  {t('districts.boundary')}
-                </dt>
-                <dd className="mt-1.5 text-sm text-text-muted">
-                  {district.boundaryRef ?? t('districts.notSpecified')}
-                </dd>
-              </div>
+              {district.coordinates && (
+                <div className="border-b border-terracotta/35 pb-3">
+                  <dt className="text-xs font-semibold tracking-[0.16em] text-primary uppercase">
+                    {t('districts.coordinates')}
+                  </dt>
+                  <dd className="mt-1.5 font-mono text-xs text-text-muted">
+                    {district.coordinates.lat}, {district.coordinates.lng}
+                  </dd>
+                </div>
+              )}
             </dl>
 
             {story && (
@@ -292,6 +293,19 @@ export function DistrictDetailPage() {
               </div>
             )}
 
+            {district.slug === 'saran' && (
+              <a
+                className="mt-6 inline-flex items-center gap-2 font-semibold text-primary underline underline-offset-4"
+                href="https://sonepurmela.in/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                {lang === 'hi'
+                  ? 'सोनपुर मेले का कार्यक्रम और आगंतुक जानकारी'
+                  : 'Sonpur Mela programme and visitor guide'}
+                <ExternalLink size={15} aria-hidden="true" />
+              </a>
+            )}
             {district.relatedChapterSlugs.length > 0 ? (
               <div className="mt-8">
                 <h2 className="text-xs font-semibold tracking-[0.18em] text-primary uppercase">

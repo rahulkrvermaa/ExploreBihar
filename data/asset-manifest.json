@@ -2494,6 +2494,58 @@
   ],
   "assets": [
     {
+      "id": "img-sonpur-fair-archive",
+      "type": "image",
+      "category": "culture",
+      "approved": true,
+      "districtId": "district-saran",
+      "actualLocation": "Sonpur, Saran, Bihar",
+      "relatedChapters": [
+        "living-culture"
+      ],
+      "title": {
+        "en": "Cattle at Sonpur Mela, 1913",
+        "hi": "सोनपुर मेले का पशु बाज़ार, 1913"
+      },
+      "altText": {
+        "en": "Farmers lead cattle by rope at the Sonpur fair in an archival black-and-white photograph.",
+        "hi": "सोनपुर मेले के श्वेत-श्याम चित्र में किसान रस्सी पकड़े मवेशियों के साथ खड़े हैं।"
+      },
+      "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File:Cattle_fair_at_Sonepur,_India,_1913_(IMP-CSCNWW33-OS14-34).jpg",
+      "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Cattle_fair_at_Sonepur,_India,_1913_(IMP-CSCNWW33-OS14-34).jpg",
+      "creator": "Unknown photographer · University of Edinburgh, CSWC",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "requiredAttribution": "International Mission Photography Archive, CSWC, University of Edinburgh (IMP-CSCNWW33-OS14-34)",
+      "mimeType": "image/webp",
+      "verificationStatus": "verified",
+      "licenseVerificationStatus": "verified",
+      "localPath": "/assets/images/culture/img-sonpur-fair-archive.webp",
+      "dimensions": {
+        "width": 3872,
+        "height": 2877
+      },
+      "optimizedDimensions": {
+        "width": 1280,
+        "height": 951
+      },
+      "fileSizeBytes": 166768,
+      "responsiveSources": [
+        {
+          "width": 480,
+          "height": 357,
+          "path": "/assets/images/culture/img-sonpur-fair-archive-480w.webp",
+          "sizeBytes": 41508
+        },
+        {
+          "width": 1280,
+          "height": 951,
+          "path": "/assets/images/culture/img-sonpur-fair-archive.webp",
+          "sizeBytes": 166768
+        }
+      ]
+    },
+    {
       "id": "img-nalanda-mahavihara",
       "type": "image",
       "category": "heritage",
@@ -4142,7 +4194,7 @@
       "id": "img-khagaria-town",
       "type": "image",
       "category": "districts",
-      "approved": true,
+      "approved": false,
       "districtId": "district-khagaria",
       "actualLocation": "Khagaria District, Bihar",
       "relatedChapters": [],
@@ -5702,7 +5754,7 @@
       "id": "img-araria-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-araria",
       "actualLocation": "Forbesganj Araria, Araria, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -5770,15 +5822,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-araria",
-      "actualLocation": "Jogbani Bihar, Araria, Bihar",
+      "actualLocation": "Jayaprakash Narayan Gate, Jogbani, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Jogbani Bihar — Araria",
-        "hi": "Jogbani Bihar — अररिया"
+        "en": "Jayaprakash Narayan Gate, Jogbani",
+        "hi": "जयप्रकाश नारायण द्वार, जोगबनी"
       },
       "altText": {
-        "en": "Jogbani Bihar in Araria district, Bihar.",
-        "hi": "अररिया ज़िले, बिहार में स्थित Jogbani Bihar का दृश्य।"
+        "en": "Jayaprakash Narayan Gate, Jogbani",
+        "hi": "जयप्रकाश नारायण द्वार, जोगबनी"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJayaprakash_Narayan_gate_Jogbani_(2).JPG",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Jayaprakash_Narayan_gate_Jogbani_%282%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -5834,7 +5886,7 @@
       "id": "img-araria-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-araria",
       "actualLocation": "Araria Bihar, Araria, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -5900,7 +5952,7 @@
       "id": "img-araria-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-araria",
       "actualLocation": "Purnia division Bihar, Araria, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -5966,7 +6018,7 @@
       "id": "img-arwal-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-arwal",
       "actualLocation": "Son River Banks, Arwal, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6032,7 +6084,7 @@
       "id": "img-arwal-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-arwal",
       "actualLocation": "Rural Bihar agricultural field, Arwal, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6098,7 +6150,7 @@
       "id": "img-arwal-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-arwal",
       "actualLocation": "Bihar village river, Arwal, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6164,7 +6216,7 @@
       "id": "img-arwal-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-arwal",
       "actualLocation": "Jehanabad Bihar, Arwal, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6232,15 +6284,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-aurangabad",
-      "actualLocation": "Deo Sun Temple Aurangabad, Aurangabad, Bihar",
+      "actualLocation": "Deo Sun Temple, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Deo Sun Temple Aurangabad — Aurangabad",
-        "hi": "Deo Sun Temple Aurangabad — औरंगाबाद"
+        "en": "Deo Sun Temple",
+        "hi": "देव सूर्य मंदिर"
       },
       "altText": {
-        "en": "Deo Sun Temple Aurangabad in Aurangabad district, Bihar.",
-        "hi": "औरंगाबाद ज़िले, बिहार में स्थित Deo Sun Temple Aurangabad का दृश्य।"
+        "en": "Deo Sun Temple",
+        "hi": "देव सूर्य मंदिर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASun-temple_DEO_Aurangabad_Bihar%2CIndia.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Sun-temple_DEO_Aurangabad_Bihar%2CIndia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -6298,15 +6350,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-aurangabad",
-      "actualLocation": "Umga Temple Aurangabad Bihar, Aurangabad, Bihar",
+      "actualLocation": "Umga Temple, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Umga Temple Aurangabad Bihar — Aurangabad",
-        "hi": "Umga Temple Aurangabad Bihar — औरंगाबाद"
+        "en": "Umga Temple",
+        "hi": "उमगा मंदिर"
       },
       "altText": {
-        "en": "Umga Temple Aurangabad Bihar in Aurangabad district, Bihar.",
-        "hi": "औरंगाबाद ज़िले, बिहार में स्थित Umga Temple Aurangabad Bihar का दृश्य।"
+        "en": "Umga Temple",
+        "hi": "उमगा मंदिर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AUmgeswari_Umga_Mandir%2C_Bihar.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Umgeswari_Umga_Mandir%2C_Bihar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -6362,7 +6414,7 @@
       "id": "img-aurangabad-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-aurangabad",
       "actualLocation": "Aurangabad Bihar, Aurangabad, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6428,7 +6480,7 @@
       "id": "img-aurangabad-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-aurangabad",
       "actualLocation": "Son River Landscape, Aurangabad, Aurangabad, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6496,15 +6548,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-banka",
-      "actualLocation": "Mandar Hill Banka, Banka, Bihar",
+      "actualLocation": "Tirhuta inscription, Mandar Hill, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Mandar Hill Banka — Banka",
-        "hi": "Mandar Hill Banka — बांका"
+        "en": "Tirhuta inscription, Mandar Hill",
+        "hi": "मंदार पर्वत का तिरहुता अभिलेख"
       },
       "altText": {
-        "en": "Mandar Hill Banka in Banka district, Bihar.",
-        "hi": "बांका ज़िले, बिहार में स्थित Mandar Hill Banka का दृश्य।"
+        "en": "Tirhuta inscription, Mandar Hill",
+        "hi": "मंदार पर्वत का तिरहुता अभिलेख"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATirhuta_Script_at_Mandar_Hills_of_Banka_District.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Tirhuta_Script_at_Mandar_Hills_of_Banka_District.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -6560,7 +6612,7 @@
       "id": "img-banka-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-banka",
       "actualLocation": "Mandar Hill Reservoir, Banka, Banka, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6626,7 +6678,7 @@
       "id": "img-banka-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-banka",
       "actualLocation": "Bounsi Banka, Banka, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6692,7 +6744,7 @@
       "id": "img-banka-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-banka",
       "actualLocation": "Bhagalpur hills Bihar, Banka, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6758,7 +6810,7 @@
       "id": "img-begusarai-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-begusarai",
       "actualLocation": "Kanwar Lake Begusarai, Begusarai, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6826,15 +6878,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-begusarai",
-      "actualLocation": "Simaria Ganga, Begusarai, Bihar",
+      "actualLocation": "Rajendra Setu at Simaria, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Simaria Ganga — Begusarai",
-        "hi": "Simaria Ganga — बेगूसराय"
+        "en": "Rajendra Setu at Simaria",
+        "hi": "सिमरिया का राजेंद्र सेतु"
       },
       "altText": {
-        "en": "Simaria Ganga in Begusarai district, Bihar.",
-        "hi": "बेगूसराय ज़िले, बिहार में स्थित Simaria Ganga का दृश्य।"
+        "en": "Rajendra Setu at Simaria",
+        "hi": "सिमरिया का राजेंद्र सेतु"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARajendra_Bridge_at_Simariya.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Rajendra_Bridge_at_Simariya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -6890,7 +6942,7 @@
       "id": "img-begusarai-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-begusarai",
       "actualLocation": "Naulakha Temple Begusarai, Begusarai, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -6956,7 +7008,7 @@
       "id": "img-begusarai-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-begusarai",
       "actualLocation": "Barauni Bihar, Begusarai, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -7022,7 +7074,7 @@
       "id": "img-bhagalpur-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-bhagalpur",
       "actualLocation": "Vikramshila University ruins, Bhagalpur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -7088,7 +7140,7 @@
       "id": "img-bhagalpur-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-bhagalpur",
       "actualLocation": "Vikramshila & Anga Heritage, Bhagalpur, Bhagalpur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -7156,15 +7208,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-bhagalpur",
-      "actualLocation": "Bhagalpur Ganga ghat, Bhagalpur, Bihar",
+      "actualLocation": "Chhath at Narayanpur Ganga Ghat, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Bhagalpur Ganga ghat — Bhagalpur",
-        "hi": "Bhagalpur Ganga ghat — भागलपुर"
+        "en": "Chhath at Narayanpur Ganga Ghat",
+        "hi": "नारायणपुर गंगा घाट पर छठ"
       },
       "altText": {
-        "en": "Bhagalpur Ganga ghat in Bhagalpur district, Bihar.",
-        "hi": "भागलपुर ज़िले, बिहार में स्थित Bhagalpur Ganga ghat का दृश्य।"
+        "en": "Chhath at Narayanpur Ganga Ghat",
+        "hi": "नारायणपुर गंगा घाट पर छठ"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANarayanpur_Ganga_Ghat%2C_Chhath_Puja%2CBhagalpur_district.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Narayanpur_Ganga_Ghat%2C_Chhath_Puja%2CBhagalpur_district.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -7222,15 +7274,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-bhagalpur",
-      "actualLocation": "Vikramshila Setu Bhagalpur, Bhagalpur, Bihar",
+      "actualLocation": "Vikramshila Setu, Bhagalpur, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Vikramshila Setu Bhagalpur — Bhagalpur",
-        "hi": "Vikramshila Setu Bhagalpur — भागलपुर"
+        "en": "Vikramshila Setu, Bhagalpur",
+        "hi": "विक्रमशिला सेतु, भागलपुर"
       },
       "altText": {
-        "en": "Vikramshila Setu Bhagalpur in Bhagalpur district, Bihar.",
-        "hi": "भागलपुर ज़िले, बिहार में स्थित Vikramshila Setu Bhagalpur का दृश्य।"
+        "en": "Vikramshila Setu, Bhagalpur",
+        "hi": "विक्रमशिला सेतु, भागलपुर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AVikarmShila_Bridge_(_Bhagalpur_).jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/VikarmShila_Bridge_%28_Bhagalpur_%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -7288,15 +7340,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-bhojpur",
-      "actualLocation": "Arrah Junction, Bhojpur, Bihar",
+      "actualLocation": "Ara Junction, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Arrah Junction — Bhojpur",
-        "hi": "Arrah Junction — भोजपुर"
+        "en": "Ara Junction",
+        "hi": "आरा जंक्शन"
       },
       "altText": {
-        "en": "Arrah Junction in Bhojpur district, Bihar.",
-        "hi": "भोजपुर ज़िले, बिहार में स्थित Arrah Junction का दृश्य।"
+        "en": "Ara Junction",
+        "hi": "आरा जंक्शन"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAra_Junction.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ara_Junction.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -7352,7 +7404,7 @@
       "id": "img-bhojpur-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-bhojpur",
       "actualLocation": "Arrah Chhapra Bridge, Bhojpur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -7418,7 +7470,7 @@
       "id": "img-bhojpur-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-bhojpur",
       "actualLocation": "Koelwar Bridge & Son River, Bhojpur, Bhojpur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -7484,7 +7536,7 @@
       "id": "img-buxar-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-buxar",
       "actualLocation": "Buxar Fort, Buxar, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -7550,7 +7602,7 @@
       "id": "img-buxar-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-buxar",
       "actualLocation": "Chausa Buxar, Buxar, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -7618,15 +7670,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-buxar",
-      "actualLocation": "Buxar temple, Buxar, Bihar",
+      "actualLocation": "Naulakha Temple, Buxar, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Buxar temple — Buxar",
-        "hi": "Buxar temple — बक्सर"
+        "en": "Naulakha Temple, Buxar",
+        "hi": "नौलखा मंदिर, बक्सर"
       },
       "altText": {
-        "en": "Buxar temple in Buxar district, Bihar.",
-        "hi": "बक्सर ज़िले, बिहार में स्थित Buxar temple का दृश्य।"
+        "en": "Naulakha Temple, Buxar",
+        "hi": "नौलखा मंदिर, बक्सर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ANaulakhaMandirAtBuxar.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/NaulakhaMandirAtBuxar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -7684,15 +7736,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-buxar",
-      "actualLocation": "Ganga Buxar, Buxar, Bihar",
+      "actualLocation": "The Ganga at Buxar, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Ganga Buxar — Buxar",
-        "hi": "Ganga Buxar — बक्सर"
+        "en": "The Ganga at Buxar",
+        "hi": "बक्सर में गंगा"
       },
       "altText": {
-        "en": "Ganga Buxar in Buxar district, Bihar.",
-        "hi": "बक्सर ज़िले, बिहार में स्थित Ganga Buxar का दृश्य।"
+        "en": "The Ganga at Buxar",
+        "hi": "बक्सर में गंगा"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGanges_river_at_buxar_famous_for_battle_of_buxar_and_lord_rama.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Ganges_river_at_buxar_famous_for_battle_of_buxar_and_lord_rama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -7748,7 +7800,7 @@
       "id": "img-darbhanga-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-darbhanga",
       "actualLocation": "Darbhanga Raj Palace, Darbhanga, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -7814,7 +7866,7 @@
       "id": "img-darbhanga-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-darbhanga",
       "actualLocation": "Shyama Kali Temple Darbhanga, Darbhanga, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -7882,15 +7934,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-darbhanga",
-      "actualLocation": "Darbhanga temple, Darbhanga, Bihar",
+      "actualLocation": "Radha Krishna Temple, Darbhanga, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Darbhanga temple — Darbhanga",
-        "hi": "Darbhanga temple — दरभंगा"
+        "en": "Radha Krishna Temple, Darbhanga",
+        "hi": "राधा कृष्ण मंदिर, दरभंगा"
       },
       "altText": {
-        "en": "Darbhanga temple in Darbhanga district, Bihar.",
-        "hi": "दरभंगा ज़िले, बिहार में स्थित Darbhanga temple का दृश्य।"
+        "en": "Radha Krishna Temple, Darbhanga",
+        "hi": "राधा कृष्ण मंदिर, दरभंगा"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARadha_Krishna_Temple%2C_Darbhanga%2C_Bihar.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Radha_Krishna_Temple%2C_Darbhanga%2C_Bihar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -7948,15 +8000,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-darbhanga",
-      "actualLocation": "Darbhanga Fort, Darbhanga, Bihar",
+      "actualLocation": "Main gate of Darbhanga Fort, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Darbhanga Fort — Darbhanga",
-        "hi": "Darbhanga Fort — दरभंगा"
+        "en": "Main gate of Darbhanga Fort",
+        "hi": "दरभंगा किले का मुख्य द्वार"
       },
       "altText": {
-        "en": "Darbhanga Fort in Darbhanga district, Bihar.",
-        "hi": "दरभंगा ज़िले, बिहार में स्थित Darbhanga Fort का दृश्य।"
+        "en": "Main gate of Darbhanga Fort",
+        "hi": "दरभंगा किले का मुख्य द्वार"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMain_Gate_of_Darbhanga_Fort.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Main_Gate_of_Darbhanga_Fort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -8014,15 +8066,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-east-champaran",
-      "actualLocation": "Kesaria Stupa, East Champaran, Bihar",
+      "actualLocation": "Kesaria Stupa, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Kesaria Stupa — East Champaran",
-        "hi": "Kesaria Stupa — पूर्वी चंपारण"
+        "en": "Kesaria Stupa",
+        "hi": "केसरिया स्तूप"
       },
       "altText": {
-        "en": "Kesaria Stupa in East Champaran district, Bihar.",
-        "hi": "पूर्वी चंपारण ज़िले, बिहार में स्थित Kesaria Stupa का दृश्य।"
+        "en": "Kesaria Stupa",
+        "hi": "केसरिया स्तूप"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKesariya.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Kesariya.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -8078,7 +8130,7 @@
       "id": "img-east-champaran-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-east-champaran",
       "actualLocation": "Motihari & Champaran Heritage, East Champaran, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -8144,7 +8196,7 @@
       "id": "img-east-champaran-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-east-champaran",
       "actualLocation": "East Champaran Bihar, East Champaran, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -8210,7 +8262,7 @@
       "id": "img-gaya-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-gaya",
       "actualLocation": "Mahabodhi Temple Bodh Gaya, Gaya Ji, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -8278,15 +8330,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-gaya",
-      "actualLocation": "Vishnupad Temple Gaya, Gaya Ji, Bihar",
+      "actualLocation": "Vishnupad Temple, Gaya, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Vishnupad Temple Gaya — Gaya Ji",
-        "hi": "Vishnupad Temple Gaya — गया जी"
+        "en": "Vishnupad Temple, Gaya",
+        "hi": "विष्णुपद मंदिर, गया"
       },
       "altText": {
-        "en": "Vishnupad Temple Gaya in Gaya Ji district, Bihar.",
-        "hi": "गया जी ज़िले, बिहार में स्थित Vishnupad Temple Gaya का दृश्य।"
+        "en": "Vishnupad Temple, Gaya",
+        "hi": "विष्णुपद मंदिर, गया"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AVishnupad_Temple.JPG",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Vishnupad_Temple.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -8344,15 +8396,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-gaya",
-      "actualLocation": "Great Buddha Statue, Bodh Gaya, Gaya Ji, Bihar",
+      "actualLocation": "Great Buddha Statue, Bodh Gaya, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
         "en": "Great Buddha Statue, Bodh Gaya",
-        "hi": "Great Buddha Statue, Bodh Gaya (गया जी)"
+        "hi": "विशाल बुद्ध प्रतिमा, बोधगया"
       },
       "altText": {
-        "en": "Great Buddha Statue, Bodh Gaya in Gaya Ji, Bihar.",
-        "hi": "गया जी, बिहार में Great Buddha Statue, Bodh Gaya।"
+        "en": "Great Buddha Statue, Bodh Gaya",
+        "hi": "विशाल बुद्ध प्रतिमा, बोधगया"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3A80_feet_Giant_Lord_Buddha_Statue_Bodh_Gaya_India_-_panoramio.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/80_feet_Giant_Lord_Buddha_Statue_Bodh_Gaya_India_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -8408,7 +8460,7 @@
       "id": "img-gaya-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-gaya",
       "actualLocation": "Dungeshwari Hills Gaya, Gaya Ji, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -8476,15 +8528,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-gopalganj",
-      "actualLocation": "Thawe Durga Temple Gopalganj, Gopalganj, Bihar",
+      "actualLocation": "Thawe Durga Temple, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Thawe Durga Temple Gopalganj — Gopalganj",
-        "hi": "Thawe Durga Temple Gopalganj — गोपालगंज"
+        "en": "Thawe Durga Temple",
+        "hi": "थावे दुर्गा मंदिर"
       },
       "altText": {
-        "en": "Thawe Durga Temple Gopalganj in Gopalganj district, Bihar.",
-        "hi": "गोपालगंज ज़िले, बिहार में स्थित Thawe Durga Temple Gopalganj का दृश्य।"
+        "en": "Thawe Durga Temple",
+        "hi": "थावे दुर्गा मंदिर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AThawe_Durga_Mandir_(Out).JPG",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Thawe_Durga_Mandir_%28Out%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -8540,7 +8592,7 @@
       "id": "img-gopalganj-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-gopalganj",
       "actualLocation": "Gandak River Bihar, Gopalganj, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -8606,7 +8658,7 @@
       "id": "img-gopalganj-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-gopalganj",
       "actualLocation": "Rural North Bihar, Gopalganj, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -8672,7 +8724,7 @@
       "id": "img-gopalganj-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-gopalganj",
       "actualLocation": "Gandak bridge Bihar, Gopalganj, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -8740,15 +8792,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-jamui",
-      "actualLocation": "Jamui hills Bihar, Jamui, Bihar",
+      "actualLocation": "Raja Bari ruins, Simultala, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Jamui hills Bihar — Jamui",
-        "hi": "Jamui hills Bihar — जमुई"
+        "en": "Raja Bari ruins, Simultala",
+        "hi": "राजा बाड़ी के अवशेष, सिमुलतला"
       },
       "altText": {
-        "en": "Jamui hills Bihar in Jamui district, Bihar.",
-        "hi": "जमुई ज़िले, बिहार में स्थित Jamui hills Bihar का दृश्य।"
+        "en": "Raja Bari ruins, Simultala",
+        "hi": "राजा बाड़ी के अवशेष, सिमुलतला"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARuins_of_Raja_Badi%2C_Simultala.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Ruins_of_Raja_Badi%2C_Simultala.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -8804,7 +8856,7 @@
       "id": "img-jamui-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-jamui",
       "actualLocation": "Nagi Bird Sanctuary Jamui, Jamui, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -8872,15 +8924,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-jamui",
-      "actualLocation": "Jamui Bihar, Jamui, Bihar",
+      "actualLocation": "Kali Temple, Jamui district, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Jamui Bihar — Jamui",
-        "hi": "Jamui Bihar — जमुई"
+        "en": "Kali Temple, Jamui district",
+        "hi": "काली मंदिर, जमुई ज़िला"
       },
       "altText": {
-        "en": "Jamui Bihar in Jamui district, Bihar.",
-        "hi": "जमुई ज़िले, बिहार में स्थित Jamui Bihar का दृश्य।"
+        "en": "Kali Temple, Jamui district",
+        "hi": "काली मंदिर, जमुई ज़िला"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKali_Mandir_jamui_district.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Kali_Mandir_jamui_district.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -8936,7 +8988,7 @@
       "id": "img-jamui-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-jamui",
       "actualLocation": "Jamui station, Jamui, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -9004,15 +9056,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-jehanabad",
-      "actualLocation": "Barabar Caves, Jehanabad, Bihar",
+      "actualLocation": "Barabar cave entrances, 1870, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Barabar Caves — Jehanabad",
-        "hi": "Barabar Caves — जहानाबाद"
+        "en": "Barabar cave entrances, 1870",
+        "hi": "बराबर गुफाओं के प्रवेशद्वार, 1870"
       },
       "altText": {
-        "en": "Barabar Caves in Jehanabad district, Bihar.",
-        "hi": "जहानाबाद ज़िले, बिहार में स्थित Barabar Caves का दृश्य।"
+        "en": "Barabar cave entrances, 1870",
+        "hi": "बराबर गुफाओं के प्रवेशद्वार, 1870"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASudama_and_Lomas_Rishi_Caves_at_Barabar%2C_Bihar%2C_1870.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Sudama_and_Lomas_Rishi_Caves_at_Barabar%2C_Bihar%2C_1870.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -9070,15 +9122,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-jehanabad",
-      "actualLocation": "Sudama Cave Barabar, Jehanabad, Bihar",
+      "actualLocation": "Entrance to Sudama Cave, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Sudama Cave Barabar — Jehanabad",
-        "hi": "Sudama Cave Barabar — जहानाबाद"
+        "en": "Entrance to Sudama Cave",
+        "hi": "सुदामा गुफा का प्रवेशद्वार"
       },
       "altText": {
-        "en": "Sudama Cave Barabar in Jehanabad district, Bihar.",
-        "hi": "जहानाबाद ज़िले, बिहार में स्थित Sudama Cave Barabar का दृश्य।"
+        "en": "Entrance to Sudama Cave",
+        "hi": "सुदामा गुफा का प्रवेशद्वार"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABarabar_Caves_-_Sudama_Cave_Entrance_(9224604879).jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Barabar_Caves_-_Sudama_Cave_Entrance_%289224604879%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -9134,7 +9186,7 @@
       "id": "img-jehanabad-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-jehanabad",
       "actualLocation": "Jehanabad Bihar, Jehanabad, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -9200,7 +9252,7 @@
       "id": "img-jehanabad-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-jehanabad",
       "actualLocation": "Nagarjuni Caves, Jehanabad, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -9268,15 +9320,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-kaimur",
-      "actualLocation": "Mundeshwari Temple Kaimur, Kaimur, Bihar",
+      "actualLocation": "Mundeshwari Temple, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Mundeshwari Temple Kaimur — Kaimur",
-        "hi": "Mundeshwari Temple Kaimur — कैमूर"
+        "en": "Mundeshwari Temple",
+        "hi": "मुंडेश्वरी मंदिर"
       },
       "altText": {
-        "en": "Mundeshwari Temple Kaimur in Kaimur district, Bihar.",
-        "hi": "कैमूर ज़िले, बिहार में स्थित Mundeshwari Temple Kaimur का दृश्य।"
+        "en": "Mundeshwari Temple",
+        "hi": "मुंडेश्वरी मंदिर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMundeshwari_temple%2C_Kaimur.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Mundeshwari_temple%2C_Kaimur.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -9332,7 +9384,7 @@
       "id": "img-kaimur-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-kaimur",
       "actualLocation": "Karkat Waterfall Bihar, Kaimur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -9400,15 +9452,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-kaimur",
-      "actualLocation": "Telhar Waterfall Kaimur, Kaimur, Bihar",
+      "actualLocation": "Telhar Falls, Kaimur, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Telhar Waterfall Kaimur — Kaimur",
-        "hi": "Telhar Waterfall Kaimur — कैमूर"
+        "en": "Telhar Falls, Kaimur",
+        "hi": "तेलहर जलप्रपात, कैमूर"
       },
       "altText": {
-        "en": "Telhar Waterfall Kaimur in Kaimur district, Bihar.",
-        "hi": "कैमूर ज़िले, बिहार में स्थित Telhar Waterfall Kaimur का दृश्य।"
+        "en": "Telhar Falls, Kaimur",
+        "hi": "तेलहर जलप्रपात, कैमूर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATelharFallKaimurBihar.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/TelharFallKaimurBihar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -9464,7 +9516,7 @@
       "id": "img-kaimur-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-kaimur",
       "actualLocation": "Kaimur Wildlife Sanctuary, Kaimur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -9532,15 +9584,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-katihar",
-      "actualLocation": "Katihar Junction, Katihar, Bihar",
+      "actualLocation": "Katihar Junction, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Katihar Junction — Katihar",
-        "hi": "Katihar Junction — कटिहार"
+        "en": "Katihar Junction",
+        "hi": "कटिहार जंक्शन"
       },
       "altText": {
-        "en": "Katihar Junction in Katihar district, Bihar.",
-        "hi": "कटिहार ज़िले, बिहार में स्थित Katihar Junction का दृश्य।"
+        "en": "Katihar Junction",
+        "hi": "कटिहार जंक्शन"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKatihar_Station.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Katihar_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -9596,7 +9648,7 @@
       "id": "img-katihar-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-katihar",
       "actualLocation": "Mahananda River Bihar, Katihar, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -9662,7 +9714,7 @@
       "id": "img-katihar-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-katihar",
       "actualLocation": "Ganga Bihar boat, Katihar, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -9730,15 +9782,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-khagaria",
-      "actualLocation": "Khagaria Junction, Khagaria, Bihar",
+      "actualLocation": "Khagaria Junction at night, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Khagaria Junction — Khagaria",
-        "hi": "Khagaria Junction — खगड़िया"
+        "en": "Khagaria Junction at night",
+        "hi": "रात में खगड़िया जंक्शन"
       },
       "altText": {
-        "en": "Khagaria Junction in Khagaria district, Bihar.",
-        "hi": "खगड़िया ज़िले, बिहार में स्थित Khagaria Junction का दृश्य।"
+        "en": "Khagaria Junction at night",
+        "hi": "रात में खगड़िया जंक्शन"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKhagaria_junction_Railway_station.png",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Khagaria_junction_Railway_station.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -9794,7 +9846,7 @@
       "id": "img-khagaria-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-khagaria",
       "actualLocation": "Bagmati River Bihar, Khagaria, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -9860,7 +9912,7 @@
       "id": "img-khagaria-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-khagaria",
       "actualLocation": "Munger Ganga bridge, Khagaria, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -9928,15 +9980,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-kishanganj",
-      "actualLocation": "Kishanganj Bihar, Kishanganj, Bihar",
+      "actualLocation": "Ramzan River, Kishanganj, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Kishanganj Bihar — Kishanganj",
-        "hi": "Kishanganj Bihar — किशनगंज"
+        "en": "Ramzan River, Kishanganj",
+        "hi": "रमज़ान नदी, किशनगंज"
       },
       "altText": {
-        "en": "Kishanganj Bihar in Kishanganj district, Bihar.",
-        "hi": "किशनगंज ज़िले, बिहार में स्थित Kishanganj Bihar का दृश्य।"
+        "en": "Ramzan River, Kishanganj",
+        "hi": "रमज़ान नदी, किशनगंज"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARamzan_River.JPG",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Ramzan_River.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -9992,7 +10044,7 @@
       "id": "img-kishanganj-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-kishanganj",
       "actualLocation": "Kishanganj, Kishanganj, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -10058,7 +10110,7 @@
       "id": "img-kishanganj-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-kishanganj",
       "actualLocation": "Tea Gardens of Kishanganj, Kishanganj, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -10126,15 +10178,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-lakhisarai",
-      "actualLocation": "Ashok Dham Lakhisarai, Lakhisarai, Bihar",
+      "actualLocation": "Ashok Dham, Lakhisarai, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Ashok Dham Lakhisarai — Lakhisarai",
-        "hi": "Ashok Dham Lakhisarai — लखीसराय"
+        "en": "Ashok Dham, Lakhisarai",
+        "hi": "अशोक धाम, लखीसराय"
       },
       "altText": {
-        "en": "Ashok Dham Lakhisarai in Lakhisarai district, Bihar.",
-        "hi": "लखीसराय ज़िले, बिहार में स्थित Ashok Dham Lakhisarai का दृश्य।"
+        "en": "Ashok Dham, Lakhisarai",
+        "hi": "अशोक धाम, लखीसराय"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AAshok_Dham.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/Ashok_Dham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -10192,15 +10244,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-lakhisarai",
-      "actualLocation": "Kiul Junction Lakhisarai, Lakhisarai, Bihar",
+      "actualLocation": "Kiul Junction, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Kiul Junction Lakhisarai — Lakhisarai",
-        "hi": "Kiul Junction Lakhisarai — लखीसराय"
+        "en": "Kiul Junction",
+        "hi": "किऊल जंक्शन"
       },
       "altText": {
-        "en": "Kiul Junction Lakhisarai in Lakhisarai district, Bihar.",
-        "hi": "लखीसराय ज़िले, बिहार में स्थित Kiul Junction Lakhisarai का दृश्य।"
+        "en": "Kiul Junction",
+        "hi": "किऊल जंक्शन"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKiul_Railway_Station.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Kiul_Railway_Station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -10258,15 +10310,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-lakhisarai",
-      "actualLocation": "Shringi Rishi Lakhisarai, Lakhisarai, Bihar",
+      "actualLocation": "Shringi Rishi Dham, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Shringi Rishi Lakhisarai — Lakhisarai",
-        "hi": "Shringi Rishi Lakhisarai — लखीसराय"
+        "en": "Shringi Rishi Dham",
+        "hi": "शृंगी ऋषि धाम"
       },
       "altText": {
-        "en": "Shringi Rishi Lakhisarai in Lakhisarai district, Bihar.",
-        "hi": "लखीसराय ज़िले, बिहार में स्थित Shringi Rishi Lakhisarai का दृश्य।"
+        "en": "Shringi Rishi Dham",
+        "hi": "शृंगी ऋषि धाम"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AShringi_Rishi_Dham_Hindu_temple_in_lakhisarai%2C_Bihar.IMG_20180806_145716.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Shringi_Rishi_Dham_Hindu_temple_in_lakhisarai%2C_Bihar.IMG_20180806_145716.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -10324,15 +10376,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-madhepura",
-      "actualLocation": "Singheshwar Temple Madhepura, Madhepura, Bihar",
+      "actualLocation": "Singheshwar Sthan Temple, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Singheshwar Temple Madhepura — Madhepura",
-        "hi": "Singheshwar Temple Madhepura — मधेपुरा"
+        "en": "Singheshwar Sthan Temple",
+        "hi": "सिंहेश्वर स्थान मंदिर"
       },
       "altText": {
-        "en": "Singheshwar Temple Madhepura in Madhepura district, Bihar.",
-        "hi": "मधेपुरा ज़िले, बिहार में स्थित Singheshwar Temple Madhepura का दृश्य।"
+        "en": "Singheshwar Sthan Temple",
+        "hi": "सिंहेश्वर स्थान मंदिर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMadhepura-Singheswar_Sthan_Mandir-1.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Madhepura-Singheswar_Sthan_Mandir-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -10388,7 +10440,7 @@
       "id": "img-madhepura-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-madhepura",
       "actualLocation": "Madhepura electric locomotive, Madhepura, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -10454,7 +10506,7 @@
       "id": "img-madhepura-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-madhepura",
       "actualLocation": "Kosi plains Bihar, Madhepura, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -10520,7 +10572,7 @@
       "id": "img-madhepura-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-madhepura",
       "actualLocation": "Mithila village pond Bihar, Madhepura, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -10588,15 +10640,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-madhubani",
-      "actualLocation": "Rajnagar Palace Madhubani, Madhubani, Bihar",
+      "actualLocation": "Durga Temple at Rajnagar, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Rajnagar Palace Madhubani — Madhubani",
-        "hi": "Rajnagar Palace Madhubani — मधुबनी"
+        "en": "Durga Temple at Rajnagar",
+        "hi": "राजनगर का दुर्गा मंदिर"
       },
       "altText": {
-        "en": "Rajnagar Palace Madhubani in Madhubani district, Bihar.",
-        "hi": "मधुबनी ज़िले, बिहार में स्थित Rajnagar Palace Madhubani का दृश्य।"
+        "en": "Durga Temple at Rajnagar",
+        "hi": "राजनगर का दुर्गा मंदिर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ADurga_Temple_at_Rajnagar.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Durga_Temple_at_Rajnagar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -10652,7 +10704,7 @@
       "id": "img-madhubani-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-madhubani",
       "actualLocation": "Madhubani temple, Madhubani, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -10720,15 +10772,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-madhubani",
-      "actualLocation": "Saurath Madhubani, Madhubani, Bihar",
+      "actualLocation": "Saurath Sabha, Madhubani, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Saurath Madhubani — Madhubani",
-        "hi": "Saurath Madhubani — मधुबनी"
+        "en": "Saurath Sabha, Madhubani",
+        "hi": "सौराठ सभा, मधुबनी"
       },
       "altText": {
-        "en": "Saurath Madhubani in Madhubani district, Bihar.",
-        "hi": "मधुबनी ज़िले, बिहार में स्थित Saurath Madhubani का दृश्य।"
+        "en": "Saurath Sabha, Madhubani",
+        "hi": "सौराठ सभा, मधुबनी"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASaurath_Sabha-11.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Saurath_Sabha-11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -10784,7 +10836,7 @@
       "id": "img-madhubani-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-madhubani",
       "actualLocation": "Madhubani railway station, Madhubani, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -10850,7 +10902,7 @@
       "id": "img-munger-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-munger",
       "actualLocation": "Munger Fort, Munger, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -10916,7 +10968,7 @@
       "id": "img-munger-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-munger",
       "actualLocation": "Bihar School of Yoga Munger, Munger, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -10982,7 +11034,7 @@
       "id": "img-munger-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-munger",
       "actualLocation": "Bhimbandh Wildlife Sanctuary, Munger, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -11050,15 +11102,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-munger",
-      "actualLocation": "Jamalpur Railway Workshop, Munger, Bihar",
+      "actualLocation": "Boiler shop at Jamalpur Railway Workshop, 1897, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Jamalpur Railway Workshop — Munger",
-        "hi": "Jamalpur Railway Workshop — मुंगेर"
+        "en": "Boiler shop at Jamalpur Railway Workshop, 1897",
+        "hi": "जमालपुर रेल कारखाने की बॉयलर शॉप, 1897"
       },
       "altText": {
-        "en": "Jamalpur Railway Workshop in Munger district, Bihar.",
-        "hi": "मुंगेर ज़िले, बिहार में स्थित Jamalpur Railway Workshop का दृश्य।"
+        "en": "Boiler shop at Jamalpur Railway Workshop, 1897",
+        "hi": "जमालपुर रेल कारखाने की बॉयलर शॉप, 1897"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABoiler_Shop_-_West_Bay_Jamalpur_Railway_Workshops_-_1897.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Boiler_Shop_-_West_Bay_Jamalpur_Railway_Workshops_-_1897.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -11116,15 +11168,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-muzaffarpur",
-      "actualLocation": "Baba Garibnath Temple Muzaffarpur, Muzaffarpur, Bihar",
+      "actualLocation": "Spire of Garibnath Temple, Muzaffarpur, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Baba Garibnath Temple Muzaffarpur — Muzaffarpur",
-        "hi": "Baba Garibnath Temple Muzaffarpur — मुजफ्फरपुर"
+        "en": "Spire of Garibnath Temple, Muzaffarpur",
+        "hi": "गरीबनाथ मंदिर का शिखर, मुज़फ़्फ़रपुर"
       },
       "altText": {
-        "en": "Baba Garibnath Temple Muzaffarpur in Muzaffarpur district, Bihar.",
-        "hi": "मुजफ्फरपुर ज़िले, बिहार में स्थित Baba Garibnath Temple Muzaffarpur का दृश्य।"
+        "en": "Spire of Garibnath Temple, Muzaffarpur",
+        "hi": "गरीबनाथ मंदिर का शिखर, मुज़फ़्फ़रपुर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AShikhar_of_Garib_Nath_Mandir_Muzaffarpur.png",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Shikhar_of_Garib_Nath_Mandir_Muzaffarpur.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -11182,15 +11234,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-muzaffarpur",
-      "actualLocation": "Burhi Gandak Muzaffarpur, Muzaffarpur, Bihar",
+      "actualLocation": "Buddha Purnima bathing on the Burhi Gandak, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Burhi Gandak Muzaffarpur — Muzaffarpur",
-        "hi": "Burhi Gandak Muzaffarpur — मुजफ्फरपुर"
+        "en": "Buddha Purnima bathing on the Burhi Gandak",
+        "hi": "बूढ़ी गंडक में बुद्ध पूर्णिमा स्नान"
       },
       "altText": {
-        "en": "Burhi Gandak Muzaffarpur in Muzaffarpur district, Bihar.",
-        "hi": "मुजफ्फरपुर ज़िले, बिहार में स्थित Burhi Gandak Muzaffarpur का दृश्य।"
+        "en": "Buddha Purnima bathing on the Burhi Gandak",
+        "hi": "बूढ़ी गंडक में बुद्ध पूर्णिमा स्नान"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3APeople_talking_bath_in_Budhi_Gandak_river_on_the_ocasion_of_Buddha_purnima_in_Muzaffarpur%2C_Bihar%2C_India.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/People_talking_bath_in_Budhi_Gandak_river_on_the_ocasion_of_Buddha_purnima_in_Muzaffarpur%2C_Bihar%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -11246,7 +11298,7 @@
       "id": "img-muzaffarpur-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-muzaffarpur",
       "actualLocation": "Muzaffarpur Bihar, Muzaffarpur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -11312,7 +11364,7 @@
       "id": "img-muzaffarpur-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-muzaffarpur",
       "actualLocation": "Muzaffarpur city Bihar, Muzaffarpur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -11378,7 +11430,7 @@
       "id": "img-nalanda-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-nalanda",
       "actualLocation": "Vishwa Shanti Stupa Rajgir, Nalanda, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -11446,15 +11498,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-nalanda",
-      "actualLocation": "Pawapuri Jal Mandir, Nalanda, Bihar",
+      "actualLocation": "Jal Mandir, Pawapuri, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Pawapuri Jal Mandir — Nalanda",
-        "hi": "Pawapuri Jal Mandir — नालंदा"
+        "en": "Jal Mandir, Pawapuri",
+        "hi": "जल मंदिर, पावापुरी"
       },
       "altText": {
-        "en": "Pawapuri Jal Mandir in Nalanda district, Bihar.",
-        "hi": "नालंदा ज़िले, बिहार में स्थित Pawapuri Jal Mandir का दृश्य।"
+        "en": "Jal Mandir, Pawapuri",
+        "hi": "जल मंदिर, पावापुरी"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AJal_Mandir_-_Pawapuri_02.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Jal_Mandir_-_Pawapuri_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -11512,15 +11564,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-nawada",
-      "actualLocation": "Kakolat Waterfall Nawada, Nawada, Bihar",
+      "actualLocation": "Approach to Kakolat Falls, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Kakolat Waterfall Nawada — Nawada",
-        "hi": "Kakolat Waterfall Nawada — नवादा"
+        "en": "Approach to Kakolat Falls",
+        "hi": "ककोलत जलप्रपात का रास्ता"
       },
       "altText": {
-        "en": "Kakolat Waterfall Nawada in Nawada district, Bihar.",
-        "hi": "नवादा ज़िले, बिहार में स्थित Kakolat Waterfall Nawada का दृश्य।"
+        "en": "Approach to Kakolat Falls",
+        "hi": "ककोलत जलप्रपात का रास्ता"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKakolat_waterfall%2C_starting_point%2C_Bihar%2C_India.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Kakolat_waterfall%2C_starting_point%2C_Bihar%2C_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -11576,7 +11628,7 @@
       "id": "img-nawada-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-nawada",
       "actualLocation": "Nawada Bihar, Nawada, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -11642,7 +11694,7 @@
       "id": "img-nawada-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-nawada",
       "actualLocation": "Nawada railway station, Nawada, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -11708,7 +11760,7 @@
       "id": "img-nawada-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-nawada",
       "actualLocation": "Nawada district, Nawada, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -11774,7 +11826,7 @@
       "id": "img-purnia-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-purnia",
       "actualLocation": "Purnia temple, Purnia, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -11840,7 +11892,7 @@
       "id": "img-purnia-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-purnia",
       "actualLocation": "Purnia Bihar, Purnia, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -11906,7 +11958,7 @@
       "id": "img-purnia-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-purnia",
       "actualLocation": "Seemanchal Plains, Purnia, Purnia, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -11972,7 +12024,7 @@
       "id": "img-purnia-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-purnia",
       "actualLocation": "Purnea Bihar, Purnia, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -12040,15 +12092,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-rohtas",
-      "actualLocation": "Sher Shah Suri Tomb Sasaram, Rohtas, Bihar",
+      "actualLocation": "Sher Shah Suri’s tomb, Sasaram, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Sher Shah Suri Tomb Sasaram — Rohtas",
-        "hi": "Sher Shah Suri Tomb Sasaram — रोहतास"
+        "en": "Sher Shah Suri’s tomb, Sasaram",
+        "hi": "शेरशाह सूरी का मकबरा, सासाराम"
       },
       "altText": {
-        "en": "Sher Shah Suri Tomb Sasaram in Rohtas district, Bihar.",
-        "hi": "रोहतास ज़िले, बिहार में स्थित Sher Shah Suri Tomb Sasaram का दृश्य।"
+        "en": "Sher Shah Suri’s tomb, Sasaram",
+        "hi": "शेरशाह सूरी का मकबरा, सासाराम"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASher_Shah_Suri_Tomb.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Sher_Shah_Suri_Tomb.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -12106,15 +12158,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-rohtas",
-      "actualLocation": "Rohtasgarh Fort, Rohtas, Bihar",
+      "actualLocation": "Gateway of Rohtasgarh Fort, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Rohtasgarh Fort — Rohtas",
-        "hi": "Rohtasgarh Fort — रोहतास"
+        "en": "Gateway of Rohtasgarh Fort",
+        "hi": "रोहतासगढ़ किले का प्रवेशद्वार"
       },
       "altText": {
-        "en": "Rohtasgarh Fort in Rohtas district, Bihar.",
-        "hi": "रोहतास ज़िले, बिहार में स्थित Rohtasgarh Fort का दृश्य।"
+        "en": "Gateway of Rohtasgarh Fort",
+        "hi": "रोहतासगढ़ किले का प्रवेशद्वार"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARohtasgarh_Fort_Entrance.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/Rohtasgarh_Fort_Entrance.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -12172,15 +12224,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-rohtas",
-      "actualLocation": "Hasan Khan Suri Tomb Sasaram, Rohtas, Bihar",
+      "actualLocation": "Tomb of Hasan Khan Suri, Sasaram, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Hasan Khan Suri Tomb Sasaram — Rohtas",
-        "hi": "Hasan Khan Suri Tomb Sasaram — रोहतास"
+        "en": "Tomb of Hasan Khan Suri, Sasaram",
+        "hi": "हसन ख़ान सूरी का मकबरा, सासाराम"
       },
       "altText": {
-        "en": "Hasan Khan Suri Tomb Sasaram in Rohtas district, Bihar.",
-        "hi": "रोहतास ज़िले, बिहार में स्थित Hasan Khan Suri Tomb Sasaram का दृश्य।"
+        "en": "Tomb of Hasan Khan Suri, Sasaram",
+        "hi": "हसन ख़ान सूरी का मकबरा, सासाराम"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ATomb_of_Hasan_Khan_Suri.JPG",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Tomb_of_Hasan_Khan_Suri.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -12238,15 +12290,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-rohtas",
-      "actualLocation": "Dehri on Sone, Rohtas, Bihar",
+      "actualLocation": "Indrapuri Barrage, Dehri, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Dehri on Sone — Rohtas",
-        "hi": "Dehri on Sone — रोहतास"
+        "en": "Indrapuri Barrage, Dehri",
+        "hi": "इंद्रपुरी बराज, डेहरी"
       },
       "altText": {
-        "en": "Dehri on Sone in Rohtas district, Bihar.",
-        "hi": "रोहतास ज़िले, बिहार में स्थित Dehri on Sone का दृश्य।"
+        "en": "Indrapuri Barrage, Dehri",
+        "hi": "इंद्रपुरी बराज, डेहरी"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AIndrapuri_Dam%2CDehri-on-sone.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8d/Indrapuri_Dam%2CDehri-on-sone.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -12304,15 +12356,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-saharsa",
-      "actualLocation": "Ugratara Temple Mahishi Saharsa, Saharsa, Bihar",
+      "actualLocation": "Ugratara Temple, Mahishi, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Ugratara Temple Mahishi Saharsa — Saharsa",
-        "hi": "Ugratara Temple Mahishi Saharsa — सहरसा"
+        "en": "Ugratara Temple, Mahishi",
+        "hi": "उग्रतारा मंदिर, महिषी"
       },
       "altText": {
-        "en": "Ugratara Temple Mahishi Saharsa in Saharsa district, Bihar.",
-        "hi": "सहरसा ज़िले, बिहार में स्थित Ugratara Temple Mahishi Saharsa का दृश्य।"
+        "en": "Ugratara Temple, Mahishi",
+        "hi": "उग्रतारा मंदिर, महिषी"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AUgratara_Shakti_Peeth_(Temple)_in_Mahishi%2C_Near_Saharsa_Town.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Ugratara_Shakti_Peeth_%28Temple%29_in_Mahishi%2C_Near_Saharsa_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -12368,7 +12420,7 @@
       "id": "img-saharsa-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-saharsa",
       "actualLocation": "Kandaha Sun Temple Saharsa, Saharsa, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -12436,15 +12488,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-saharsa",
-      "actualLocation": "Matsyagandha Saharsa, Saharsa, Bihar",
+      "actualLocation": "Matsyagandha Temple, Saharsa, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Matsyagandha Saharsa — Saharsa",
-        "hi": "Matsyagandha Saharsa — सहरसा"
+        "en": "Matsyagandha Temple, Saharsa",
+        "hi": "मत्स्यगंधा मंदिर, सहरसा"
       },
       "altText": {
-        "en": "Matsyagandha Saharsa in Saharsa district, Bihar.",
-        "hi": "सहरसा ज़िले, बिहार में स्थित Matsyagandha Saharsa का दृश्य।"
+        "en": "Matsyagandha Temple, Saharsa",
+        "hi": "मत्स्यगंधा मंदिर, सहरसा"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AMatsyagandha_Temple_in_Saharsa_Town.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Matsyagandha_Temple_in_Saharsa_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -12502,15 +12554,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-saharsa",
-      "actualLocation": "Kosi River Saharsa, Saharsa, Bihar",
+      "actualLocation": "A channel of the Kosi near Saharsa, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Kosi River Saharsa — Saharsa",
-        "hi": "Kosi River Saharsa — सहरसा"
+        "en": "A channel of the Kosi near Saharsa",
+        "hi": "सहरसा के पास कोसी की एक धारा"
       },
       "altText": {
-        "en": "Kosi River Saharsa in Saharsa district, Bihar.",
-        "hi": "सहरसा ज़िले, बिहार में स्थित Kosi River Saharsa का दृश्य।"
+        "en": "A channel of the Kosi near Saharsa",
+        "hi": "सहरसा के पास कोसी की एक धारा"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AA_Distributary_of_Kosi_River_near_Saharsa_Town.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/A_Distributary_of_Kosi_River_near_Saharsa_Town.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -12568,15 +12620,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-samastipur",
-      "actualLocation": "Vidyapati Dham, Samastipur, Bihar",
+      "actualLocation": "Vidyapati Dham, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Vidyapati Dham — Samastipur",
-        "hi": "Vidyapati Dham — समस्तीपुर"
+        "en": "Vidyapati Dham",
+        "hi": "विद्यापति धाम"
       },
       "altText": {
-        "en": "Vidyapati Dham in Samastipur district, Bihar.",
-        "hi": "समस्तीपुर ज़िले, बिहार में स्थित Vidyapati Dham का दृश्य।"
+        "en": "Vidyapati Dham",
+        "hi": "विद्यापति धाम"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AVidyapati-dham-mandir.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Vidyapati-dham-mandir.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -12632,7 +12684,7 @@
       "id": "img-samastipur-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-samastipur",
       "actualLocation": "Pusa Agricultural University Bihar, Samastipur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -12698,7 +12750,7 @@
       "id": "img-samastipur-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-samastipur",
       "actualLocation": "Samastipur Junction, Samastipur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -12764,7 +12816,7 @@
       "id": "img-samastipur-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-samastipur",
       "actualLocation": "Samastipur, Samastipur, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -12832,15 +12884,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-saran",
-      "actualLocation": "Hariharnath Temple Sonepur, Saran, Bihar",
+      "actualLocation": "Hariharnath Temple, Sonpur, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Hariharnath Temple Sonepur — Saran",
-        "hi": "Hariharnath Temple Sonepur — सारण"
+        "en": "Hariharnath Temple, Sonpur",
+        "hi": "हरिहरनाथ मंदिर, सोनपुर"
       },
       "altText": {
-        "en": "Hariharnath Temple Sonepur in Saran district, Bihar.",
-        "hi": "सारण ज़िले, बिहार में स्थित Hariharnath Temple Sonepur का दृश्य।"
+        "en": "Hariharnath Temple, Sonpur",
+        "hi": "हरिहरनाथ मंदिर, सोनपुर"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AHariharnath_temple%2C_Sonepur._(5448166304).jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Hariharnath_temple%2C_Sonepur._%285448166304%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -12896,7 +12948,7 @@
       "id": "img-saran-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-saran",
       "actualLocation": "Chhapra Bihar, Saran, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -12962,7 +13014,7 @@
       "id": "img-saran-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-saran",
       "actualLocation": "Chhapra Junction, Saran, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13030,15 +13082,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-saran",
-      "actualLocation": "Sonepur bridge, Saran, Bihar",
+      "actualLocation": "Digha–Sonpur rail bridge, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Sonepur bridge — Saran",
-        "hi": "Sonepur bridge — सारण"
+        "en": "Digha–Sonpur rail bridge",
+        "hi": "दीघा–सोनपुर रेल पुल"
       },
       "altText": {
-        "en": "Sonepur bridge in Saran district, Bihar.",
-        "hi": "सारण ज़िले, बिहार में स्थित Sonepur bridge का दृश्य।"
+        "en": "Digha–Sonpur rail bridge",
+        "hi": "दीघा–सोनपुर रेल पुल"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3A%E0%A4%A6%E0%A5%80%E0%A4%98%E0%A4%BE_(%E0%A4%AA%E0%A4%9F%E0%A4%A8%E0%A4%BE)_%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A4%AA%E0%A5%81%E0%A4%B0_%E0%A4%B0%E0%A5%87%E0%A4%B2_%E0%A4%AA%E0%A5%81%E0%A4%B2_%E0%A5%A7.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/%E0%A4%A6%E0%A5%80%E0%A4%98%E0%A4%BE_%28%E0%A4%AA%E0%A4%9F%E0%A4%A8%E0%A4%BE%29_%E0%A4%B8%E0%A5%8B%E0%A4%A8%E0%A4%AA%E0%A5%81%E0%A4%B0_%E0%A4%B0%E0%A5%87%E0%A4%B2_%E0%A4%AA%E0%A5%81%E0%A4%B2_%E0%A5%A7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -13094,7 +13146,7 @@
       "id": "img-sheikhpura-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sheikhpura",
       "actualLocation": "Sheikhpura Bihar, Sheikhpura, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13160,7 +13212,7 @@
       "id": "img-sheikhpura-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sheikhpura",
       "actualLocation": "Girihinda Hills, Sheikhpura, Sheikhpura, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13226,7 +13278,7 @@
       "id": "img-sheikhpura-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sheikhpura",
       "actualLocation": "Magadh Countryside, Sheikhpura, Sheikhpura, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13292,7 +13344,7 @@
       "id": "img-sheikhpura-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sheikhpura",
       "actualLocation": "Bihar granite hill, Sheikhpura, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13358,7 +13410,7 @@
       "id": "img-sheohar-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sheohar",
       "actualLocation": "Bagmati Basin, Sheohar, Sheohar, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13424,7 +13476,7 @@
       "id": "img-sheohar-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sheohar",
       "actualLocation": "Mithila village Bihar, Sheohar, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13490,7 +13542,7 @@
       "id": "img-sheohar-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sheohar",
       "actualLocation": "Rural Mithila Landscape, Sheohar, Sheohar, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13558,15 +13610,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-sitamarhi",
-      "actualLocation": "Punaura Dham Sitamarhi, Sitamarhi, Bihar",
+      "actualLocation": "Punaura Dham, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Punaura Dham Sitamarhi — Sitamarhi",
-        "hi": "Punaura Dham Sitamarhi — सीतामढ़ी"
+        "en": "Punaura Dham",
+        "hi": "पुनौरा धाम"
       },
       "altText": {
-        "en": "Punaura Dham Sitamarhi in Sitamarhi district, Bihar.",
-        "hi": "सीतामढ़ी ज़िले, बिहार में स्थित Punaura Dham Sitamarhi का दृश्य।"
+        "en": "Punaura Dham",
+        "hi": "पुनौरा धाम"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3APunaura_Dham.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/7/70/Punaura_Dham.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -13622,7 +13674,7 @@
       "id": "img-sitamarhi-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sitamarhi",
       "actualLocation": "Sitamarhi Bihar, Sitamarhi, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13688,7 +13740,7 @@
       "id": "img-sitamarhi-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sitamarhi",
       "actualLocation": "Sitamarhi Junction, Sitamarhi, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13754,7 +13806,7 @@
       "id": "img-sitamarhi-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sitamarhi",
       "actualLocation": "Janaki Temple Heritage, Sitamarhi, Sitamarhi, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13822,15 +13874,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-siwan",
-      "actualLocation": "Siwan Junction, Siwan, Bihar",
+      "actualLocation": "Railway lines at Siwan Junction, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Siwan Junction — Siwan",
-        "hi": "Siwan Junction — सिवान"
+        "en": "Railway lines at Siwan Junction",
+        "hi": "सीवान जंक्शन की रेल पटरियाँ"
       },
       "altText": {
-        "en": "Siwan Junction in Siwan district, Bihar.",
-        "hi": "सिवान ज़िले, बिहार में स्थित Siwan Junction का दृश्य।"
+        "en": "Railway lines at Siwan Junction",
+        "hi": "सीवान जंक्शन की रेल पटरियाँ"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ASiwan_Junction_railway_lines.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Siwan_Junction_railway_lines.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -13886,7 +13938,7 @@
       "id": "img-siwan-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-siwan",
       "actualLocation": "Ghaghara river Bihar, Siwan, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -13952,7 +14004,7 @@
       "id": "img-siwan-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-siwan",
       "actualLocation": "Siwan district, Siwan, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -14018,7 +14070,7 @@
       "id": "img-supaul-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-supaul",
       "actualLocation": "Supaul Bihar, Supaul, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -14084,7 +14136,7 @@
       "id": "img-supaul-place-3",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-supaul",
       "actualLocation": "Kosi River Bihar, Supaul, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -14150,7 +14202,7 @@
       "id": "img-supaul-place-4",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-supaul",
       "actualLocation": "Nirmali Supaul, Supaul, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -14216,7 +14268,7 @@
       "id": "img-supaul-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-supaul",
       "actualLocation": "Mithila river Bihar, Supaul, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -14282,7 +14334,7 @@
       "id": "img-vaishali-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-vaishali",
       "actualLocation": "Ashokan Pillar Vaishali, Vaishali, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -14350,15 +14402,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-vaishali",
-      "actualLocation": "Raja Vishal ka Garh Vaishali, Vaishali, Bihar",
+      "actualLocation": "Raja Vishal Ka Garh, Vaishali, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Raja Vishal ka Garh Vaishali — Vaishali",
-        "hi": "Raja Vishal ka Garh Vaishali — वैशाली"
+        "en": "Raja Vishal Ka Garh, Vaishali",
+        "hi": "राजा विशाल का गढ़, वैशाली"
       },
       "altText": {
-        "en": "Raja Vishal ka Garh Vaishali in Vaishali district, Bihar.",
-        "hi": "वैशाली ज़िले, बिहार में स्थित Raja Vishal ka Garh Vaishali का दृश्य।"
+        "en": "Raja Vishal Ka Garh, Vaishali",
+        "hi": "राजा विशाल का गढ़, वैशाली"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ARaja_Vishal_Ka_Garh.JPG",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Raja_Vishal_Ka_Garh.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -14416,15 +14468,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-vaishali",
-      "actualLocation": "Buddha Relic Stupa Vaishali, Vaishali, Bihar",
+      "actualLocation": "Buddha Relic Stupa, Vaishali, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Buddha Relic Stupa Vaishali — Vaishali",
-        "hi": "Buddha Relic Stupa Vaishali — वैशाली"
+        "en": "Buddha Relic Stupa, Vaishali",
+        "hi": "बुद्ध अवशेष स्तूप, वैशाली"
       },
       "altText": {
-        "en": "Buddha Relic Stupa Vaishali in Vaishali district, Bihar.",
-        "hi": "वैशाली ज़िले, बिहार में स्थित Buddha Relic Stupa Vaishali का दृश्य।"
+        "en": "Buddha Relic Stupa, Vaishali",
+        "hi": "बुद्ध अवशेष स्तूप, वैशाली"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABuddha_Relic_Stupa_-_Vaishali_(1).jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Buddha_Relic_Stupa_-_Vaishali_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -14480,7 +14532,7 @@
       "id": "img-vaishali-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-vaishali",
       "actualLocation": "Mahatma Gandhi Setu Hajipur, Vaishali, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -14546,7 +14598,7 @@
       "id": "img-west-champaran-place-2",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-west-champaran",
       "actualLocation": "Valmiki Tiger Reserve, West Champaran, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -14614,15 +14666,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-west-champaran",
-      "actualLocation": "Lauriya Nandangarh Ashoka Pillar, West Champaran, Bihar",
+      "actualLocation": "Ashoka pillar at Lauriya Nandangarh, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Lauriya Nandangarh Ashoka Pillar — West Champaran",
-        "hi": "Lauriya Nandangarh Ashoka Pillar — पश्चिम चंपारण"
+        "en": "Ashoka pillar at Lauriya Nandangarh",
+        "hi": "लौरिया नंदनगढ़ का अशोक स्तंभ"
       },
       "altText": {
-        "en": "Lauriya Nandangarh Ashoka Pillar in West Champaran district, Bihar.",
-        "hi": "पश्चिम चंपारण ज़िले, बिहार में स्थित Lauriya Nandangarh Ashoka Pillar का दृश्य।"
+        "en": "Ashoka pillar at Lauriya Nandangarh",
+        "hi": "लौरिया नंदनगढ़ का अशोक स्तंभ"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ALauriya_Nandangarh_Ashoka_Pillar_front.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Lauriya_Nandangarh_Ashoka_Pillar_front.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -14680,15 +14732,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-west-champaran",
-      "actualLocation": "Gandak & Terai Forests, West Champaran, West Champaran, Bihar",
+      "actualLocation": "Gandak River at Valmikinagar, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Gandak & Terai Forests, West Champaran",
-        "hi": "Gandak & Terai Forests, West Champaran (पश्चिम चंपारण)"
+        "en": "Gandak River at Valmikinagar",
+        "hi": "वाल्मीकिनगर में गंडक नदी"
       },
       "altText": {
-        "en": "Gandak & Terai Forests, West Champaran in West Champaran, Bihar.",
-        "hi": "पश्चिम चंपारण, बिहार में Gandak & Terai Forests, West Champaran।"
+        "en": "Gandak River at Valmikinagar",
+        "hi": "वाल्मीकिनगर में गंडक नदी"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AGandak_river_Valmiki_nagar_Champaran.jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Gandak_river_Valmiki_nagar_Champaran.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -14744,7 +14796,7 @@
       "id": "img-west-champaran-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-west-champaran",
       "actualLocation": "Bettiah Bihar, West Champaran, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -14812,15 +14864,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-bhojpur",
-      "actualLocation": "Koilwar Bridge, Bhojpur, Bihar",
+      "actualLocation": "Koilwar Bridge over the Son, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Koilwar Bridge, Bhojpur",
-        "hi": "Koilwar Bridge, Bhojpur (भोजपुर)"
+        "en": "Koilwar Bridge over the Son",
+        "hi": "सोन पर कोईलवर पुल"
       },
       "altText": {
-        "en": "Koilwar Bridge, Bhojpur in Bihar.",
-        "hi": "भोजपुर, बिहार में Koilwar Bridge, Bhojpur।"
+        "en": "Koilwar Bridge over the Son",
+        "hi": "सोन पर कोईलवर पुल"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3AKoilwarbridge.png",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Koilwarbridge.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -14878,15 +14930,15 @@
       "category": "district",
       "approved": true,
       "districtId": "district-east-champaran",
-      "actualLocation": "Champaran Countryside, East Champaran, East Champaran, Bihar",
+      "actualLocation": "Sunrise near Kesaria, Bihar",
       "relatedChapters": ["discover-bihar"],
       "title": {
-        "en": "Champaran Countryside, East Champaran",
-        "hi": "Champaran Countryside, East Champaran (पूर्वी चंपारण)"
+        "en": "Sunrise near Kesaria",
+        "hi": "केसरिया के पास सूर्योदय"
       },
       "altText": {
-        "en": "Champaran Countryside, East Champaran in East Champaran, Bihar.",
-        "hi": "पूर्वी चंपारण, बिहार में Champaran Countryside, East Champaran।"
+        "en": "Sunrise near Kesaria",
+        "hi": "केसरिया के पास सूर्योदय"
       },
       "originalFileDescriptionUrl": "https://commons.wikimedia.org/wiki/File%3ABihar_-_Sunrise_near_Kesariya_(9236699985).jpg",
       "originalDownloadUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Bihar_-_Sunrise_near_Kesariya_%289236699985%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
@@ -14942,7 +14994,7 @@
       "id": "img-katihar-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-katihar",
       "actualLocation": "Mahananda & Ganga Basin, Katihar, Katihar, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -15008,7 +15060,7 @@
       "id": "img-khagaria-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-khagaria",
       "actualLocation": "Kosi & Ganga Plains, Khagaria, Khagaria, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -15074,7 +15126,7 @@
       "id": "img-kishanganj-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-kishanganj",
       "actualLocation": "Tea Garden Landscape, Kishanganj, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -15140,7 +15192,7 @@
       "id": "img-lakhisarai-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-lakhisarai",
       "actualLocation": "Kiul Valley, Lakhisarai, Lakhisarai, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -15206,7 +15258,7 @@
       "id": "img-sheohar-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-sheohar",
       "actualLocation": "North Bihar Paddy Fields, Sheohar, Bihar",
       "relatedChapters": ["discover-bihar"],
@@ -15272,7 +15324,7 @@
       "id": "img-siwan-place-5",
       "type": "image",
       "category": "district",
-      "approved": true,
+      "approved": false,
       "districtId": "district-siwan",
       "actualLocation": "Rajendra Prasad Heritage, Siwan, Siwan, Bihar",
       "relatedChapters": ["discover-bihar"],

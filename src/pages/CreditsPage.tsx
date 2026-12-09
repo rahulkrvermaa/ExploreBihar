@@ -38,6 +38,29 @@ export function CreditsPage() {
         </HeritageFrame>
       </section>
 
+      <section className="mt-10">
+        <h2 className="font-display text-2xl text-text">
+          {lang === 'hi' ? 'हिंदी वाचन' : 'Hindi narration'}
+        </h2>
+        <p className="mt-2 text-sm text-text-muted">
+          {lang === 'hi'
+            ? 'अध्यायों और ज़िलों का हिंदी पाठ पाइपर की प्रथम आवाज़ से तैयार किया गया है।'
+            : 'The chapter and district recordings use the Pratham Hindi (India) voice for Piper, trained by PravalX.'}{' '}
+          <a
+            className="text-primary underline"
+            href="https://huggingface.co/rhasspy/piper-voices/blob/main/hi/hi_IN/pratham/medium/MODEL_CARD"
+          >
+            {lang === 'hi' ? 'आवाज़ का स्रोत' : 'Voice model and dataset credits'}
+          </a>
+          {' · '}
+          <a
+            className="text-primary underline"
+            href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          >
+            CC BY-NC-SA 4.0 ({lang === 'hi' ? 'प्रशिक्षण डेटा' : 'training data'})
+          </a>
+        </p>
+      </section>
       <section aria-labelledby="official-sources-heading" className="mt-12">
         <h2
           id="official-sources-heading"

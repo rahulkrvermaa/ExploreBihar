@@ -4,8 +4,8 @@ export const CHAPTER_STORIES: ChapterStory[] = [
   {
     chapterSlug: 'discover-bihar',
     openingQuoteOrNote: {
-      en: 'From the alluvial plains of the Ganga to the southern Vindhyan plateaus, Bihar spans 38 administrative districts shaped by millennia of documented human history.',
-      hi: 'गंगा के उपजाऊ मैदानों से लेकर दक्षिणी पठारी क्षेत्रों तक, बिहार के 38 प्रशासनिक ज़िले सहस्राब्दियों के प्रलेखित इतिहास को सहेजे हुए हैं।',
+      en: 'Stand on the Patna riverbank and look across the Ganga. The far bank is the beginning of north Bihar.',
+      hi: 'पटना के घाट से गंगा के उस पार देखिए। दूसरे तट से उत्तर बिहार शुरू होता है।',
     },
     sections: [
       {
@@ -37,8 +37,8 @@ export const CHAPTER_STORIES: ChapterStory[] = [
   {
     chapterSlug: 'the-land-and-its-people',
     openingQuoteOrNote: {
-      en: 'River basins, seasonal agriculture, and diverse regional languages—including Maithili, Bhojpuri, Magahi, Angika, and Vajjika—shape everyday life across Bihar.',
-      hi: 'नदी बेसिन, मौसमी कृषि और मैथिली, भोजपुरी, मगही, अंगिका व वज्जिका जैसी क्षेत्रीय भाषाएँ बिहार के जनजीवन का आधार हैं।',
+      en: 'In Kaimur, fields carry one crop after another. Travel across Bihar and the crops change, along with the languages people speak at home.',
+      hi: 'कैमूर के खेतों में एक फसल के बाद दूसरी बोई जाती है। बिहार में आगे बढ़ें तो फसलों के साथ घरों में बोली जाने वाली भाषाएँ भी बदलती हैं।',
     },
     sections: [
       {
@@ -60,8 +60,8 @@ export const CHAPTER_STORIES: ChapterStory[] = [
   {
     chapterSlug: 'ancient-knowledge-and-civilization',
     openingQuoteOrNote: {
-      en: 'Archaeological excavations at Nalanda, Vikramshila, and Vaishali attest to Bihar’s prominence in early urbanism, governance, and monastic scholarship.',
-      hi: 'नालंदा, विक्रमशिला और वैशाली में हुए पुरातात्विक उत्खनन प्राचीन शहरीकरण, गणराज्य शासन और मठवासी ज्ञान-परंपरा के प्रमाण हैं।',
+      en: 'At Nalanda and Vikramshila, the walls of monasteries still trace the spaces where generations of monks studied.',
+      hi: 'नालंदा और विक्रमशिला में विहारों की दीवारें आज भी उन जगहों का पता देती हैं जहाँ पीढ़ियों तक भिक्षुओं ने पढ़ाई की।',
     },
     sections: [
       {
@@ -101,8 +101,8 @@ export const CHAPTER_STORIES: ChapterStory[] = [
   {
     chapterSlug: 'the-land-of-enlightenment',
     openingQuoteOrNote: {
-      en: 'Bodh Gaya, Rajgir, Vaishali, and Patna Sahib hold enduring significance across Buddhist, Jain, and Sikh traditions.',
-      hi: 'बोधगया, राजगीर, वैशाली और पटना साहिब बौद्ध, जैन और सिख परंपराओं में अत्यंत महत्वपूर्ण स्थान रखते हैं।',
+      en: 'Pilgrims trace different paths across Bihar. Follow one from Bodh Gaya to Rajgir, then continue to Patna Sahib.',
+      hi: 'बिहार में तीर्थयात्रियों के कई रास्ते हैं। बोधगया से राजगीर चलें, फिर पटना साहिब पहुँचें।',
     },
     sections: [
       {
@@ -134,8 +134,8 @@ export const CHAPTER_STORIES: ChapterStory[] = [
   {
     chapterSlug: 'timeless-architecture',
     openingQuoteOrNote: {
-      en: 'From Mauryan rock-cut Barabar Caves to Sur-era sandstone mausoleums and 18th-century civic granaries, Bihar’s built heritage spans distinct architectural eras.',
-      hi: 'मौर्यकालीन शैलकृत बराबर गुफाओं से लेकर शेरशाह सूरी के बलुआ पत्थर मकबरे और 18वीं सदी के गोलघर तक, बिहार का स्थापत्य विविध युगों का साक्षी है।',
+      en: 'A tomb in a lake, a granary above a city, a fort beside a river. Each building asks something different of its site.',
+      hi: 'झील के बीच मकबरा, शहर में अनाज का भंडार और नदी किनारे किला। हर इमारत की जगह उसके काम की कहानी कहती है।',
     },
     sections: [
       {
@@ -157,8 +157,8 @@ export const CHAPTER_STORIES: ChapterStory[] = [
   {
     chapterSlug: 'natural-bihar',
     openingQuoteOrNote: {
-      en: 'Wetlands along the Ganga plain, waterfalls in southern hill ranges, and granite formations in Banka and Jamui reflect Bihar’s ecological diversity.',
-      hi: 'गंगा के मैदान की आर्द्रभूमियाँ, दक्षिणी पहाड़ियों के जलप्रपात और बांका व जमुई की चट्टानी पहाड़ियाँ बिहार की प्राकृतिक विविधता को दर्शाती हैं।',
+      en: 'Water spreads across the shallows at Kanwar Lake. At Kakolat, it plunges over a rock ledge. Both landscapes belong to Bihar.',
+      hi: 'काबर झील में पानी दूर तक फैलता है। ककोलत में पानी चट्टान की धार से नीचे गिरता है। बिहार में पानी के ये दोनों रूप दिखते हैं।',
     },
     sections: [
       {
@@ -184,8 +184,8 @@ export const CHAPTER_STORIES: ChapterStory[] = [
   {
     chapterSlug: 'living-culture',
     openingQuoteOrNote: {
-      en: 'Regional art forms—Madhubani of Mithila, Manjusha of Anga, Tikuli of Patna, Sujani embroidery, and Sikki craft—coexist with seasonal observances like Chhath Puja.',
-      hi: 'क्षेत्रीय कलाएँ—मिथिला की मधुबनी, अंग की मंजुषा, पटना की टिकुली, सुजनी कढ़ाई व सिक्की शिल्प—और छठ पूजा बिहार की जीवंत संस्कृति के स्तंभ हैं।',
+      en: 'Start with a single line in a Mithila painting. Compare it with the lines that carry a story around a Manjusha painting from Bhagalpur.',
+      hi: 'मिथिला चित्र की एक रेखा से शुरू कीजिए। फिर भागलपुर की मंजूषा कला में देखिए कि रेखाएँ कैसे एक कहानी को आगे बढ़ाती हैं।',
     },
     sections: [
       {
@@ -197,6 +197,16 @@ export const CHAPTER_STORIES: ChapterStory[] = [
         },
         mediaAssetIds: ['img-madhubani-painting', 'img-manjusha-art', 'img-tikuli-art'],
         sourceIds: ['src-madhubani-nic', 'src-bihar-foundation-arts'],
+      },
+      {
+        id: 'ch07-sonpur-mela',
+        title: { en: 'Sonpur Mela on the Gandak', hi: 'गंडक के किनारे सोनपुर मेला' },
+        body: {
+          en: 'Around Kartik Purnima, pilgrims gather at Sonpur in Saran, where the Gandak meets the Ganga. A dip at the ghats and a visit to Hariharnath Temple are part of the pilgrimage. Beyond the temple, the Harihar Kshetra fair brings together livestock traders, craft stalls and folk performers.',
+          hi: 'कार्तिक पूर्णिमा के आसपास सारण के सोनपुर में गंडक और गंगा के संगम पर श्रद्धालु जुटते हैं। घाट पर स्नान के बाद लोग हरिहरनाथ मंदिर में दर्शन करते हैं। मंदिर से आगे हरिहर क्षेत्र मेले में पशु बाज़ार लगता है, शिल्पकार अपनी दुकानें सजाते हैं और मंचों पर लोकगीत गूँजते हैं।',
+        },
+        mediaAssetIds: ['img-sonpur-fair-archive', 'img-saran-place-2'],
+        sourceIds: ['src-sonpur-guide', 'src-saran-mela'],
       },
       {
         id: 'ch07-chhath',
@@ -217,8 +227,8 @@ export const CHAPTER_STORIES: ChapterStory[] = [
   {
     chapterSlug: 'bihar-today',
     openingQuoteOrNote: {
-      en: 'Contemporary Bihar balances modern transport corridors, public universities, and agricultural livelihoods with active preservation of its built heritage.',
-      hi: 'समकालीन बिहार आधुनिक परिवहन मार्गों, विश्वविद्यालयों और कृषि आजीविका के साथ अपनी ऐतिहासिक विरासत के संरक्षण को आगे बढ़ा रहा है।',
+      en: 'On the Patna riverfront, a road now follows the Ganga. Elsewhere, bridges cross it. Together they show two ways the river shapes a journey.',
+      hi: 'पटना में एक सड़क गंगा के किनारे चलती है। दूसरी जगहों पर पुल नदी को पार करते हैं। बिहार में सफ़र के रास्ते आज भी नदी से जुड़े हैं।',
     },
     sections: [
       {

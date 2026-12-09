@@ -1,5 +1,5 @@
 import { Pause, Play, Square } from 'lucide-react';
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { Language } from '@/types';
 import {
   pauseNarration,
@@ -13,14 +13,24 @@ interface NarrationPanelProps {
   text: string;
   lang: Language;
   title: string;
+  hindiTrack?: string;
 }
 
-export function NarrationPanel({ text, lang, title }: NarrationPanelProps) {
+export function NarrationPanel(props: NarrationPanelProps) {
+  return <NarrationPlayer key={props.lang + props.text} {...props} />;
+}
+
+function NarrationPlayer({ text, lang, title, hindiTrack }: NarrationPanelProps) {
   const [status, setStatus] = useState<NarrationStatus>('idle');
+  const [audioFailed, setAudioFailed] = useState(false);
+  const useTrack = lang === 'hi' && hindiTrack && !audioFailed;
   const [showTranscript, setShowTranscript] = useState(false);
+  const playerRef = useRef<HTMLAudioElement>(null);
 
   useEffect(() => {
+    const player = playerRef.current;
     return () => {
+      player?.pause();
       stopNarration(() => {});
     };
   }, [lang, text]);
@@ -33,15 +43,24 @@ export function NarrationPanel({ text, lang, title }: NarrationPanelProps) {
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
           <p className="font-semibold tracking-[0.14em] text-primary uppercase">
-            {lang === 'hi'
-              ? 'ब्राउज़र-संश्लेषित वाचन (वैकल्पिक)'
-              : 'Browser-Synthesized Narration (Optional)'}
+            {lang === 'hi' ? 'हिंदी में सुनें' : 'Listen in English'}
           </p>
           <p className="mt-0.5 text-text-muted">{title}</p>
         </div>
 
         <div className="flex flex-wrap items-center gap-2">
-          {status === 'idle' || status === 'unsupported' || status === 'no-voice' ? (
+          {useTrack ? (
+            <audio
+              ref={playerRef}
+              controls
+              preload="none"
+              src={hindiTrack}
+              lang="hi-IN"
+              aria-label={`${title} — हिंदी वाचन`}
+              className="w-60 max-w-full"
+              onError={() => setAudioFailed(true)}
+            />
+          ) : status === 'idle' || status === 'unsupported' || status === 'no-voice' ? (
             <button
               type="button"
               onClick={() => speakNarration(text, lang, setStatus)}

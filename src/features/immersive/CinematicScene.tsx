@@ -7,9 +7,9 @@ import { PaintedDivider } from '@/components/heritage/PaintedDivider';
 import { AssetFallback } from '@/components/media/AssetFallback';
 import { DocumentaryVideo } from '@/components/media/DocumentaryVideo';
 import { getAssetById } from '@/data/assets';
+import { BIHAR_OUTLINE_PATHS, BIHAR_OUTLINE_VIEWBOX } from '@/data/biharOutlineSvg';
 import { getChapterBySlug } from '@/data/chapters';
 import type { AssetRecord, CinematicSceneConfig, Language } from '@/types';
-import { DocumentaryTextReveal } from './DocumentaryTextReveal';
 import { PhotoParallax } from './PhotoParallax';
 import { SceneAttribution } from './SceneAttribution';
 
@@ -50,15 +50,15 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
               desktopMotion={scene.desktopAnimation}
               mobileMotion={scene.mobileAnimation}
               sizes="100vw"
-              className="absolute inset-0 h-full w-full"
+              className="aspect-[4/3] sm:absolute sm:inset-0 sm:h-full sm:w-full"
             />
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1E1510]/88 via-[#1E1510]/35 to-transparent"
+              className="pointer-events-none absolute inset-0 hidden sm:block bg-gradient-to-t from-[#1E1510]/88 via-[#1E1510]/35 to-transparent"
             />
 
-            <div className="relative z-10 mx-auto flex min-h-[70vh] max-w-[var(--container-max)] flex-col justify-end px-5 py-12 sm:min-h-[82vh] sm:px-8 sm:py-16">
-              <DocumentaryTextReveal className="max-w-2xl border-l-4 border-accent bg-surface/95 p-6 sm:p-8">
+            <div className="relative z-10 mx-auto flex max-w-[var(--container-max)] flex-col justify-end px-5 py-6 sm:min-h-[82vh] sm:px-8 sm:py-16">
+              <div className="max-w-2xl border-l-4 border-accent bg-surface/95 p-6 sm:p-8">
                 {chapter ? (
                   <p className="font-mono text-xs font-semibold tracking-[0.2em] text-primary uppercase">
                     {t('chapters.chapterLabel')} {chapter.sequence}
@@ -77,26 +77,54 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
                 {chapter ? (
                   <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-terracotta/30 pt-4">
                     <div className="flex flex-wrap gap-2">
-                      {chapter.relatedDistrictSlugs.slice(0, 3).map((slug) => (
+                      {chapter.id === 'discover-bihar' ? (
                         <Link
-                          key={slug}
-                          to={`/districts/${slug}`}
-                          className="border border-terracotta/45 bg-background px-2.5 py-1 text-xs font-medium text-text capitalize hover:border-primary hover:text-primary"
+                          to="/atlas?district=patna"
+                          state={{ journeyChapter: chapter.id }}
+                          className="inline-flex items-center gap-3 font-semibold text-sm text-primary underline underline-offset-4"
                         >
-                          {slug.replace(/-/g, ' ')}
+                          <svg
+                            viewBox={BIHAR_OUTLINE_VIEWBOX}
+                            aria-hidden="true"
+                            className="w-20 shrink-0"
+                          >
+                            {BIHAR_OUTLINE_PATHS.map(({ slug, d }) => (
+                              <path
+                                key={slug}
+                                d={d}
+                                fill={
+                                  slug === 'patna' ? 'var(--color-primary)' : 'var(--color-accent)'
+                                }
+                                stroke="var(--color-surface)"
+                                strokeWidth="1.5"
+                              />
+                            ))}
+                          </svg>
+                          {lang === 'hi' ? 'मानचित्र पर पटना देखें' : 'Find Patna on the map'}
                         </Link>
-                      ))}
+                      ) : (
+                        chapter.relatedDistrictSlugs.slice(0, 3).map((slug) => (
+                          <Link
+                            key={slug}
+                            to={`/districts/${slug}`}
+                            className="border border-terracotta/45 bg-background px-2.5 py-1 text-xs font-medium text-text capitalize hover:border-primary hover:text-primary"
+                          >
+                            {slug.replace(/-/g, ' ')}
+                          </Link>
+                        ))
+                      )}
                     </div>
                     <Link
-                      to={`/explore#${chapter.slug}`}
+                      to={`/explore/${chapter.slug}`}
+                      state={{ journeyChapter: chapter.id }}
                       className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-primary uppercase hover:text-text"
                     >
-                      <span>{t('nav.explore')}</span>
+                      <span>{lang === 'hi' ? 'पूरा अध्याय पढ़ें' : 'Read the chapter'}</span>
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Link>
                   </div>
                 ) : null}
-              </DocumentaryTextReveal>
+              </div>
 
               <SceneAttribution
                 asset={primaryAsset}
@@ -107,14 +135,18 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
           </div>
 
           {secondaryAssets.length > 0 ? (
-            <div className="mx-auto max-w-[var(--container-max)] px-5 py-12 sm:px-8">
-              <div className="grid gap-8 md:grid-cols-2">
+            <div className="mx-auto max-w-[var(--container-max)] px-5 py-6 sm:px-8 sm:py-8">
+              <div
+                className={
+                  secondaryAssets.length === 1 ? 'mx-auto max-w-4xl' : 'grid gap-5 md:grid-cols-2'
+                }
+              >
                 {secondaryAssets.map((extra) =>
                   extra.type === 'video' ? (
                     <DocumentaryVideo key={extra.id} asset={extra} />
                   ) : (
                     <figure key={extra.id}>
-                      <HeritageFrame className="p-3 sm:p-4">
+                      <HeritageFrame className="p-2 sm:p-3">
                         <PhotoParallax
                           asset={extra}
                           desktopMotion={scene.desktopAnimation}
@@ -133,14 +165,14 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
         </div>
       ) : (
         /* Environment A / Hybrid: Editorial Heritage Wall & Asymmetric Documentary Composition */
-        <div className="mx-auto max-w-[var(--container-max)] px-5 py-16 sm:px-8 sm:py-24">
+        <div className="mx-auto max-w-[var(--container-max)] px-5 py-10 sm:px-8 sm:py-14">
           {isWallMural ? (
-            <MithilaBorder variant="terracotta" tradition="madhubani" className="mb-10" />
+            <MithilaBorder variant="terracotta" tradition="madhubani" className="mb-6" />
           ) : null}
 
-          <div className="grid items-center gap-10 lg:grid-cols-12">
-            <DocumentaryTextReveal
-              className={`min-w-0 lg:col-span-5 ${scene.order % 2 === 0 ? 'lg:order-2' : 'lg:order-1'}`}
+          <div className="grid items-center gap-6 lg:grid-cols-12 lg:gap-x-8">
+            <div
+              className={`order-2 min-w-0 lg:col-span-5 ${scene.order % 2 === 0 ? 'lg:order-2' : 'lg:order-1'}`}
             >
               <HeritageFrame
                 accent={scene.order % 3 === 0 ? 'indigo' : 'primary'}
@@ -162,14 +194,6 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
                   {scene.description[lang]}
                 </p>
 
-                {scene.transitionType === 'living-mural' ? (
-                  <p className="mt-4 border-l-2 border-accent pl-3 text-xs text-text-muted">
-                    {lang === 'hi'
-                      ? 'नोट: मधुबनी, मंजुषा, टिकुली कला और छठ पूजा के सत्यापित छायाचित्र प्रदर्शित हैं; सुजनी व सिक्की शिल्प के स्वतंत्र छायाचित्र आगामी चरणों में जोड़े जाएँगे।'
-                      : 'Note: Verified Madhubani, Manjusha, Tikuli, and Chhath Puja photographs are shown; standalone Sujani and Sikki craft photographs remain pending source clearance.'}
-                  </p>
-                ) : null}
-
                 {chapter ? (
                   <div className="mt-6 flex flex-wrap items-center justify-between gap-4 border-t border-terracotta/30 pt-4">
                     <div className="flex flex-wrap gap-2">
@@ -184,32 +208,49 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
                       ))}
                     </div>
                     <Link
-                      to={`/explore#${chapter.slug}`}
+                      to={`/explore/${chapter.slug}`}
+                      state={{ journeyChapter: chapter.id }}
                       className="inline-flex items-center gap-1.5 text-xs font-semibold tracking-wider text-primary uppercase hover:text-text"
                     >
-                      <span>{t('nav.explore')}</span>
+                      <span>{lang === 'hi' ? 'पूरा अध्याय पढ़ें' : 'Read the chapter'}</span>
                       <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
                     </Link>
                   </div>
                 ) : null}
               </HeritageFrame>
-            </DocumentaryTextReveal>
+            </div>
 
-            <div
-              className={`min-w-0 space-y-6 lg:col-span-7 ${
-                scene.order % 2 === 0 ? 'lg:order-1' : 'lg:order-2'
-              }`}
-            >
+            <div className={`contents ${scene.order % 2 === 0 ? 'lg:order-1' : 'lg:order-2'}`}>
               {primaryAsset ? (
-                <figure className="min-w-0">
-                  <HeritageFrame className="p-3 sm:p-4">
+                <figure
+                  className={`order-1 min-w-0 lg:col-span-7 ${scene.order % 2 === 0 ? 'lg:order-1' : 'lg:order-2'}`}
+                >
+                  <HeritageFrame className="p-2 sm:p-3">
                     <PhotoParallax
                       asset={primaryAsset}
                       desktopMotion={scene.desktopAnimation}
                       mobileMotion={scene.mobileAnimation}
                       sizes="(max-width: 1024px) 100vw, 60vw"
-                      className="aspect-[16/10] w-full"
+                      className={
+                        scene.transitionType === 'living-mural'
+                          ? 'aspect-[4/5] w-full [&_img]:object-contain'
+                          : 'aspect-[16/10] w-full'
+                      }
                     />
+                    {primaryAsset.id === 'img-nalanda-mahavihara' && (
+                      <details className="border-l-2 border-primary bg-background px-4 py-3 text-sm text-text">
+                        <summary className="cursor-pointer font-semibold text-primary">
+                          {lang === 'hi'
+                            ? 'सामने के छोटे स्तूप देखिए'
+                            : 'Look closer at the small stupas'}
+                        </summary>
+                        <p className="mt-2 leading-relaxed">
+                          {lang === 'hi'
+                            ? 'बड़े ढाँचे के सामने गोल, सीढ़ीदार स्तूपों की कतार देखिए। इन छोटे स्तूपों को श्रद्धा अर्पित करने के लिए बनाया जाता था।'
+                            : 'In front of the tall brick structure, look for the small round monuments built up in tiers. These votive stupas were offerings of devotion.'}
+                        </p>
+                      </details>
+                    )}
                     <SceneAttribution asset={primaryAsset} variant="folio-caption" />
                   </HeritageFrame>
                 </figure>
@@ -218,19 +259,21 @@ export function CinematicScene({ scene }: CinematicSceneProps) {
               )}
 
               {secondaryAssets.length > 0 ? (
-                <div className="grid gap-6 sm:grid-cols-2">
+                <div
+                  className={`order-3 lg:col-span-12 ${secondaryAssets.length === 1 ? 'mx-auto w-full max-w-4xl' : 'grid gap-5 sm:grid-cols-2'}`}
+                >
                   {secondaryAssets.map((extra) =>
                     extra.type === 'video' ? (
                       <DocumentaryVideo key={extra.id} asset={extra} className="sm:col-span-2" />
                     ) : (
                       <figure key={extra.id} className="min-w-0">
-                        <HeritageFrame className="p-2.5 sm:p-3">
+                        <HeritageFrame className="p-2 sm:p-3">
                           <PhotoParallax
                             asset={extra}
                             desktopMotion={scene.desktopAnimation}
                             mobileMotion={scene.mobileAnimation}
                             sizes="(max-width: 768px) 100vw, 35vw"
-                            className="aspect-[4/3] w-full"
+                            className="aspect-[16/9] w-full"
                           />
                           <SceneAttribution asset={extra} variant="folio-caption" />
                         </HeritageFrame>

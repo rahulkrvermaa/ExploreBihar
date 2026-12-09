@@ -13,8 +13,12 @@ export function isSpeechSynthesisSupported(): boolean {
 export function findMatchingVoice(lang: Language): SpeechSynthesisVoice | null {
   if (!isSpeechSynthesisSupported()) return null;
   const voices = window.speechSynthesis.getVoices();
-  const prefix = lang === 'hi' ? 'hi' : 'en';
-  return voices.find((v) => v.lang.toLowerCase().startsWith(prefix)) ?? null;
+  const locale = (voice: SpeechSynthesisVoice) => voice.lang.replaceAll('_', '-').toLowerCase();
+  return (
+    voices.find((voice) => locale(voice) === `${lang}-in`) ??
+    voices.find((voice) => locale(voice).split('-')[0] === lang) ??
+    null
+  );
 }
 
 export function speakNarration(
@@ -29,7 +33,7 @@ export function speakNarration(
 
   const voice = findMatchingVoice(lang);
   // Do not silently substitute an English voice for Hindi text if no Hindi voice is installed
-  if (lang === 'hi' && !voice && window.speechSynthesis.getVoices().length > 0) {
+  if (lang === 'hi' && !voice) {
     onStatusChange('no-voice');
     return;
   }

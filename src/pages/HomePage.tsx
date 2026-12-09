@@ -56,8 +56,8 @@ export function HomePage() {
 
           <div className="mt-10 border-t border-b border-terracotta/50 bg-background/60 px-4 py-2 sm:px-6">
             <div className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
-              {DISTRICTS.slice(0, 6).map((district, index) => (
-                <DistrictListItem key={district.id} district={district} index={index} />
+              {DISTRICTS.slice(0, 6).map((district) => (
+                <DistrictListItem key={district.id} district={district} />
               ))}
             </div>
           </div>

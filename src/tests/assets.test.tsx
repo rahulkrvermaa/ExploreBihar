@@ -56,6 +56,21 @@ describe('Phase 2 Asset Registry & Manifest', () => {
     }
   });
 
+  it('publishes a local cover for each district and Hindi audio for each reading', () => {
+    for (const district of DISTRICTS) {
+      expect(district.mediaAssetIds.length).toBeGreaterThan(0);
+      for (const id of district.mediaAssetIds) {
+        expect(ASSET_REGISTRY.find((asset) => asset.id === id)?.districtId).toBe(district.id);
+      }
+    }
+    expect(ASSET_REGISTRY.some((asset) => asset.id === 'img-khagaria-town')).toBe(false);
+    for (const { slug } of [...DISTRICTS, ...CHAPTERS]) {
+      expect(
+        fs.statSync(path.resolve('public/assets/audio/hi', slug + '.mp3')).size,
+      ).toBeGreaterThan(0);
+    }
+  });
+
   it('renders AssetFallback when asset is missing or unverified', () => {
     render(
       <I18nextProvider i18n={i18n}>

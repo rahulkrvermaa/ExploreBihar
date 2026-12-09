@@ -1,6 +1,6 @@
 import { useRef, useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { useSearchParams } from 'react-router-dom';
+import { useLocation, useNavigate, useSearchParams } from 'react-router-dom';
 import { MithilaBorder } from '@/components/heritage/MithilaBorder';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { getDistrictBySlug } from '@/data/districts';
@@ -16,6 +16,8 @@ export function HeritageAtlas() {
   const lang: Language = i18n.language === 'hi' ? 'hi' : 'en';
   const [searchParams, setSearchParams] = useSearchParams();
 
+  const { state } = useLocation();
+  const navigate = useNavigate();
   const rawDistrictParam = searchParams.get('district');
   const validDistrict = rawDistrictParam ? getDistrictBySlug(rawDistrictParam) : undefined;
   const selectedDistrictSlug = validDistrict ? validDistrict.slug : null;
@@ -33,11 +35,10 @@ export function HeritageAtlas() {
   } | null>(null);
 
   const handleSelectDistrict = (slug: string | null) => {
-    if (slug) {
-      setSearchParams({ district: slug });
-    } else {
-      setSearchParams({});
-    }
+    setSearchParams(slug ? { district: slug } : {}, {
+      replace: Boolean(state?.journeyChapter),
+      state,
+    });
   };
 
   const handleModeChange = (nextMode: MapMode) => {
@@ -52,6 +53,15 @@ export function HeritageAtlas() {
 
   return (
     <div className="mx-auto max-w-[var(--container-max)] px-5 pt-28 pb-24 sm:px-8 sm:pt-36">
+      {state?.journeyChapter && (
+        <button
+          type="button"
+          className="mb-4 text-sm font-semibold text-primary underline"
+          onClick={() => navigate(-1)}
+        >
+          {lang === 'hi' ? 'कहानी पर लौटें' : 'Return to the story'}
+        </button>
+      )}
       <SectionHeading
         as="h1"
         eyebrow={lang === 'hi' ? '38 ज़िले • सत्यापित भूगोल' : '38 Districts • Verified Geography'}

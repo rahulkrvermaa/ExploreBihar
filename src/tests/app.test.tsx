@@ -28,9 +28,10 @@ describe('BiharVerse Application', () => {
     renderWithRoute('/');
     expect(screen.getByRole('heading', { name: /Aapan Bihar/i })).toBeInTheDocument();
     expect(screen.getAllByText(/आपन बिहार/i).length).toBeGreaterThan(0);
-    expect(
-      screen.getByRole('heading', { name: /Through the Painted Gateway/i }),
-    ).toBeInTheDocument();
+    expect(screen.getByRole('link', { name: /Find Patna on the map/i })).toHaveAttribute(
+      'href',
+      '/atlas?district=patna',
+    );
     expect(screen.getByRole('heading', { name: /Discover Bihar/i })).toBeInTheDocument();
     expect(screen.getByRole('heading', { name: /Bihar Today/i })).toBeInTheDocument();
     expect(screen.getByRole('link', { name: /Begin the Journey/i })).toBeInTheDocument();

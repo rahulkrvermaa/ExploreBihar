@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
-import { Link, useParams } from 'react-router-dom';
+import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
 import { HeritageFrame } from '@/components/heritage/HeritageFrame';
 import { HistoricalTimeline } from '@/components/heritage/HistoricalTimeline';
 import { InteractiveArtModal } from '@/components/heritage/InteractiveArtModal';
@@ -41,6 +41,8 @@ export function ChapterDetailPage() {
   const secondaryLang: Language = lang === 'hi' ? 'en' : 'hi';
   const [selectedTradition, setSelectedTradition] = useState<CulturalTradition | null>(null);
 
+  const { state } = useLocation();
+  const navigate = useNavigate();
   const chapter = getChapterBySlug(chapterSlug);
   const story = getChapterStoryBySlug(chapterSlug);
 
@@ -109,6 +111,15 @@ export function ChapterDetailPage() {
 
   return (
     <article className="mx-auto max-w-[var(--container-max)] px-5 pt-28 pb-24 sm:px-8 sm:pt-32">
+      {state?.journeyChapter && (
+        <button
+          type="button"
+          className="mb-4 text-sm font-semibold text-primary underline"
+          onClick={() => navigate(-1)}
+        >
+          {lang === 'hi' ? 'कहानी पर लौटें' : 'Return to the story'}
+        </button>
+      )}
       <div className="flex flex-wrap items-center justify-between gap-4">
         <Link
           to="/explore"
@@ -144,9 +155,12 @@ export function ChapterDetailPage() {
           <NarrationPanel
             title={chapter.title[lang]}
             lang={lang}
+            hindiTrack={`/assets/audio/hi/${chapter.slug}.mp3`}
             text={[
-              chapter.description[lang],
-              ...story.sections.map((s) => `${s.title[lang]}. ${s.body[lang]}`),
+              story.openingQuoteOrNote[lang],
+              ...story.sections.map(
+                (s) => `${s.title[lang]}${lang === 'hi' ? '।' : '.'} ${s.body[lang]}`,
+              ),
             ].join(' ')}
           />
         </div>
@@ -181,7 +195,7 @@ export function ChapterDetailPage() {
               tradition={borderTradition === 'sujani' ? 'sujani' : 'double'}
             >
               <div className="grid gap-6 lg:grid-cols-12 lg:items-start">
-                <div className={sectionAssets.length > 0 ? 'lg:col-span-7' : 'lg:col-span-12'}>
+                <div className={'lg:col-span-12'}>
                   <h2 className="font-display text-2xl text-text sm:text-3xl">
                     {section.title[lang]}
                   </h2>
@@ -220,7 +234,9 @@ export function ChapterDetailPage() {
                 </div>
 
                 {sectionAssets.length > 0 && (
-                  <div className="space-y-4 lg:col-span-5">
+                  <div
+                    className={`lg:col-span-12 ${sectionAssets.length === 1 ? 'mx-auto w-full max-w-4xl' : 'grid content-start gap-4 sm:grid-cols-2'}`}
+                  >
                     {sectionAssets.map((asset) => (
                       <MediaPlaceholder
                         key={asset.id}

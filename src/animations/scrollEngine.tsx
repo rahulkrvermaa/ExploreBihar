@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useRef, type ReactNode } from 'react';
+import { createContext, useCallback, useContext, useEffect, useRef, type ReactNode } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Lenis from 'lenis';
@@ -7,14 +7,14 @@ import { useReducedMotion } from '@/hooks/useReducedMotion';
 gsap.registerPlugin(ScrollTrigger);
 
 interface ScrollEngineContextValue {
-  scrollToTop: (immediate?: boolean) => void;
+  scrollToPosition: (top: number, immediate?: boolean) => void;
   refreshScrollTriggers: () => void;
 }
 
 const ScrollEngineContext = createContext<ScrollEngineContextValue>({
-  scrollToTop: () => {
+  scrollToPosition: (top) => {
     if (typeof window !== 'undefined') {
-      window.scrollTo({ top: 0, behavior: 'auto' });
+      window.scrollTo({ top, behavior: 'instant' });
     }
   },
   refreshScrollTriggers: () => {
@@ -55,9 +55,6 @@ export function ScrollEngineProvider({ children }: { children: ReactNode }) {
     });
 
     lenisRef.current = lenis;
-    if (!window.location.hash) {
-      lenis.scrollTo(0, { immediate: true });
-    }
 
     const handleScroll = () => {
       ScrollTrigger.update();
@@ -79,22 +76,25 @@ export function ScrollEngineProvider({ children }: { children: ReactNode }) {
     };
   }, [prefersReducedMotion]);
 
-  const scrollToTop = (immediate = true) => {
-    if (lenisRef.current && !prefersReducedMotion) {
-      lenisRef.current.scrollTo(0, { immediate });
-    } else if (typeof window !== 'undefined') {
-      window.scrollTo({ top: 0, behavior: immediate ? 'auto' : 'smooth' });
-    }
-  };
+  const scrollToPosition = useCallback(
+    (top: number, immediate = true) => {
+      if (lenisRef.current && !prefersReducedMotion) {
+        lenisRef.current.scrollTo(top, { immediate });
+      } else if (typeof window !== 'undefined') {
+        window.scrollTo({ top, behavior: immediate ? 'instant' : 'smooth' });
+      }
+    },
+    [prefersReducedMotion],
+  );
 
-  const refreshScrollTriggers = () => {
+  const refreshScrollTriggers = useCallback(() => {
     ScrollTrigger.refresh();
-  };
+  }, []);
 
   return (
     <ScrollEngineContext.Provider
       value={{
-        scrollToTop,
+        scrollToPosition,
         refreshScrollTriggers,
       }}
     >

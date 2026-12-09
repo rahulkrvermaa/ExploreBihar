@@ -88,6 +88,25 @@ export const CONTENT_SOURCES: Record<string, ContentSource> = {
     supportedClaim: 'Historical context of Munger Fort along the Ganga.',
     verificationStatus: 'verified',
   },
+  'src-sonpur-guide': {
+    id: 'src-sonpur-guide',
+    institution: 'Sonepur Mela',
+    title: 'Sonpur Mela visitor guide',
+    url: 'https://sonepurmela.in/',
+    accessDate: '2026-12-10',
+    supportedClaim: 'Fairground, craft stalls and cultural programme.',
+    verificationStatus: 'verified',
+  },
+  'src-saran-mela': {
+    id: 'src-saran-mela',
+    institution: 'District Administration Saran',
+    title: 'About Sonepur Mela',
+    url: 'https://saran.nic.in/about-sonepur-mela/',
+    accessDate: '2026-12-10',
+    supportedClaim:
+      'Kartik Purnima pilgrimage, Hariharnath Temple and the Ganga–Gandak confluence.',
+    verificationStatus: 'verified',
+  },
   'src-forest-bihar': {
     id: 'src-forest-bihar',
     institution: 'Department of Environment, Forest and Climate Change, Government of Bihar',

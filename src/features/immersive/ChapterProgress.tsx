@@ -21,13 +21,22 @@ export function ChapterProgress({
 
   useEffect(() => {
     const onScroll = () => {
-      const threshold =
-        typeof window !== 'undefined' ? Math.max(360, window.innerHeight * 0.9) : 360;
-      setShowRail(window.scrollY > threshold);
+      const bounds = document.getElementById('chapters-preview')?.getBoundingClientRect();
+      setShowRail(
+        Boolean(
+          bounds &&
+          bounds.top < window.innerHeight * 0.65 &&
+          bounds.bottom > window.innerHeight * 0.4,
+        ),
+      );
     };
     onScroll();
     window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
+    window.addEventListener('resize', onScroll);
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
   }, []);
 
   const activeChapter = chapters.find((c) => c.id === activeChapterId) ?? chapters[0];
@@ -41,6 +50,7 @@ export function ChapterProgress({
     <>
       {/* Desktop Chapter Progress Rail: appears discreetly after exiting the opening heritage wall */}
       <nav
+        inert={!showRail}
         aria-label={t('common.chapterProgress')}
         className={`hidden xl:fixed xl:top-1/2 xl:right-3.5 xl:z-30 xl:flex xl:-translate-y-1/2 xl:flex-col xl:gap-2 xl:px-1.5 xl:py-2 xl:transition-opacity xl:duration-300 ${
           showRail ? 'xl:opacity-85 hover:xl:opacity-100' : 'xl:pointer-events-none xl:opacity-0'
@@ -58,6 +68,11 @@ export function ChapterProgress({
               title={`${chapter.sequence} — ${chapter.title[lang]}`}
               className="group flex items-center justify-end gap-2 py-0.5 text-right"
             >
+              {isActive && (
+                <span className="max-w-36 border border-terracotta/40 bg-surface px-2 py-1 text-xs font-medium text-primary">
+                  {chapter.title[lang]}
+                </span>
+              )}
               <span
                 className={`font-mono text-[10px] font-medium transition-opacity ${
                   isActive

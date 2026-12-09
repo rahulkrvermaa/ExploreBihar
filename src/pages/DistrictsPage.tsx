@@ -40,8 +40,8 @@ export function DistrictsPage() {
         <HeritageFrame accent="indigo" tradition="sujani" className="mt-10">
           <MithilaBorder variant="indigo" tradition="sujani" className="mb-6" />
           <div className="grid gap-x-8 sm:grid-cols-2 lg:grid-cols-3">
-            {filteredDistricts.map((district, index) => (
-              <DistrictListItem key={district.id} district={district} index={index} />
+            {filteredDistricts.map((district) => (
+              <DistrictListItem key={district.id} district={district} />
             ))}
           </div>
           <MithilaBorder variant="terracotta" tradition="manjusha" className="mt-8" />

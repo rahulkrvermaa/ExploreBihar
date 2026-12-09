@@ -30,7 +30,10 @@ interface ManifestAssetShape {
   videoMeta?: AssetRecord['videoMeta'];
 }
 
-const VERIFIED_ASSETS: AssetRecord[] = (manifest.assets as ManifestAssetShape[]).map((item) => ({
+const approvedAssets = manifest.assets.filter(
+  (asset) => asset.approved !== false,
+) as ManifestAssetShape[];
+const VERIFIED_ASSETS: AssetRecord[] = approvedAssets.map((item) => ({
   id: item.id,
   type: item.type,
   category: item.category,

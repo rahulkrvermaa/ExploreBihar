@@ -1120,8 +1120,8 @@ const DISTRICT_PROFILES: Record<string, DistrictProfileData> = {
       hi: 'गंगा, गंडक और घाघरा नदी प्रणालियाँ ज़िले के उपजाऊ बाढ़ मैदानों को आकार देती हैं।',
     },
     livingCulture: {
-      en: 'Bhojpuri folk traditions, traditional theatre, devotional music and the Sonepur Mela contribute to its cultural identity.',
-      hi: 'भोजपुरी लोक परंपराएँ, पारंपरिक रंगमंच, भक्ति संगीत और सोनपुर मेला इसकी सांस्कृतिक पहचान में योगदान करते हैं।',
+      en: 'At Sonpur Mela, Kartik Purnima begins at the river ghats. Pilgrims visit Hariharnath Temple near the meeting of the Ganga and Gandak. Walk on from the shrine and the fair opens into craft stalls, a livestock market and stages for folk performances.',
+      hi: 'सोनपुर मेले में कार्तिक पूर्णिमा की सुबह नदी के घाटों पर शुरू होती है। स्नान के बाद श्रद्धालु गंगा और गंडक के संगम के पास हरिहरनाथ मंदिर जाते हैं। मंदिर से आगे शिल्प की दुकानें, पशु बाज़ार और लोक कलाकारों के मंच हैं।',
     },
     placesToDiscover: {
       en: 'Chirand archaeological site, Hariharnath Temple, Sonepur, Aami Ambika Bhawani Temple and Chhapra.',
