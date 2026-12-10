@@ -63,7 +63,7 @@ export function GangaCinematicHero({
 
         {/* Matched Aapan Bihar 2-Column Editorial + Layered River Landscape */}
         <div className="mt-6 grid items-center gap-8 lg:grid-cols-12 lg:gap-10">
-          <div className="lg:col-span-6">
+          <div className="min-w-0 lg:col-span-6">
             <p
               lang="hi"
               className="text-2xl font-semibold tracking-wide text-primary sm:text-3xl"
@@ -123,9 +123,9 @@ export function GangaCinematicHero({
           </div>
 
           {/* Layered River Landscape Framed in Aapan Bihar's Heritage Double Frame */}
-          <div className="lg:col-span-6">
-            <HeritageFrame accent="primary" className="bg-surface p-2 sm:p-3">
-              <div className="relative overflow-hidden border border-terracotta/60 bg-[#0d2b34]">
+          <div className="min-w-0 lg:col-span-6">
+            <HeritageFrame accent="primary" className="w-full max-w-full overflow-hidden bg-surface p-2 sm:p-3">
+              <div className="relative w-full overflow-hidden border border-terracotta/60 bg-[#0d2b34]">
                 <svg
                   viewBox="0 0 720 420"
                   role="img"
@@ -134,7 +134,7 @@ export function GangaCinematicHero({
                       ? 'प्रातःकालीन गंगा तट, मंदिर शिखर, नौका और उगते सूर्य का दृश्य'
                       : 'Morning Ganga riverfront with temple ghat, wooden boats, birds, and golden reflections'
                   }
-                  className="h-auto w-full"
+                  className="block h-auto w-full max-w-full"
                 >
                   <defs>
                     <linearGradient id="heroscene-sky" x1="0%" y1="0%" x2="0%" y2="100%">

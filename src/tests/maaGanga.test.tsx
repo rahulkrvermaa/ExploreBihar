@@ -79,11 +79,11 @@ describe('Maa Ganga — The Divine Lifeline of Bihar', () => {
     // Jump to Bhagalpur milestone
     const bhagalpurBtns = screen.getAllByRole('button', { name: /5\.\s*Bhagalpur/i });
     fireEvent.click(bhagalpurBtns[0]!);
-    expect(screen.getByRole('heading', { name: /^Bhagalpur$/i })).toBeInTheDocument();
+    expect(screen.getAllByRole('heading', { name: /^Bhagalpur$/i }).length).toBeGreaterThanOrEqual(1);
 
     // Restart journey
     const restartBtn = screen.getByRole('button', { name: /Restart/i });
     fireEvent.click(restartBtn);
-    expect(screen.getByRole('heading', { name: /Buxar \(Chausa\)/i })).toBeInTheDocument();
+    expect(screen.getAllByRole('heading', { name: /Buxar \(Chausa\)/i }).length).toBeGreaterThanOrEqual(1);
   });
 });

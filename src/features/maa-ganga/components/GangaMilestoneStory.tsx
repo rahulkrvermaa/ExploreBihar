@@ -28,7 +28,7 @@ export function GangaMilestoneStory({
   return (
     <article
       aria-live="polite"
-      className="heritage-double-frame bg-surface p-5 text-text shadow-[0_18px_45px_rgba(12,29,34,0.35)] sm:p-6"
+      className="heritage-double-frame w-full max-w-full overflow-hidden bg-surface p-4 text-text shadow-[0_18px_45px_rgba(12,29,34,0.35)] sm:p-6"
     >
       {/* Top step & time-of-day bar */}
       <div className="flex flex-wrap items-center justify-between gap-2 border-b border-terracotta/35 pb-3">
@@ -56,7 +56,7 @@ export function GangaMilestoneStory({
 
       {/* Verified lazy-loaded heritage image */}
       {asset && asset.localPath ? (
-        <figure className="overflow-hidden border border-terracotta/50 bg-background">
+        <figure className="w-full max-w-full overflow-hidden border border-terracotta/50 bg-background">
           <div className="aspect-[16/10] w-full overflow-hidden">
             <ResponsivePicture
               asset={asset}

@@ -1,8 +1,8 @@
 import { useEffect, useState, type RefObject } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { GANGA_MILESTONES } from '../data/gangaStory';
 import { MILESTONE_COORDS } from '../data/gangaGeo';
+import { GANGA_MILESTONES } from '../data/gangaStory';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -37,14 +37,14 @@ export function useGangaScroll({
       if (trackRef.current) {
         ScrollTrigger.create({
           trigger: trackRef.current,
-          start: 'top 15%',
-          end: 'bottom 80%',
+          start: 'top top+=90',
+          end: 'bottom bottom-=90',
           scrub: 0.35,
+          invalidateOnRefresh: true,
           onUpdate: (self) => {
             const p = Math.max(0.05, Math.min(1, self.progress));
             setProgress(p);
 
-            // Map scroll progress to closest milestone
             let bestIdx = 0;
             let bestDist = Infinity;
             GANGA_MILESTONES.forEach((m, idx) => {
@@ -61,7 +61,34 @@ export function useGangaScroll({
       }
     }, sectionRef);
 
-    return () => ctx.revert();
+    // Ensure ScrollTrigger recalculates after lazy route mount and image/layout settling
+    const rafId = window.requestAnimationFrame(() => {
+      ScrollTrigger.refresh();
+    });
+
+    let resizeTimer: number | undefined;
+    let resizeObserver: ResizeObserver | null = null;
+    if (typeof ResizeObserver !== 'undefined' && trackRef.current) {
+      let isFirstObserve = true;
+      resizeObserver = new ResizeObserver(() => {
+        if (isFirstObserve) {
+          isFirstObserve = false;
+          return;
+        }
+        window.clearTimeout(resizeTimer);
+        resizeTimer = window.setTimeout(() => {
+          ScrollTrigger.refresh();
+        }, 150);
+      });
+      resizeObserver.observe(trackRef.current);
+    }
+
+    return () => {
+      window.cancelAnimationFrame(rafId);
+      window.clearTimeout(resizeTimer);
+      resizeObserver?.disconnect();
+      ctx.revert();
+    };
   }, [sectionRef, trackRef, introRef, staticMode]);
 
   const setManualMilestoneIndex = (index: number) => {

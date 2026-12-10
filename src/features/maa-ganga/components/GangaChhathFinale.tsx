@@ -17,12 +17,12 @@ export function GangaChhathFinale({ lang, staticMode }: GangaChhathFinaleProps) 
   return (
     <div className="bg-background py-14 text-text sm:py-20">
       <div className="mx-auto max-w-[var(--container-max)] px-5 sm:px-8">
-        <HeritageFrame accent="primary" className="bg-surface">
+        <HeritageFrame accent="primary" className="w-full max-w-full overflow-hidden bg-surface">
           <div className="grid items-center gap-8 lg:grid-cols-12">
             {/* Respectful Chhath Puja visual + verified photography */}
-            <div className="relative lg:col-span-6">
+            <div className="relative min-w-0 lg:col-span-6">
               {chhathAsset && chhathAsset.localPath ? (
-                <div className="overflow-hidden border border-terracotta/60 bg-background">
+                <div className="w-full max-w-full overflow-hidden border border-terracotta/60 bg-background">
                   <div className="aspect-[16/10] w-full overflow-hidden">
                     <ResponsivePicture
                       asset={chhathAsset}
@@ -69,7 +69,7 @@ export function GangaChhathFinale({ lang, staticMode }: GangaChhathFinaleProps) 
             </div>
 
             {/* Narrative & Conservation Pledge */}
-            <div className="lg:col-span-6">
+            <div className="min-w-0 lg:col-span-6">
               <p className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">
                 {CHHATH_FINALE.eyebrow[lang]}
               </p>

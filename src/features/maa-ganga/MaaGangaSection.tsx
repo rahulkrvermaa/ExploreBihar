@@ -107,12 +107,16 @@ export function MaaGangaSection({ headingLevel = 'h2' }: MaaGangaSectionProps) {
     return () => window.cancelAnimationFrame(rafId);
   }, [isPlaying, staticMode, scrollProgress, setManualMilestoneIndex]);
 
-  // Clear manual progress override when user scrolls naturally
+  // Clear manual progress override when user scrolls naturally (desktop wheel or mobile touch)
   useEffect(() => {
     if (manualProgress === null || isPlaying) return;
-    const handleWheel = () => setManualProgress(null);
-    window.addEventListener('wheel', handleWheel, { passive: true, once: true });
-    return () => window.removeEventListener('wheel', handleWheel);
+    const clearManual = () => setManualProgress(null);
+    window.addEventListener('wheel', clearManual, { passive: true, once: true });
+    window.addEventListener('touchmove', clearManual, { passive: true, once: true });
+    return () => {
+      window.removeEventListener('wheel', clearManual);
+      window.removeEventListener('touchmove', clearManual);
+    };
   }, [manualProgress, isPlaying]);
 
   const activeMilestone = useMemo(
@@ -139,8 +143,21 @@ export function MaaGangaSection({ headingLevel = 'h2' }: MaaGangaSectionProps) {
         setManualProgress(MILESTONE_COORDS[target.id]?.progress ?? 0.5);
       }
       setSelectedDistrictSlug(null);
+
+      // On mobile (< 1024px), scroll the selected milestone card into view below the sticky map
+      if (typeof window !== 'undefined' && window.innerWidth < 1024) {
+        const card = document.querySelector<HTMLElement>(
+          `[data-mobile-milestone-idx="${clamped}"]`,
+        );
+        if (card && typeof card.scrollIntoView === 'function') {
+          card.scrollIntoView({
+            behavior: staticMode ? 'auto' : 'smooth',
+            block: 'center',
+          });
+        }
+      }
     },
-    [setManualMilestoneIndex],
+    [setManualMilestoneIndex, staticMode],
   );
 
   const handleSelectMilestoneById = useCallback(
@@ -214,8 +231,8 @@ export function MaaGangaSection({ headingLevel = 'h2' }: MaaGangaSectionProps) {
 
         <div
           ref={trackRef}
-          className={`relative z-10 mx-auto max-w-[var(--container-max)] px-5 sm:px-8 ${
-            staticMode ? 'pb-8' : 'lg:min-h-[240vh]'
+          className={`relative z-10 mx-auto max-w-[var(--container-max)] px-4 sm:px-8 ${
+            staticMode ? 'pb-8' : 'pb-8 lg:min-h-[260vh] lg:pb-0'
           }`}
         >
           <div
@@ -340,10 +357,14 @@ export function MaaGangaSection({ headingLevel = 'h2' }: MaaGangaSectionProps) {
               </div>
             </div>
 
-            <div className="grid items-start gap-6 lg:grid-cols-12 lg:gap-8">
+            <div className="grid items-start gap-5 lg:grid-cols-12 lg:gap-8">
               {/* Geographically Accurate Bihar Map & Layered Ganga Stream */}
-              <div className="lg:col-span-7">
-                <div className="border border-accent/45 bg-[#0c1d22]/88 p-3 shadow-[0_20px_50px_rgba(0,0,0,0.45)] backdrop-blur-sm sm:p-5">
+              <div
+                className={`min-w-0 lg:col-span-7 ${
+                  staticMode ? '' : 'sticky top-[calc(var(--nav-height)+0.25rem)] z-20 lg:static'
+                }`}
+              >
+                <div className="w-full max-w-full overflow-hidden border border-accent/45 bg-[#0c1d22]/92 p-2.5 shadow-[0_20px_50px_rgba(0,0,0,0.45)] backdrop-blur-sm sm:p-5">
                   {/* West-to-East Progress Bar */}
                   <div className="mb-3 flex items-center justify-between gap-3 text-xs font-medium text-[#d9cab3]">
                     <span>
@@ -373,7 +394,7 @@ export function MaaGangaSection({ headingLevel = 'h2' }: MaaGangaSectionProps) {
                   />
 
                   {/* Milestone quick-jump strip */}
-                  <div className="mt-3 flex flex-wrap gap-1.5">
+                  <div className="mt-2.5 flex items-center gap-1.5 overflow-x-auto pb-1 [-ms-overflow-style:none] [scrollbar-width:none] sm:mt-3 sm:flex-wrap sm:overflow-visible sm:pb-0 [&::-webkit-scrollbar]:hidden">
                     {GANGA_MILESTONES.map((m, idx) => {
                       const isCurrent = idx === activeMilestoneIndex;
                       return (
@@ -381,7 +402,7 @@ export function MaaGangaSection({ headingLevel = 'h2' }: MaaGangaSectionProps) {
                           key={m.id}
                           type="button"
                           onClick={() => handleJumpToMilestone(idx)}
-                          className={`border px-2.5 py-1 text-xs font-medium transition-colors ${
+                          className={`shrink-0 border px-2.5 py-1 text-xs font-medium whitespace-nowrap transition-colors ${
                             isCurrent
                               ? 'border-[#ffcf6e] bg-primary text-[#f6ede0]'
                               : 'border-accent/35 bg-[#10242a] text-[#d9cab3] hover:border-accent hover:text-[#f6ede0]'
@@ -395,8 +416,8 @@ export function MaaGangaSection({ headingLevel = 'h2' }: MaaGangaSectionProps) {
                 </div>
               </div>
 
-              {/* Revealed City Story Folio & Verified Imagery */}
-              <div className="lg:col-span-5">
+              {/* Desktop: single active story folio beside the sticky map */}
+              <div className="hidden min-w-0 lg:col-span-5 lg:block">
                 <GangaMilestoneStory
                   lang={lang}
                   milestone={activeMilestone}
@@ -405,6 +426,22 @@ export function MaaGangaSection({ headingLevel = 'h2' }: MaaGangaSectionProps) {
                   onNext={() => handleJumpToMilestone(activeMilestoneIndex + 1)}
                   onSelectMilestone={handleJumpToMilestone}
                 />
+              </div>
+
+              {/* Mobile / Tablet: all 6 milestone cards flow naturally below the sticky map */}
+              <div className="min-w-0 space-y-5 lg:hidden">
+                {GANGA_MILESTONES.map((m, idx) => (
+                  <div key={m.id} data-mobile-milestone-idx={idx} className="scroll-mt-[22rem]">
+                    <GangaMilestoneStory
+                      lang={lang}
+                      milestone={m}
+                      activeIndex={idx}
+                      onPrev={() => handleJumpToMilestone(idx - 1)}
+                      onNext={() => handleJumpToMilestone(idx + 1)}
+                      onSelectMilestone={handleJumpToMilestone}
+                    />
+                  </div>
+                ))}
               </div>
             </div>
           </div>

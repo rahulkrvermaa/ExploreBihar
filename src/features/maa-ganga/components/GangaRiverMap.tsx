@@ -116,7 +116,7 @@ export function GangaRiverMap({
     activeMilestone.motifs.includes(motif);
 
   return (
-    <div className="relative w-full select-none">
+    <div className="relative w-full max-w-full overflow-hidden select-none">
       <svg
         ref={svgRef}
         viewBox={viewBox}
@@ -126,7 +126,7 @@ export function GangaRiverMap({
             ? 'बिहार का भौगोलिक मानचित्र और बक्सर से कटिहार तक माँ गंगा का प्रवाह'
             : 'Geographical map of Bihar showing the Ganga River flowing from Buxar to Katihar'
         }
-        className="h-auto w-full drop-shadow-[0_18px_40px_rgba(0,0,0,0.45)] transition-[viewBox] duration-300"
+        className="block h-auto w-full max-w-full drop-shadow-[0_18px_40px_rgba(0,0,0,0.45)] transition-[viewBox] duration-300"
       >
         <defs>
           <filter id="ganga-river-glow" x="-12%" y="-12%" width="124%" height="124%">
@@ -451,30 +451,30 @@ export function GangaRiverMap({
               aria-pressed={isCurrent}
               className="cursor-pointer focus:outline-none"
             >
-              <circle r={isCurrent ? 14 : 10} fill="transparent" />
+              <circle r={isCurrent ? 16 : 12} fill="transparent" />
               <circle
-                r={isCurrent ? 7 : 4.8}
+                r={isCurrent ? 8 : 5.5}
                 fill={isCurrent ? '#ffcf6e' : isReached ? '#e8b84b' : '#143f4a'}
                 stroke="#112226"
                 strokeWidth="1.8"
                 className="transition-all duration-300"
               />
-              <g transform={`translate(0, ${m.stepNumber % 2 === 0 ? -15 : 21})`}>
+              <g transform={`translate(0, ${m.stepNumber % 2 === 0 ? -17 : 23})`}>
                 <rect
-                  x="-44"
-                  y="-9.5"
-                  width="88"
-                  height="17"
+                  x="-49"
+                  y="-10.5"
+                  width="98"
+                  height="20"
                   rx="2"
-                  fill={isCurrent ? 'rgba(138, 44, 38, 0.95)' : 'rgba(17, 34, 38, 0.88)'}
-                  stroke={isCurrent ? '#ffcf6e' : 'rgba(209, 154, 42, 0.45)'}
-                  strokeWidth="0.85"
+                  fill={isCurrent ? 'rgba(138, 44, 38, 0.95)' : 'rgba(17, 34, 38, 0.9)'}
+                  stroke={isCurrent ? '#ffcf6e' : 'rgba(209, 154, 42, 0.5)'}
+                  strokeWidth="0.9"
                 />
                 <text
                   textAnchor="middle"
-                  y="2.5"
+                  y="3"
                   fill={isCurrent ? '#f6ede0' : '#d9cab3'}
-                  fontSize="9"
+                  fontSize="10.5"
                   fontWeight={isCurrent ? '600' : '500'}
                 >
                   {m.name[lang].split(' (')[0]}
